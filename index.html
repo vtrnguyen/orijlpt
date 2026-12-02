@@ -407,7 +407,9 @@
             <select id="contentType">
               <option value="vocab">Từ vựng</option>
               <option value="grammar">Ngữ pháp</option>
+              <option value="common">Từ vựng thường gặp</option>
             </select>
+            <div class="footer">Từ thường gặp: 129 từ và cụm từ theo bảng LTN5, chia thành từ chung, thời gian và sức khỏe. <a href="https://docs.google.com/spreadsheets/d/1nYFItvcfD91oEd5LY-fmWCM-72H7k6_l7EfpSmR1pn0/edit#gid=1643700422" target="_blank" rel="noopener noreferrer">Xem nguồn</a></div>
           </div>
           <div class="field">
             <label>Bài học</label
@@ -6404,6 +6406,1040 @@ const GRAMMAR_LESSONS = [
           meaning: "hẹn gặp lại",
         },
       ];
+      const COMMON_VOCAB = [
+  {
+    "lesson": 1,
+    "kana": "きた",
+    "kanji": "北",
+    "romaji": "Hán Việt: BẮC",
+    "meaning": "bắc",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "けさ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "sáng nay",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "みなみ",
+    "kanji": "南",
+    "romaji": "Hán Việt: NAM",
+    "meaning": "nam",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "こんばん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "tối nay",
+    "example": ""
+  },
+  {
+    "lesson": 3,
+    "kana": "あたまが　いたい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đau đầu",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "にし",
+    "kanji": "西",
+    "romaji": "Hán Việt: TÂY",
+    "meaning": "tây",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "ゆうべ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "tối hôm qua",
+    "example": ""
+  },
+  {
+    "lesson": 3,
+    "kana": "おなかが　いたい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đau bụng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ひがし",
+    "kanji": "東",
+    "romaji": "Hán Việt: ĐÔNG",
+    "meaning": "đông",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "ゆうがた",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "chiều tối từ 4h đến 6h trước lúc mặt trời lặn",
+    "example": ""
+  },
+  {
+    "lesson": 3,
+    "kana": "はが　いたい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đau răng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "N(place)に つきます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đến (arrive)",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "おととい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "hôm kia, 2 ngày trước",
+    "example": ""
+  },
+  {
+    "lesson": 3,
+    "kana": "ねつが　あります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bị sốt",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "クラス",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "lớp học",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "おととし",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "2 năm trước",
+    "example": ""
+  },
+  {
+    "lesson": 3,
+    "kana": "かぜを　ひきます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bị cảm cúm",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "こうじょう",
+    "kanji": "工場",
+    "romaji": "",
+    "meaning": "nhà máy",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "さらいねん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "Năm sau nữa; hai năm nữa",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "だんだん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "dần dần",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "せんせんしゅう",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "2 tuần trước",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "さきに",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "trước",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "さらいしゅう",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "Tuần sau nữa.",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "もうすぐ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "sắp sửa",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "せんせんげつ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "2 tháng trước",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "さら",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đĩa",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "さらいげつ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "2 tháng sau",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "コップ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "cốc",
+    "example": "カップ ly"
+  },
+  {
+    "lesson": 2,
+    "kana": "まいあさ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "mỗi sáng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ちゅうもん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "order",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "まいばん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "mỗi tối",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "こみます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đông đúc",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "まいにち",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "mỗi ngày",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "みちをとおります",
+    "kanji": "道",
+    "romaji": "Hán Việt: ĐẠO",
+    "meaning": "qua đường",
+    "example": "みちをわたります"
+  },
+  {
+    "lesson": 2,
+    "kana": "まいしゅう",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "mỗi tuần",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "はしをわたります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "qua cầu",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "まいつき",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "mỗi tháng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ぼうしをかぶります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đội nón",
+    "example": ""
+  },
+  {
+    "lesson": 2,
+    "kana": "まいねん、まいとし",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "mỗi năm",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ぼうしをとります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "cởi nón",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "レジ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "quầy tính tiền",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "まずい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "dở (đồ ăn)",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "こうばん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đồn cảnh sát",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "おまわりさん",
+    "kanji": "お巡りさん",
+    "romaji": "",
+    "meaning": "cảnh sát (cách gọi thân mật)",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ききます",
+    "kanji": "聞きます",
+    "romaji": "Hán Việt: VĂN/ VẤN",
+    "meaning": "NGHE/ HỎI",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "先生に しつもんします",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đặt câu hỏi (cho giáo viên)",
+    "example": "＝ ききます: hỏi"
+  },
+  {
+    "lesson": 1,
+    "kana": "すごく",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "vô cùng, rất",
+    "example": "＝ たいへん = とても"
+  },
+  {
+    "lesson": 1,
+    "kana": "みえます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nhìn thấy",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "きこえます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nghe thấy",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "会社に つとめます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "làm việc",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "会社で はたらきます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "làm việc",
+    "example": "しごとをします"
+  },
+  {
+    "lesson": 1,
+    "kana": "にゅうがく",
+    "kanji": "入学",
+    "romaji": "Hán Việt: NHẬP HỌC",
+    "meaning": "nhập học",
+    "example": "大学に　はいります"
+  },
+  {
+    "lesson": 1,
+    "kana": "つたえます",
+    "kanji": "伝えます",
+    "romaji": "Hán Việt: TRUYỀN",
+    "meaning": "truyền đạt, nhắn lại",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "はります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "gắn, dán",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "かびん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bình hoa",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "れんらくします",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "liên lạc",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "スマホ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "Smart phone",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "つよい",
+    "kanji": "強い",
+    "romaji": "Hán Việt: CƯỜNG",
+    "meaning": "mạnh",
+    "example": ">< よわい"
+  },
+  {
+    "lesson": 1,
+    "kana": "あかるい",
+    "kanji": "明るい",
+    "romaji": "Hán Việt: MINH",
+    "meaning": "sáng sủa",
+    "example": ">< くらい"
+  },
+  {
+    "lesson": 1,
+    "kana": "あぶない",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nguy hiểm",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "あけます",
+    "kanji": "開けます",
+    "romaji": "Hán Việt: KHAI",
+    "meaning": "mở cửa",
+    "example": "ドアを　あけます mở của"
+  },
+  {
+    "lesson": 1,
+    "kana": "あきます",
+    "kanji": "開きます",
+    "romaji": "",
+    "meaning": "cửa mở",
+    "example": "ドアが あきます: cửa mở (tự động từ)"
+  },
+  {
+    "lesson": 1,
+    "kana": "しめます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đóng ",
+    "example": "ドアを　しめます đóng cửa"
+  },
+  {
+    "lesson": 1,
+    "kana": "しまります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bị đóng ",
+    "example": "ドアが　しまります cửa đóng"
+  },
+  {
+    "lesson": 1,
+    "kana": "つけます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bật",
+    "example": "でんきを　つけます bật đèn"
+  },
+  {
+    "lesson": 1,
+    "kana": "つきます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bật",
+    "example": "でんきが　つきます điện bật "
+  },
+  {
+    "lesson": 1,
+    "kana": "けします",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "tắt",
+    "example": "でんきを　けします tắt đèn"
+  },
+  {
+    "lesson": 1,
+    "kana": "きえます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "tắt",
+    "example": "でんきが　きえます đèn tắt"
+  },
+  {
+    "lesson": 1,
+    "kana": "ならべます（並べます）",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "sắp xếp, bố trí",
+    "example": "本を並べる/ sắp xếp sách"
+  },
+  {
+    "lesson": 1,
+    "kana": "ならびます（並びます）",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "xếp hàng, được xếp, được bài trí",
+    "example": "店の 前に たくさんの 人が 並んでいる/ trước cửa hàng có nhiều người xếp hàng"
+  },
+  {
+    "lesson": 1,
+    "kana": "せき",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "chỗ ngồi",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "じょうぶ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "khỏe (người), bền (vật)",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "だいじょうぶ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "không sao, ổn",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ごめんください",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "xin lỗi",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "きたない",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "dơ bẩn",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "むこう",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "Phía đối diện",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "たいしかん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đại sứ quán",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "たてもの",
+    "kanji": "建物",
+    "romaji": "",
+    "meaning": "tòa nhà",
+    "example": "ビル: tòa nhà"
+  },
+  {
+    "lesson": 1,
+    "kana": "どこか",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nơi nào đó",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "なにか",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "cái gì đó",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "だれか",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "người nào đo",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "じゅぎょう",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "tiết học",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "こまります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "khốn đốn, khó xử",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "おきゃくさん",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "khách hàng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "まいしゅう",
+    "kanji": "毎週",
+    "romaji": "Hán Việt: MỖI CHU",
+    "meaning": "mỗi tuần",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "まいつき",
+    "kanji": "毎月",
+    "romaji": "Hán Việt: MỖI NGUYỆT",
+    "meaning": "mỗi tháng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "さいふ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bóp tiền",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "かぎ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "chìa khóa",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ストーブ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "lò sưởi",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "はしります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "chạy",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "どうぶつ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "động vât",
+    "example": "どうぶつえん（動物園）: sở thú"
+  },
+  {
+    "lesson": 1,
+    "kana": "わたしに　くれます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "cho/ tặng TÔI",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "やります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "làm ",
+    "example": "します"
+  },
+  {
+    "lesson": 1,
+    "kana": "はをみがきます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đánh răng ",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "かおをあらいます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "rửa mặt",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "はれます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "trời nắng",
+    "example": "はれ(N)"
+  },
+  {
+    "lesson": 1,
+    "kana": "いい天気",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "Thời tiết đẹp",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "いなか",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "vùng quê",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "そうじ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "dọn dẹp",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "せんたく",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "giặt giũ",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "だいどころ",
+    "kanji": "キッチン",
+    "romaji": "",
+    "meaning": "nhà bếp",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "がんばります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "cố gắng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "おかし",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bánh kẹo",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "のはら",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "cánh đồng",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "おこります",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nổi giận(V)",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ころ＝とき",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "lúc",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ひっこし",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "chuyển nhà",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "たとえば",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "ví dụ",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ほんとうに",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "sự thật thì",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ゲーム",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "game",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ドラマ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "phim truyền hình",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "すこし＝ちょっと",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "một chút",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "おとな",
+    "kanji": "大人",
+    "romaji": "Hán Việt: ĐẠI NHÂN",
+    "meaning": "người lớn",
+    "example": "＞＜こども"
+  },
+  {
+    "lesson": 1,
+    "kana": "はなび",
+    "kanji": "花火",
+    "romaji": "Hán Việt: HOA HỎA",
+    "meaning": "pháo hoa",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "はなみ",
+    "kanji": "花見",
+    "romaji": "Hán Việt: HOA KIẾN",
+    "meaning": "ngắm hoa",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "すいえい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "bơi lội",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "タオル",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "khăn tắm",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "やおや",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "cửa hàng bán rau củ",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "おもちゃ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đồ chơi",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "かじ",
+    "kanji": "火事",
+    "romaji": "",
+    "meaning": "hỏa hoạn",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "うるさい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "ồn ào",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "はりがみ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "giấy dán",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "おおぜい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nhiều người",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "しょうゆ",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nước tương",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "さとう",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "đường",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "しお",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "muối",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "ナンプラー",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "nước mắm",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "かぜが　ふきます",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "gió thổi",
+    "example": ""
+  },
+  {
+    "lesson": 1,
+    "kana": "とくい",
+    "kanji": "",
+    "romaji": "",
+    "meaning": "giỏi, sở trường",
+    "example": "じょうず"
+  }
+];
       const KEY = "minna_n5_flashcard_progress_v1";
       let state = {
         known: {},
@@ -6424,6 +7460,22 @@ const GRAMMAR_LESSONS = [
       state.contentType ||= "vocab";
       state.grammarStatus ||= "all";
       state.grammarOrder ||= [];
+      state.commonKnown ||= {};
+      state.commonLesson ||= "all";
+      state.commonStatus ||= "all";
+      state.commonSearch ||= "";
+      state.commonOrder ||= [];
+      function isCommonMode() { return state.contentType === "common"; }
+      function modeKey(field) {
+        return isGrammarMode() ? "grammar" + field[0].toUpperCase() + field.slice(1)
+          : isCommonMode() ? "common" + field[0].toUpperCase() + field.slice(1) : field;
+      }
+      function syncLessonOptions() {
+        lesson.innerHTML = isCommonMode()
+          ? '<option value="all">Tất cả từ thường gặp</option><option value="1">Từ và cụm từ</option><option value="2">Thời gian</option><option value="3">Sức khỏe</option>'
+          : '<option value="all">Tất cả bài 1–25</option>' + Array.from({length:25}, (_,i) => `<option value="${i+1}">Bài ${i+1}</option>`).join("");
+        lesson.value = state[modeKey("lesson")];
+      }
       const $ = (id) => document.getElementById(id);
       const lesson = $("lesson");
       lesson.innerHTML =
@@ -6436,22 +7488,25 @@ const GRAMMAR_LESSONS = [
       $("status").value = state.status || "all";
       $("search").value = state.search || "";
       $("contentType").value = state.contentType;
+      syncLessonOptions();
+      $("status").value = state[modeKey("status")];
+      $("search").value = state[modeKey("search")];
       function isGrammarMode() {
         return state.contentType === "grammar";
       }
       function activeData() {
-        return isGrammarMode() ? GRAMMAR_LESSONS : DATA;
+        return isGrammarMode() ? GRAMMAR_LESSONS : isCommonMode() ? COMMON_VOCAB : DATA;
       }
       function idOf(c) {
-        return isGrammarMode() ? c.id : `${c.lesson}|${c.kana}|${c.kanji}`;
+        return isGrammarMode() ? c.id : `${isCommonMode() ? "common|" : ""}${c.lesson}|${c.kana}|${c.kanji}`;
       }
       function isKnown(c) {
-        return isGrammarMode() ? !!state.grammarKnown[idOf(c)] : !!state.known[idOf(c)];
+        return isGrammarMode() ? !!state.grammarKnown[idOf(c)] : !!state[modeKey("known")][idOf(c)];
       }
       function filtered() {
-        const selectedLesson = isGrammarMode() ? state.grammarLesson : state.lesson;
-        const selectedStatus = isGrammarMode() ? state.grammarStatus : state.status;
-        const selectedSearch = isGrammarMode() ? state.grammarSearch : state.search;
+        const selectedLesson = state[modeKey("lesson")];
+        const selectedStatus = state[modeKey("status")];
+        const selectedSearch = state[modeKey("search")];
         const q = (selectedSearch || "").trim().toLowerCase();
         let a = activeData().filter(
           (c) =>
@@ -6465,7 +7520,7 @@ const GRAMMAR_LESSONS = [
                 .toLowerCase()
                 .includes(q)),
         );
-        const order = isGrammarMode() ? state.grammarOrder : state.order;
+        const order = state[modeKey("order")];
         if (order?.length) {
           const rank = new Map(order.map((x, i) => [x, i]));
           a = [...a].sort(
@@ -6489,7 +7544,7 @@ const GRAMMAR_LESSONS = [
         $("card").classList.toggle("grammar-card-mode", isGrammarMode());
         $("total").textContent = a.length;
         $("allCount").textContent = activeData().length;
-        $("known").textContent = Object.keys(isGrammarMode() ? state.grammarKnown : state.known).length;
+        $("known").textContent = activeData().filter(isKnown).length;
         $("listTitle").textContent = isGrammarMode()
           ? "Danh sách mẫu ngữ pháp trong bộ lọc"
           : "Danh sách từ trong bộ lọc";
@@ -6513,7 +7568,7 @@ const GRAMMAR_LESSONS = [
         const status = isKnown(c)
           ? isGrammarMode() ? "✓ Đã hiểu" : "✓ Đã thuộc"
           : isGrammarMode() ? "• Đang học" : "• Chưa thuộc";
-        const b = `Bài ${c.lesson}`;
+        const b = isCommonMode() ? ["", "Từ và cụm từ", "Thời gian", "Sức khỏe"][c.lesson] : `Bài ${c.lesson}`;
         $("currentLesson").textContent = b;
         $("frontLesson").textContent = b;
         $("backLesson").textContent = b;
@@ -6523,8 +7578,8 @@ const GRAMMAR_LESSONS = [
         $("kanji").textContent = isGrammarMode() ? "Ý nghĩa" : c.kanji || c.kana;
         $("romaji").textContent = isGrammarMode() ? "Ngữ pháp N5" : c.romaji;
         $("meaning").textContent = c.meaning;
-        $("example").hidden = !(isGrammarMode() && c.example);
-        $("example").textContent = isGrammarMode() && c.example ? `Ví dụ: ${c.example}` : "";
+        $("example").hidden = !(!!c.example);
+        $("example").textContent = !!c.example ? `Ví dụ: ${c.example}` : "";
         $("speak").style.visibility = isGrammarMode() ? "hidden" : "visible";
         $("markKnown").textContent = isGrammarMode() ? "✓ Đã hiểu" : "✓ Đã thuộc";
         $("learning").textContent = isGrammarMode() ? "📌 Chưa hiểu" : "📌 Chưa thuộc";
@@ -6600,10 +7655,10 @@ const GRAMMAR_LESSONS = [
         const c = current();
         if (!c) return;
         if (v) {
-          (isGrammarMode() ? state.grammarKnown : state.known)[idOf(c)] = 1;
+          (state[modeKey("known")])[idOf(c)] = 1;
           playTone("correct");
         } else {
-          delete (isGrammarMode() ? state.grammarKnown : state.known)[idOf(c)];
+          delete (state[modeKey("known")])[idOf(c)];
           playTone("wrong");
         }
         save();
@@ -6627,30 +7682,27 @@ const GRAMMAR_LESSONS = [
       $("learning").onclick = () => mark(false);
       $("speak").onclick = speak;
       lesson.onchange = (e) => {
-        if (isGrammarMode()) state.grammarLesson = e.target.value;
-        else state.lesson = e.target.value;
+        state[modeKey("lesson")] = e.target.value;
         state.idx = 0;
-        if (isGrammarMode()) state.grammarOrder = [];
-        else state.order = [];
+        state[modeKey("order")] = [];
         render();
       };
       $("status").onchange = (e) => {
-        if (isGrammarMode()) state.grammarStatus = e.target.value;
-        else state.status = e.target.value;
+        state[modeKey("status")] = e.target.value;
         state.idx = 0;
         render();
       };
       $("search").oninput = (e) => {
-        if (isGrammarMode()) state.grammarSearch = e.target.value;
-        else state.search = e.target.value;
+        state[modeKey("search")] = e.target.value;
         state.idx = 0;
         render();
       };
       $("contentType").onchange = (e) => {
         state.contentType = e.target.value;
-        lesson.value = isGrammarMode() ? state.grammarLesson : state.lesson;
-        $("status").value = isGrammarMode() ? state.grammarStatus : state.status;
-        $("search").value = isGrammarMode() ? state.grammarSearch : state.search;
+        syncLessonOptions();
+        lesson.value = state[modeKey("lesson")];
+        $("status").value = state[modeKey("status")];
+        $("search").value = state[modeKey("search")];
         $("search").placeholder = isGrammarMode()
           ? "Mẫu câu / Ý nghĩa"
           : "Kana / Kanji / Romaji / Nghĩa";
@@ -6663,16 +7715,14 @@ const GRAMMAR_LESSONS = [
           const j = Math.floor(Math.random() * (i + 1));
           [a[i], a[j]] = [a[j], a[i]];
         }
-        if (isGrammarMode()) state.grammarOrder = a;
-        else state.order = a;
+        state[modeKey("order")] = a;
         state.idx = 0;
         render();
       };
       $("reset").onclick = () => {
         const label = isGrammarMode() ? "Đã hiểu" : "Đã thuộc";
         if (confirm(`Xóa toàn bộ trạng thái ${label}?`)) {
-          if (isGrammarMode()) state.grammarKnown = {};
-          else state.known = {};
+          state[modeKey("known")] = {};
           state.idx = 0;
           save();
           render();
