@@ -414,6 +414,7 @@
               <option value="grammar">Ngữ pháp</option>
               <option value="common">Từ vựng thường gặp</option>
               <option value="kanji">Kanji · Hán tự</option>
+              <option value="n5-review">Ôn thi N5</option>
             </select>
             <div class="footer">Từ thường gặp: 129 từ và cụm từ theo bảng LTN5, chia thành từ chung, thời gian và sức khỏe. <a href="https://docs.google.com/spreadsheets/d/1nYFItvcfD91oEd5LY-fmWCM-72H7k6_l7EfpSmR1pn0/edit#gid=1643700422" target="_blank" rel="noopener noreferrer">Xem nguồn</a></div>
           </div>
@@ -7736,6 +7737,11 @@ const GRAMMAR_LESSONS = [
         render();
       };
       $("contentType").onchange = (e) => {
+        if (e.target.value === "n5-review") {
+          e.target.value = state.contentType;
+          window.location.href = "./n5-review.html";
+          return;
+        }
         state.contentType = e.target.value;
         syncLessonOptions();
         lesson.value = state[modeKey("lesson")];
