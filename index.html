@@ -7489,6 +7489,7 @@ const GRAMMAR_LESSONS = [
       state.grammarIdx ||= 0;
       state.grammarRevealed ||= false;
       state.contentType ||= "vocab";
+      if (new URLSearchParams(window.location.search).get("mode") === "n5-review") state.contentType = "n5-review";
       state.grammarStatus ||= "all";
       state.grammarOrder ||= [];
       state.commonKnown ||= {};
@@ -7581,7 +7582,7 @@ const GRAMMAR_LESSONS = [
       }
       function save() {
         localStorage.setItem(KEY, JSON.stringify(state));
-        if(isReviewMode()) localStorage.setItem(REVIEW_KEY, JSON.stringify(state.reviewKnown));
+        
       }
       function current() {
         const a = filtered();
@@ -7713,6 +7714,7 @@ const GRAMMAR_LESSONS = [
           delete (state[modeKey("known")])[idOf(c)];
           playTone("wrong");
         }
+        if (isReviewMode()) localStorage.setItem(REVIEW_KEY, JSON.stringify(state.reviewKnown));
         save();
         render();
       }
@@ -7778,6 +7780,7 @@ const GRAMMAR_LESSONS = [
         const label = isGrammarMode() ? "Đã hiểu" : "Đã thuộc";
         if (confirm(`Xóa toàn bộ trạng thái ${label}?`)) {
           state[modeKey("known")] = {};
+          if (isReviewMode()) localStorage.setItem(REVIEW_KEY, "{}");
           state.idx = 0;
           save();
           render();
