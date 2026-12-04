@@ -394,6 +394,7 @@
       .kanji-card-mode .back .meaning { font-size: 19px; line-height: 1.6; font-weight: 500; text-align: left; }
       .kanji-card-mode .back .example { white-space: pre-line; text-align: left; font-size: 17px; }
       .kanji-card-mode .back .hint { position: static; margin-top: 14px; }
+          .card.grammar-card-mode .example {white-space:pre-line;}
     </style>
   </head>
   <body>
@@ -402,6 +403,7 @@
         <div>
           <span class="badge">JLPT N5 • Minna no Nihongo</span>
           <h1>Flashcards từ vựng, ngữ pháp và Kanji</h1>
+          <a class="btn primary" style="display:inline-block;text-decoration:none;margin-top:8px" href="./n5-review.html">📚 Tổng hợp ôn thi N5</a>
         </div>
       </div>
       <div class="layout">
@@ -414,7 +416,7 @@
               <option value="grammar">Ngữ pháp</option>
               <option value="common">Từ vựng thường gặp</option>
               <option value="kanji">Kanji · Hán tự</option>
-              <option value="n5-review">Ôn thi N5</option>
+              <option value="n5-review">Ôn thi N5 · Flashcard</option>
             </select>
             <div class="footer">Từ thường gặp: 129 từ và cụm từ theo bảng LTN5, chia thành từ chung, thời gian và sức khỏe. <a href="https://docs.google.com/spreadsheets/d/1nYFItvcfD91oEd5LY-fmWCM-72H7k6_l7EfpSmR1pn0/edit#gid=1643700422" target="_blank" rel="noopener noreferrer">Xem nguồn</a></div>
           </div>
@@ -535,6 +537,7 @@
       </section>
     </div>
     <script src="kanji-data.js"></script>
+    <script src="n5-review-data.js"></script>
     <script>
 const GRAMMAR_LESSONS = [
   [1,[
@@ -7466,6 +7469,8 @@ const GRAMMAR_LESSONS = [
           englishFallback: !vietnamese.length,
         };
       }).sort((a,b) => (Number(b.lesson) || 0) - (Number(a.lesson) || 0));
+      const REVIEW_DATA = N5_REVIEW_DATA.map((r,i)=>({id:String(i),lesson:r[0],kana:r[1],kanji:r[1],romaji:"",meaning:r[2],example:r.slice(3).join("\n"),spoken:r[3],searchExtra:r.slice(3).join(" ")}));
+      const REVIEW_KEY = "orijlpt-n5-review-known";
       const KEY = "minna_n5_flashcard_progress_v1";
       let state = {
         known: {},
@@ -7496,18 +7501,25 @@ const GRAMMAR_LESSONS = [
       state.kanjiStatus ||= "all";
       state.kanjiSearch ||= "";
       state.kanjiOrder ||= [];
+      state.reviewKnown = {};
+      try { state.reviewKnown = JSON.parse(localStorage.getItem(REVIEW_KEY)||"{}") || {}; } catch(e) {}
+      state.reviewLesson ||= "all";
+      state.reviewStatus ||= "all";
+      state.reviewSearch ||= "";
+      state.reviewOrder ||= [];
+      function isReviewMode() { return state.contentType === "n5-review"; }
       function isKanjiMode() { return state.contentType === "kanji"; }
       function isCommonMode() { return state.contentType === "common"; }
       function modeKey(field) {
-        return isGrammarMode() ? "grammar" + field[0].toUpperCase() + field.slice(1)
+        return isReviewMode() ? "review" + field[0].toUpperCase() + field.slice(1) : isGrammarMode() ? "grammar" + field[0].toUpperCase() + field.slice(1)
           : isKanjiMode() ? "kanji" + field[0].toUpperCase() + field.slice(1)
           : isCommonMode() ? "common" + field[0].toUpperCase() + field.slice(1) : field;
       }
       function syncLessonOptions() {
-        $("lessonLabel").textContent = isKanjiMode() ? "Trình độ JLPT" : "Bài học";
+        $("lessonLabel").textContent = isReviewMode() ? "Chủ đề" : isKanjiMode() ? "Trình độ JLPT" : "Bài học";
         $("search").placeholder = isKanjiMode() ? "Kanji / Hán Việt / On / Kun / Nghĩa / Bộ thủ" : isGrammarMode() ? "Mẫu câu / Ý nghĩa" : "Kana / Kanji / Romaji / Nghĩa";
         $("kanjiSource").hidden = !isKanjiMode();
-        lesson.innerHTML = isKanjiMode()
+        lesson.innerHTML = isReviewMode() ? '<option value="all">Tất cả chủ đề</option>' + [...new Set(REVIEW_DATA.map(c=>c.lesson))].map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("") : isKanjiMode()
           ? '<option value="all">Tất cả 2.136 Kanji</option>' + [5,4,3,2,1].map(n => `<option value="${n}">N${n}</option>`).join("") + '<option value="unclassified">Chưa phân loại JLPT</option>'
           : isCommonMode()
           ? '<option value="all">Tất cả từ thường gặp</option><option value="1">Từ và cụm từ</option><option value="2">Thời gian</option><option value="3">Sức khỏe</option>'
@@ -7533,10 +7545,10 @@ const GRAMMAR_LESSONS = [
         return state.contentType === "grammar";
       }
       function activeData() {
-        return isGrammarMode() ? GRAMMAR_LESSONS : isCommonMode() ? COMMON_VOCAB : isKanjiMode() ? KANJI_DATA : DATA;
+        return isReviewMode() ? REVIEW_DATA : isGrammarMode() ? GRAMMAR_LESSONS : isCommonMode() ? COMMON_VOCAB : isKanjiMode() ? KANJI_DATA : DATA;
       }
       function idOf(c) {
-        return isGrammarMode() || isKanjiMode() ? c.id : `${isCommonMode() ? "common|" : ""}${c.lesson}|${c.kana}|${c.kanji}`;
+        return isReviewMode() || isGrammarMode() || isKanjiMode() ? c.id : `${isCommonMode() ? "common|" : ""}${c.lesson}|${c.kana}|${c.kanji}`;
       }
       function isKnown(c) {
         return isGrammarMode() ? !!state.grammarKnown[idOf(c)] : !!state[modeKey("known")][idOf(c)];
@@ -7569,6 +7581,7 @@ const GRAMMAR_LESSONS = [
       }
       function save() {
         localStorage.setItem(KEY, JSON.stringify(state));
+        if(isReviewMode()) localStorage.setItem(REVIEW_KEY, JSON.stringify(state.reviewKnown));
       }
       function current() {
         const a = filtered();
@@ -7579,12 +7592,12 @@ const GRAMMAR_LESSONS = [
       function render() {
         const a = filtered(),
           c = current();
-        $("card").classList.toggle("grammar-card-mode", isGrammarMode());
+        $("card").classList.toggle("grammar-card-mode", isGrammarMode() || isReviewMode());
         $("card").classList.toggle("kanji-card-mode", isKanjiMode());
         $("total").textContent = a.length;
         $("allCount").textContent = activeData().length;
         $("known").textContent = activeData().filter(isKnown).length;
-        $("listTitle").textContent = isGrammarMode()
+        $("listTitle").textContent = isReviewMode() ? "Danh sách ôn thi N5 trong bộ lọc" : isGrammarMode()
           ? "Danh sách mẫu ngữ pháp trong bộ lọc"
           : isKanjiMode() ? "Danh sách Kanji trong bộ lọc" : "Danh sách từ trong bộ lọc";
         $("counter").textContent = a.length
@@ -7607,14 +7620,14 @@ const GRAMMAR_LESSONS = [
         const status = isKnown(c)
           ? isGrammarMode() ? "✓ Đã hiểu" : "✓ Đã thuộc"
           : isGrammarMode() ? "• Đang học" : "• Chưa thuộc";
-        const b = isKanjiMode() ? (c.lesson === "unclassified" ? "Chưa phân loại JLPT" : `JLPT N${c.lesson}`) : isCommonMode() ? ["", "Từ và cụm từ", "Thời gian", "Sức khỏe"][c.lesson] : `Bài ${c.lesson}`;
+        const b = isReviewMode() ? c.lesson : isKanjiMode() ? (c.lesson === "unclassified" ? "Chưa phân loại JLPT" : `JLPT N${c.lesson}`) : isCommonMode() ? ["", "Từ và cụm từ", "Thời gian", "Sức khỏe"][c.lesson] : `Bài ${c.lesson}`;
         $("currentLesson").textContent = b;
         $("frontLesson").textContent = b;
         $("backLesson").textContent = b;
         $("frontStatus").textContent = status;
         $("backStatus").textContent = status;
         $("kana").textContent = isGrammarMode() ? c.pattern : c.kana;
-        $("kanji").textContent = isGrammarMode() ? "Ý nghĩa" : c.kanji || c.kana;
+        $("kanji").textContent = isReviewMode() ? "" : isGrammarMode() ? "Ý nghĩa" : c.kanji || c.kana;
         $("romaji").textContent = isGrammarMode() ? "Ngữ pháp N5" : isKanjiMode() ? `Hán Việt: ${c.romaji || "—"}` : c.romaji;
         $("meaning").textContent = isKanjiMode() && c.englishFallback ? `Nghĩa tiếng Anh: ${c.meaning}` : c.meaning;
         $("example").hidden = !(!!c.example);
@@ -7626,7 +7639,7 @@ const GRAMMAR_LESSONS = [
         save();
       }
       function renderTable(a) {
-        const headers = isGrammarMode()
+        const headers = isReviewMode() ? ["#", "Mẫu câu", "Chủ đề", "Ý nghĩa", "TT"] : isGrammarMode()
           ? ["#", "Mẫu câu", "Loại", "Ý nghĩa", "TT"]
           : isKanjiMode() ? ["#", "Kanji", "Hán Việt", "Nghĩa", "TT"] : ["#", "Từ", "Kanji", "Nghĩa", "TT"];
         $("table").innerHTML =
@@ -7634,7 +7647,7 @@ const GRAMMAR_LESSONS = [
           a
             .map(
               (c, i) =>
-                `<div class="tr" data-i="${i}"><div>${i + 1}</div><div>${esc(isGrammarMode() ? c.pattern : c.kana)}</div><div>${esc(isGrammarMode() ? "Ngữ pháp" : isKanjiMode() ? c.romaji : c.kanji || "—")}</div><div>${esc(c.meaning)}</div><div class="${isKnown(c) ? "known" : ""}">${isKnown(c) ? isGrammarMode() ? "Đã hiểu" : "Đã thuộc" : "Học"}</div></div>`,
+                `<div class="tr" data-i="${i}"><div>${i + 1}</div><div>${esc(isGrammarMode() ? c.pattern : c.kana)}</div><div>${esc(isReviewMode() ? c.lesson : isGrammarMode() ? "Ngữ pháp" : isKanjiMode() ? c.romaji : c.kanji || "—")}</div><div>${esc(c.meaning)}</div><div class="${isKnown(c) ? "known" : ""}">${isKnown(c) ? isGrammarMode() ? "Đã hiểu" : "Đã thuộc" : "Học"}</div></div>`,
             )
             .join("");
         document.querySelectorAll(".tr[data-i]").forEach(
@@ -7708,7 +7721,7 @@ const GRAMMAR_LESSONS = [
         if (!c || isGrammarMode() || !("speechSynthesis" in window)) return;
         speechSynthesis.cancel();
         const u = new SpeechSynthesisUtterance(
-          (isKanjiMode() ? c.spoken.replace(/[.\-]/g, "") : c.kana).replace(/[［\[].*?[］\]]/g, ""),
+          (isReviewMode() ? c.spoken : isKanjiMode() ? c.spoken.replace(/[.\-]/g, "") : c.kana).replace(/[［\[].*?[］\]]/g, ""),
         );
         u.lang = "ja-JP";
         u.rate = 0.82;
@@ -7738,9 +7751,7 @@ const GRAMMAR_LESSONS = [
       };
       $("contentType").onchange = (e) => {
         if (e.target.value === "n5-review") {
-          e.target.value = state.contentType;
-          window.location.href = "./n5-review.html";
-          return;
+          try { state.reviewKnown = JSON.parse(localStorage.getItem(REVIEW_KEY)||"{}") || {}; } catch(e) {}
         }
         state.contentType = e.target.value;
         syncLessonOptions();
