@@ -1,0 +1,492 @@
+const KEY = "minna_n5_flashcard_progress_v1";
+let saved = {};
+try {
+  const value = JSON.parse(localStorage.getItem(KEY) || "{}");
+  if (value && typeof value === "object" && !Array.isArray(value)) saved = value;
+} catch (e) {}
+// The existing N5 key and card IDs are retained when migrating old progress.
+const progress = saved.version === 2 && saved.levels && typeof saved.levels === "object"
+  ? saved : {version: 2, level: "N5", levels: {N5: saved}};
+if (!["N5", "N4"].includes(progress.level)) progress.level = "N5";
+let state;
+function initLevel() {
+  const existing = progress.levels[progress.level];
+  state = existing && typeof existing === "object" && !Array.isArray(existing) ? existing : {};
+  progress.levels[progress.level] = state;
+  state.idx = Number.isInteger(state.idx) ? state.idx : 0;
+  state.grammarIdx = Number.isInteger(state.grammarIdx) ? state.grammarIdx : 0;
+  state.grammarRevealed = false;
+  if (!["vocab", "common", "grammar", "kanji"].includes(state.contentType)) state.contentType = "vocab";
+  for (const prefix of ["", "grammar", "common", "kanji"]) {
+    const key = field => prefix ? prefix + field[0].toUpperCase() + field.slice(1) : field;
+    if (!state[key("known")] || typeof state[key("known")] !== "object" || Array.isArray(state[key("known")])) state[key("known")] = {};
+    state[key("lesson")] ||= "all";
+    state[key("status")] ||= "all";
+    if (typeof state[key("search")] !== "string") state[key("search")] = "";
+    if (!Array.isArray(state[key("order")])) state[key("order")] = [];
+  }
+}
+initLevel();
+const $ = (id) => document.getElementById(id);
+const lesson = $("lesson");
+const grammarLesson = $("grammarLesson");
+const N5_COMMON_TOPICS = {1: "Từ và cụm từ", 2: "Thời gian", 3: "Sức khỏe"};
+function isN4() { return progress.level === "N4"; }
+function isKanjiMode() { return state.contentType === "kanji"; }
+function isCommonMode() { return state.contentType === "common"; }
+function grammarData() { return isN4() ? N4_GRAMMAR : GRAMMAR_LESSONS; }
+function commonTopics() { return isN4() ? N4_COMMON_TOPICS : N5_COMMON_TOPICS; }
+function modeKey(field) {
+  return isGrammarMode() ? "grammar" + field[0].toUpperCase() + field.slice(1)
+    : isKanjiMode() ? "kanji" + field[0].toUpperCase() + field.slice(1)
+    : isCommonMode() ? "common" + field[0].toUpperCase() + field.slice(1) : field;
+}
+function lessonLabel(value) {
+  return isKanjiMode() ? `Nhóm ${value}` : isCommonMode() ? commonTopics()[value] : `Bài ${value}`;
+}
+function lessonOptions(data, label, allLabel) {
+  return `<option value="all">${esc(allLabel)}</option>` + [...new Set(data.map(c => c.lesson))]
+    .sort((a, b) => Number(a) - Number(b))
+    .map(n => `<option value="${esc(n)}">${esc(label(n))}</option>`).join("");
+}
+function syncLessonOptions() {
+  $("lessonLabel").textContent = isKanjiMode() ? "Nhóm Kanji (tối đa 10 chữ)" : isCommonMode() ? "Chủ đề" : "Bài học";
+  $("search").placeholder = isKanjiMode() ? "Chữ / On / Kun / Hán Việt / Từ ghép / Nghĩa"
+    : isGrammarMode() ? "Mẫu câu / Ý nghĩa / Ví dụ" : "Kana / Kanji / Romaji / Nghĩa";
+  const all = isKanjiMode() ? `Tất cả ${activeData().length} chữ ${progress.level}`
+    : isCommonMode() ? "Tất cả chủ đề" : `Tất cả bài ${isN4() ? "26–50" : "1–25"}`;
+  lesson.innerHTML = lessonOptions(activeData(), lessonLabel, all);
+  if (state[modeKey("lesson")] !== "all" && !activeData().some(c => String(c.lesson) === String(state[modeKey("lesson")]))) state[modeKey("lesson")] = "all";
+  lesson.value = state[modeKey("lesson")];
+  $("contentNote").innerHTML = isKanjiMode()
+    ? `${activeData().length} chữ ${progress.level} · Âm On, âm Kun, Hán Việt và từ ghép có ví dụ.<br>Từ ghép dùng để minh họa, có thể thuộc cấp cao hơn. <a href="STUDY-DATA-SOURCES.md" target="_blank" rel="noopener noreferrer">Nguồn dữ liệu</a>`
+    : isCommonMode() && !isN4()
+      ? '129 từ và cụm từ theo bảng LTN5, chia thành từ chung, thời gian và sức khỏe. <a href="https://docs.google.com/spreadsheets/d/1nYFItvcfD91oEd5LY-fmWCM-72H7k6_l7EfpSmR1pn0/edit#gid=1643700422" target="_blank" rel="noopener noreferrer">Xem nguồn</a>'
+      : isN4() ? `${activeData().length} ${isGrammarMode() ? "mẫu ngữ pháp" : "từ và cụm từ"} thực hành ${isCommonMode() ? "theo chủ đề" : "theo bài 26–50"}, có ví dụ và bản dịch tiếng Việt. Bộ học chọn lọc, tiếp tục mở rộng.`
+      : "Nội dung N5 hiện có · Bài 1–25.";
+}
+function syncControls() {
+  $("level").value = progress.level;
+  $("levelBadge").textContent = `JLPT ${progress.level} • Bài ${isN4() ? "26–50" : "1–25"}`;
+  $("contentType").value = state.contentType;
+  syncLessonOptions();
+  $("status").value = state[modeKey("status")];
+  $("search").value = state[modeKey("search")];
+  grammarLesson.innerHTML = lessonOptions(grammarData(), n => `Bài ${n}`, "Tất cả bài");
+  grammarLesson.value = state.grammarLesson;
+  $("grammarSearch").value = state.grammarSearch;
+}
+function isGrammarMode() {
+  return state.contentType === "grammar";
+}
+function activeData() {
+  return isKanjiMode() ? KANJI_DATA.filter(c => c.level === progress.level)
+    : isGrammarMode() ? grammarData() : isCommonMode() ? (isN4() ? N4_COMMON : COMMON_VOCAB) : (isN4() ? N4_VOCAB : DATA);
+}
+function idOf(c) {
+  return isGrammarMode() || isKanjiMode() || isN4() ? c.id : `${isCommonMode() ? "common|" : ""}${c.lesson}|${c.kana}|${c.kanji}`;
+}
+function isKnown(c) {
+  return isGrammarMode() ? !!state.grammarKnown[idOf(c)] : !!state[modeKey("known")][idOf(c)];
+}
+function filtered() {
+  const selectedLesson = state[modeKey("lesson")];
+  const selectedStatus = state[modeKey("status")];
+  const selectedSearch = state[modeKey("search")];
+  const q = (selectedSearch || "").trim().toLowerCase();
+  let a = activeData().filter(
+    (c) =>
+      (selectedLesson === "all" || String(c.lesson) === String(selectedLesson)) &&
+      (selectedStatus === "all" ||
+        (selectedStatus === "known" && isKnown(c)) ||
+        (selectedStatus === "learning" && !isKnown(c))) &&
+      (!q ||
+        [c.kana || c.pattern, c.kanji, c.romaji, c.meaning, c.example, c.translation,
+          c.character, c.hanViet, ...(c.on || []), ...(c.on || []).map(katakana), ...(c.kun || []),
+          ...(c.kun || []).map(x => x.replace(/[.\-]/g, "")),
+          ...(c.words || []).flatMap(w => [w.word, w.reading, w.meaning, w.example, w.translation])]
+          .join(" ")
+          .toLowerCase()
+          .includes(q)),
+  );
+  const order = state[modeKey("order")];
+  if (order?.length) {
+    const rank = new Map(order.map((x, i) => [x, i]));
+    a = [...a].sort(
+      (x, y) => (rank.get(idOf(x)) ?? 1e9) - (rank.get(idOf(y)) ?? 1e9),
+    );
+  }
+  return a;
+}
+function save() {
+  try { localStorage.setItem(KEY, JSON.stringify(progress)); } catch (e) {}
+}
+function current() {
+  const a = filtered();
+  if (!a.length) return null;
+  state.idx = Math.max(0, Math.min(state.idx, a.length - 1));
+  return a[state.idx];
+}
+function render() {
+  const a = filtered(),
+    c = current();
+  $("card").classList.toggle("grammar-card-mode", isGrammarMode());
+  $("card").classList.toggle("kanji-card-mode", isKanjiMode());
+  $("card").classList.toggle("vocab-example-mode", !isKanjiMode() && !isGrammarMode() && !!c?.example);
+  $("totalLabel").textContent = isKanjiMode() ? "Tổng chữ" : isGrammarMode() ? "Tổng mẫu" : "Tổng từ";
+  $("total").textContent = a.length;
+  $("allCount").textContent = activeData().length;
+  $("known").textContent = activeData().filter(isKnown).length;
+  $("listTitle").textContent = isKanjiMode() ? `Kanji ${progress.level} trong bộ lọc` : isGrammarMode()
+    ? "Danh sách mẫu ngữ pháp trong bộ lọc"
+    : "Danh sách từ trong bộ lọc";
+  $("counter").textContent = a.length
+    ? `${state.idx + 1} / ${a.length}`
+    : "0 / 0";
+  $("bar").style.width = a.length
+    ? `${((state.idx + 1) / a.length) * 100}%`
+    : "0%";
+  $("card").classList.remove("flipped");
+  $("card").setAttribute("aria-expanded", "false");
+  $("card").querySelector(".front").inert = false;
+  $("card").querySelector(".back").inert = true;
+  $("kanjiDetails").hidden = !isKanjiMode() || !c;
+  $("kanjiDetails").innerHTML = "";
+  $("card").querySelector(".back").scrollTop = 0;
+  if (!c) {
+    $("kana").textContent = "Không có nội dung phù hợp";
+    $("kanji").textContent = "";
+    $("romaji").textContent = "";
+    $("meaning").textContent = "";
+    $("example").hidden = true;
+    $("currentLesson").textContent = "";
+    for (const id of ["frontLesson", "backLesson", "frontStatus", "backStatus"]) $(id).textContent = "";
+    $("speak").disabled = true;
+    renderTable(a);
+    save();
+    return;
+  }
+  const status = isKnown(c)
+    ? isGrammarMode() ? "✓ Đã hiểu" : "✓ Đã thuộc"
+    : isGrammarMode() ? "• Đang học" : "• Chưa thuộc";
+  const b = `${progress.level} · ${lessonLabel(c.lesson)}`;
+  $("currentLesson").textContent = b;
+  $("frontLesson").textContent = b;
+  $("backLesson").textContent = b;
+  $("frontStatus").textContent = status;
+  $("backStatus").textContent = status;
+  $("kana").textContent = isKanjiMode() ? c.character : isGrammarMode() ? c.pattern : c.kana;
+  $("kanji").textContent = isKanjiMode() ? c.character : isGrammarMode() ? "Ý nghĩa" : c.kanji || c.kana;
+  $("romaji").textContent = isKanjiMode() ? `Hán Việt: ${c.hanViet} · ${c.strokes} nét` : isGrammarMode() ? `Ngữ pháp ${progress.level}` : c.romaji;
+  $("meaning").textContent = c.meaning;
+  $("example").hidden = !c.example || isKanjiMode();
+  $("example").textContent = c.example ? `Ví dụ: ${c.example}${c.translation ? `\n${c.translation}` : ""}` : "";
+  if (isKanjiMode()) renderKanjiDetails(c);
+  $("speak").style.visibility = isGrammarMode() ? "hidden" : "visible";
+  $("speak").disabled = false;
+  $("speak").textContent = isKanjiMode() ? "🔊 Nghe từ ghép đầu tiên" : "🔊 Phát âm";
+  $("markKnown").textContent = isGrammarMode() ? "✓ Đã hiểu" : "✓ Đã thuộc";
+  $("learning").textContent = isGrammarMode() ? "📌 Chưa hiểu" : "📌 Chưa thuộc";
+  renderTable(a);
+  save();
+}
+function katakana(text) {
+  return text.replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 0x60));
+}
+function renderKanjiDetails(c) {
+  $("kanjiDetails").innerHTML = `
+    <div class="readings">
+      <div class="reading"><b>Âm On · 音読み</b><span lang="ja">${esc(c.on.map(katakana).join("、") || "Không có âm On trong dữ liệu")}</span></div>
+      <div class="reading"><b>Âm Kun · 訓読み</b><span lang="ja">${esc(c.kun.join("、") || "Không có âm Kun trong dữ liệu")}</span></div>
+    </div>
+    <p class="kanji-note">Dấu chấm tách phần chữ Hán với đuôi kana: た.べる → 食べる. Cách đọc trong từ ghép có thể biến âm hoặc là cách đọc đặc biệt; hãy nghe cả từ.</p>
+    <h3>Từ ghép và ví dụ</h3>
+    <div class="compound-list">${c.words.map((w, i) => `
+      <section class="compound">
+        <div class="compound-heading"><span class="compound-word" lang="ja">${esc(w.word)}</span><button type="button" class="btn sound-btn" data-word-sound="${i}" aria-label="Nghe từ ${esc(w.word)}">🔊</button></div>
+        <div class="compound-reading" lang="ja">${esc(w.reading)}</div>
+        <div>${esc(w.meaning)}</div>
+        <p lang="ja">${esc(w.example)} <button type="button" class="btn sound-btn" data-example-sound="${i}" aria-label="Nghe câu ví dụ của ${esc(w.word)}">🔊</button></p>
+        <p class="translation">${esc(w.translation)}</p>
+      </section>`).join("")}</div>`;
+  $("kanjiDetails").querySelectorAll("[data-word-sound], [data-example-sound]").forEach(button => {
+    button.onclick = e => {
+      e.stopPropagation();
+      const isExample = button.dataset.exampleSound !== undefined;
+      const word = c.words[Number(isExample ? button.dataset.exampleSound : button.dataset.wordSound)];
+      speakText(isExample ? word.example : word.reading);
+    };
+  });
+}
+function renderTable(a) {
+  const headers = isKanjiMode() ? ["#", "Kanji", "Hán Việt", "Nghĩa", "TT"] : isGrammarMode()
+    ? ["#", "Mẫu câu", "Loại", "Ý nghĩa", "TT"]
+    : ["#", "Từ", "Kanji", "Nghĩa", "TT"];
+  $("table").innerHTML =
+    `<div class="tr head">${headers.map((header) => `<div>${header}</div>`).join("")}</div>` +
+    a
+      .map(
+        (c, i) =>
+          `<div class="tr" data-i="${i}" tabindex="0" role="button" aria-label="Mở thẻ ${esc(c.character || c.pattern || c.kana)}"><div>${i + 1}</div><div>${esc(isKanjiMode() ? c.character : isGrammarMode() ? c.pattern : c.kana)}</div><div>${esc(isKanjiMode() ? c.hanViet : isGrammarMode() ? "Ngữ pháp" : c.kanji || "—")}</div><div>${esc(c.meaning)}</div><div class="${isKnown(c) ? "known" : ""}">${isKnown(c) ? isGrammarMode() ? "Đã hiểu" : "Đã thuộc" : "Học"}</div></div>`,
+      )
+      .join("");
+  document.querySelectorAll(".tr[data-i]").forEach(
+    (r) => {
+      r.onclick = () => {
+        state.idx = +r.dataset.i;
+        render();
+      };
+      r.onkeydown = e => {
+        if (e.key === "Enter" || e.code === "Space") { e.preventDefault(); e.stopPropagation(); r.onclick(); $("card").focus(); }
+      };
+    },
+  );
+}
+function esc(s) {
+  return String(s).replace(
+    /[&<>"]/g,
+    (m) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[m],
+  );
+}
+function move(d) {
+  const a = filtered();
+  if (!a.length) return;
+  state.idx = (state.idx + d + a.length) % a.length;
+  render();
+}
+function playTone(type) {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    const ctx = new AudioCtx();
+    const now = ctx.currentTime;
+
+    const tone = (freq, start, dur, vol = 0.12, typeName = "sine") => {
+      const osc = ctx.createOscillator();
+      const gain = ctx.createGain();
+      osc.type = typeName;
+      osc.frequency.setValueAtTime(freq, now + start);
+      gain.gain.setValueAtTime(0.0001, now + start);
+      gain.gain.exponentialRampToValueAtTime(vol, now + start + 0.01);
+      gain.gain.exponentialRampToValueAtTime(0.0001, now + start + dur);
+      osc.connect(gain);
+      gain.connect(ctx.destination);
+      osc.start(now + start);
+      osc.stop(now + start + dur + 0.03);
+    };
+
+    if (type === "correct") {
+      tone(523.25, 0.0, 0.13, 0.11, "sine");
+      tone(659.25, 0.11, 0.13, 0.11, "sine");
+      tone(783.99, 0.22, 0.2, 0.13, "sine");
+    } else {
+      tone(220.0, 0.0, 0.18, 0.1, "square");
+      tone(164.81, 0.15, 0.26, 0.09, "square");
+    }
+
+    setTimeout(() => ctx.close().catch(() => {}), 700);
+  } catch (e) {}
+}
+function mark(v) {
+  const c = current();
+  if (!c) return;
+  if (v) {
+    (state[modeKey("known")])[idOf(c)] = 1;
+    playTone("correct");
+  } else {
+    delete (state[modeKey("known")])[idOf(c)];
+    playTone("wrong");
+  }
+  save();
+  render();
+}
+function speak() {
+  const c = current();
+  if (!c || isGrammarMode() || !("speechSynthesis" in window)) return;
+  speakText(isKanjiMode() ? c.words[0].reading : c.kana.replace(/[［\[].*?[］\]]/g, ""));
+}
+function speakText(text) {
+  if (!("speechSynthesis" in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = "ja-JP";
+  u.rate = 0.82;
+  window.speechSynthesis.speak(u);
+}
+function flipCard() {
+  const flipped = $("card").classList.toggle("flipped");
+  $("card").setAttribute("aria-expanded", String(flipped));
+  // Only the visible face is keyboard-accessible, including its sound buttons.
+  $("card").querySelector(".front").inert = flipped;
+  $("card").querySelector(".back").inert = !flipped;
+}
+$("card").onclick = flipCard;
+$("prev").onclick = () => move(-1);
+$("next").onclick = () => move(1);
+$("markKnown").onclick = () => mark(true);
+$("learning").onclick = () => mark(false);
+$("speak").onclick = speak;
+lesson.onchange = (e) => {
+  state[modeKey("lesson")] = e.target.value;
+  state.idx = 0;
+  state[modeKey("order")] = [];
+  render();
+};
+$("status").onchange = (e) => {
+  state[modeKey("status")] = e.target.value;
+  state.idx = 0;
+  render();
+};
+$("search").oninput = (e) => {
+  state[modeKey("search")] = e.target.value;
+  state.idx = 0;
+  render();
+};
+$("contentType").onchange = (e) => {
+  state.contentType = e.target.value;
+  syncLessonOptions();
+  lesson.value = state[modeKey("lesson")];
+  $("status").value = state[modeKey("status")];
+  $("search").value = state[modeKey("search")];
+  state.idx = 0;
+  render();
+};
+$("level").onchange = e => {
+  if (!["N5", "N4"].includes(e.target.value)) return;
+  if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+  const contentType = state.contentType;
+  progress.level = e.target.value;
+  initLevel();
+  state.contentType = contentType;
+  syncControls();
+  render();
+  renderGrammar();
+};
+$("shuffle").onclick = () => {
+  const a = filtered().map(idOf);
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  state[modeKey("order")] = a;
+  state.idx = 0;
+  render();
+};
+$("reset").onclick = () => {
+  const label = isGrammarMode() ? "Đã hiểu" : "Đã thuộc";
+  if (confirm(`Xóa tiến độ ${label} của mục ${$("contentType").selectedOptions[0].textContent} (${progress.level})?`)) {
+    state[modeKey("known")] = {};
+    state.idx = 0;
+    save();
+    render();
+  }
+};
+document.addEventListener("keydown", (e) => {
+  if (e.target.closest("input,select,textarea,button,[contenteditable='true'],.tr[data-i]")) return;
+  if (e.code === "Space" || (e.key === "Enter" && e.target === $("card"))) {
+    e.preventDefault();
+    flipCard();
+  } else if (e.key === "ArrowLeft") move(-1);
+  else if (e.key === "ArrowRight") move(1);
+  else if (e.key.toLowerCase() === "k") mark(true);
+  else if (e.key.toLowerCase() === "s") speak();
+});
+// Khu học ngữ pháp: giữ tiến độ riêng, nhưng dùng cùng localStorage với từ vựng.
+function grammarFiltered() {
+  const q = state.grammarSearch.trim().toLowerCase();
+  return grammarData().filter(
+    (g) =>
+      (state.grammarLesson === "all" || String(g.lesson) === String(state.grammarLesson)) &&
+      (!q || `${g.pattern} ${g.meaning}`.toLowerCase().includes(q)),
+  );
+}
+function grammarCurrent() {
+  const items = grammarFiltered();
+  if (!items.length) return null;
+  state.grammarIdx = Math.max(0, Math.min(state.grammarIdx, items.length - 1));
+  return items[state.grammarIdx];
+}
+function renderGrammar() {
+  const items = grammarFiltered();
+  const item = grammarCurrent();
+  const learned = grammarData().filter(c => state.grammarKnown[c.id]).length;
+  $("grammarCounter").textContent = items.length ? `${state.grammarIdx + 1} / ${items.length}` : "0 / 0";
+  $("grammarStats").textContent = `${learned} / ${grammarData().length} mẫu đã hiểu`;
+  $("grammarBar").style.width = items.length ? `${((state.grammarIdx + 1) / items.length) * 100}%` : "0%";
+  if (!item) {
+    $("grammarLessonBadge").textContent = "Không có kết quả";
+    $("grammarPattern").textContent = "Thử đổi bộ lọc hoặc từ khóa";
+    $("grammarMeaning").textContent = "";
+    $("grammarList").innerHTML = "";
+    return;
+  }
+  $("grammarLessonBadge").textContent = `Bài ${item.lesson}${state.grammarKnown[item.id] ? " • Đã hiểu" : ""}`;
+  $("grammarPattern").textContent = item.pattern;
+  $("grammarMeaning").textContent = state.grammarRevealed ? item.meaning : "?";
+  $("grammarTip").textContent = state.grammarRevealed
+    ? "Đọc lại: mẫu này dùng khi nào? Bấm để ẩn nghĩa và tự kiểm tra."
+    : "Tự nói nghĩa trước, rồi bấm vào thẻ hoặc “Hiện đáp án”.";
+  $("grammarReveal").textContent = state.grammarRevealed ? "Ẩn đáp án" : "Hiện đáp án";
+  $("grammarKnown").textContent = state.grammarKnown[item.id] ? "✓ Đã hiểu" : "✓ Đánh dấu đã hiểu";
+  $("grammarList").innerHTML = items
+    .map((g, index) => `<button class="grammar-item ${index === state.grammarIdx ? "active" : ""}" data-grammar-index="${index}"><b>${esc(g.pattern)}</b><span>${esc(g.meaning)}</span>${state.grammarKnown[g.id] ? '<em class="known">✓ Đã hiểu</em>' : ""}</button>`)
+    .join("");
+  document.querySelectorAll("[data-grammar-index]").forEach((button) => {
+    button.onclick = () => {
+      state.grammarIdx = Number(button.dataset.grammarIndex);
+      state.grammarRevealed = false;
+      renderGrammar();
+      save();
+    };
+  });
+}
+function grammarMove(distance) {
+  const items = grammarFiltered();
+  if (!items.length) return;
+  state.grammarIdx = (state.grammarIdx + distance + items.length) % items.length;
+  state.grammarRevealed = false;
+  renderGrammar();
+  save();
+}
+function toggleGrammarAnswer() {
+  if (!grammarCurrent()) return;
+  state.grammarRevealed = !state.grammarRevealed;
+  renderGrammar();
+  save();
+}
+$("grammarCard").onclick = toggleGrammarAnswer;
+$("grammarCard").onkeydown = (e) => {
+  if (e.code === "Space" || e.key === "Enter") {
+    e.preventDefault();
+    toggleGrammarAnswer();
+  }
+};
+$("grammarPrev").onclick = () => grammarMove(-1);
+$("grammarNext").onclick = () => grammarMove(1);
+$("grammarReveal").onclick = toggleGrammarAnswer;
+$("grammarKnown").onclick = () => {
+  const item = grammarCurrent();
+  if (!item) return;
+  if (state.grammarKnown[item.id]) delete state.grammarKnown[item.id];
+  else state.grammarKnown[item.id] = 1;
+  state.grammarRevealed = true;
+  renderGrammar();
+  save();
+};
+grammarLesson.onchange = (e) => {
+  state.grammarLesson = e.target.value;
+  state.grammarIdx = 0;
+  state.grammarRevealed = false;
+  renderGrammar();
+  save();
+};
+$("grammarSearch").oninput = (e) => {
+  state.grammarSearch = e.target.value;
+  state.grammarIdx = 0;
+  state.grammarRevealed = false;
+  renderGrammar();
+  save();
+};
+syncControls();
+render();
+renderGrammar();
