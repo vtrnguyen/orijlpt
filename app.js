@@ -42,11 +42,12 @@ function modeKey(field) {
     : isCommonMode() ? "common" + field[0].toUpperCase() + field.slice(1) : field;
 }
 function lessonLabel(value) {
-  return isKanjiMode() ? `Nhóm ${value}` : isCommonMode() ? commonTopics()[value] : `Bài ${value}`;
+  return isKanjiMode() ? `Nhóm ${value}` : isCommonMode() ? commonTopics()[value]
+    : String(value).startsWith("extra-") ? `Từ N5 bổ sung · Nhóm ${String(value).slice(6)}` : `Bài ${value}`;
 }
 function lessonOptions(data, label, allLabel) {
   return `<option value="all">${esc(allLabel)}</option>` + [...new Set(data.map(c => c.lesson))]
-    .sort((a, b) => Number(a) - Number(b))
+    .sort((a, b) => String(a).localeCompare(String(b), "vi", {numeric: true}))
     .map(n => `<option value="${esc(n)}">${esc(label(n))}</option>`).join("");
 }
 function syncLessonOptions() {
@@ -54,16 +55,18 @@ function syncLessonOptions() {
   $("search").placeholder = isKanjiMode() ? "Chữ / On / Kun / Hán Việt / Từ ghép / Nghĩa"
     : isGrammarMode() ? "Mẫu câu / Ý nghĩa / Ví dụ" : "Kana / Kanji / Romaji / Nghĩa";
   const all = isKanjiMode() ? `Tất cả ${activeData().length} chữ ${progress.level}`
-    : isCommonMode() ? "Tất cả chủ đề" : `Tất cả bài ${isN4() ? "26–50" : "1–25"}`;
+    : isCommonMode() ? "Tất cả chủ đề" : !isN4() && !isGrammarMode()
+      ? `Tất cả ${activeData().length.toLocaleString("vi")} từ N5` : `Tất cả bài ${isN4() ? "26–50" : "1–25"}`;
   lesson.innerHTML = lessonOptions(activeData(), lessonLabel, all);
   if (state[modeKey("lesson")] !== "all" && !activeData().some(c => String(c.lesson) === String(state[modeKey("lesson")]))) state[modeKey("lesson")] = "all";
   lesson.value = state[modeKey("lesson")];
   $("contentNote").innerHTML = isKanjiMode()
-    ? `${activeData().length} chữ ${progress.level} · Âm On, âm Kun, Hán Việt và từ ghép có ví dụ.<br>Từ ghép dùng để minh họa, có thể thuộc cấp cao hơn. <a href="STUDY-DATA-SOURCES.md" target="_blank" rel="noopener noreferrer">Nguồn dữ liệu</a>`
+    ? `${activeData().length} chữ ${progress.level} · Học từng chữ với âm On, âm Kun, Hán Việt và từ ghép có ví dụ.<br>Từ ghép ở đây chỉ minh họa cách dùng chữ; bộ Từ vựng có danh sách và tiến độ riêng. <a href="STUDY-DATA-SOURCES.md" target="_blank" rel="noopener noreferrer">Nguồn và phạm vi</a>`
     : isCommonMode() && !isN4()
       ? '129 từ và cụm từ theo bảng LTN5, chia thành từ chung, thời gian và sức khỏe. <a href="https://docs.google.com/spreadsheets/d/1nYFItvcfD91oEd5LY-fmWCM-72H7k6_l7EfpSmR1pn0/edit#gid=1643700422" target="_blank" rel="noopener noreferrer">Xem nguồn</a>'
       : isN4() ? `${activeData().length} ${isGrammarMode() ? "mẫu ngữ pháp" : "từ và cụm từ"} thực hành ${isCommonMode() ? "theo chủ đề" : "theo bài 26–50"}, có ví dụ và bản dịch tiếng Việt. Bộ học chọn lọc, tiếp tục mở rộng.`
-      : "Nội dung N5 hiện có · Bài 1–25.";
+      : isGrammarMode() ? "Ngữ pháp N5 · Bài 1–25."
+      : `${N5_VOCAB.length.toLocaleString("vi")} thẻ từ/cụm từ N5: bài 1–25 và các nhóm bổ sung. Đã gộp thẻ trùng; các dạng từ điển có thể tìm bằng ô tìm kiếm. Không tính từ ghép minh họa trong mục Kanji. <a href="STUDY-DATA-SOURCES.md" target="_blank" rel="noopener noreferrer">Nguồn và phạm vi</a>`;
 }
 function syncControls() {
   $("level").value = progress.level;
@@ -81,13 +84,14 @@ function isGrammarMode() {
 }
 function activeData() {
   return isKanjiMode() ? KANJI_DATA.filter(c => c.level === progress.level)
-    : isGrammarMode() ? grammarData() : isCommonMode() ? (isN4() ? N4_COMMON : COMMON_VOCAB) : (isN4() ? N4_VOCAB : DATA);
+    : isGrammarMode() ? grammarData() : isCommonMode() ? (isN4() ? N4_COMMON : COMMON_VOCAB) : (isN4() ? N4_VOCAB : N5_VOCAB);
 }
 function idOf(c) {
-  return isGrammarMode() || isKanjiMode() || isN4() ? c.id : `${isCommonMode() ? "common|" : ""}${c.lesson}|${c.kana}|${c.kanji}`;
+  return c.id || `${isCommonMode() ? "common|" : ""}${c.lesson}|${c.kana}|${c.kanji}`;
 }
 function isKnown(c) {
-  return isGrammarMode() ? !!state.grammarKnown[idOf(c)] : !!state[modeKey("known")][idOf(c)];
+  const known = state[modeKey("known")];
+  return !!known[idOf(c)] || (c.legacyIds || []).some(id => !!known[id]);
 }
 function filtered() {
   const selectedLesson = state[modeKey("lesson")];
@@ -101,7 +105,7 @@ function filtered() {
         (selectedStatus === "known" && isKnown(c)) ||
         (selectedStatus === "learning" && !isKnown(c))) &&
       (!q ||
-        [c.kana || c.pattern, c.kanji, c.romaji, c.meaning, c.example, c.translation,
+        [c.kana || c.pattern, c.kanji, c.romaji, c.meaning, c.example, c.translation, ...(c.dictionaryForms || []),
           c.character, c.hanViet, ...(c.on || []), ...(c.on || []).map(katakana), ...(c.kun || []),
           ...(c.kun || []).map(x => x.replace(/[.\-]/g, "")),
           ...(c.words || []).flatMap(w => [w.word, w.reading, w.meaning, w.example, w.translation])]
@@ -295,6 +299,7 @@ function mark(v) {
     playTone("correct");
   } else {
     delete (state[modeKey("known")])[idOf(c)];
+    for (const id of c.legacyIds || []) delete state[modeKey("known")][id];
     playTone("wrong");
   }
   save();

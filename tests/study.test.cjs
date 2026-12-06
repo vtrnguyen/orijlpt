@@ -85,9 +85,11 @@ test('N4 has 25 populated lessons, Vietnamese examples, and stable unique card I
 test('Kanji have readings, meanings, compounds containing the character, and translated examples', () => {
   const a = app();
   const rows = a.json('KANJI_DATA');
-  assert.equal(rows.filter(c=>c.level==='N5').length,79);
+  assert.equal(rows.filter(c=>c.level==='N5').length,103);
   assert.equal(rows.filter(c=>c.level==='N4').length,166);
-  assert.equal(new Set(rows.map(c=>c.character)).size,245);
+  assert.equal(new Set(rows.map(c=>c.level+'|'+c.character)).size,269);
+  const expectedN5 = '一二九七人入八十三上下口大女山川土千子小中五六円天手日月木水火出右四左本白目立万今分午友少父北半古外母休先名年気百耳男花見足車会多毎行西何来社言学空金雨安国店東長前南後食校時高週魚買道間話電飲聞語読生新駅書';
+  assert.deepEqual(rows.filter(c=>c.level==='N5').map(c=>c.character).sort(),[...expectedN5].sort());
   for (const c of rows) {
     assert.ok(Array.isArray(c.on) && Array.isArray(c.kun));
     assert.ok(c.on.length + c.kun.length > 0);
@@ -111,7 +113,7 @@ test('Kanji have readings, meanings, compounds containing the character, and tra
       assert.ok(count>0 && count<=10);
       total+=count;
     }
-    assert.equal(total,level==='N5'?79:166);
+    assert.equal(total,level==='N5'?103:166);
   }
 });
 
@@ -196,7 +198,7 @@ test('switching levels cancels speech, restores filters and never mixes lesson r
   assert.match(a.get('example').textContent,/Vì tôi bị đau đầu/);
   a.mode('kanji');a.level('N5');
   assert.equal(a.run('state.contentType'),'kanji');
-  assert.equal(a.run('activeData().length'),79);
+  assert.equal(a.run('activeData().length'),103);
   a.level('N4');assert.equal(a.run('activeData().length'),166);
 });
 
@@ -222,4 +224,60 @@ test('handles unavailable storage and recovers invalid persisted levels/modes', 
   assert.equal(a.run('state.contentType'),'vocab');
   assert.equal(a.get('lesson').value,'all');
   assert.ok(a.run('filtered().length')>0);
+});
+
+test('N5 vocabulary covers every reference entry while retaining every legacy card', () => {
+  const a=app();
+  const reference=JSON.parse(fs.readFileSync(path.join(root,'data/n5-vocab-reference.json'),'utf8'));
+  assert.equal(reference.length,674);
+  assert.equal(a.run('N5_VOCAB.length'),1037);
+  assert.equal(a.run('new Set(N5_VOCAB.map(c=>c.id)).size'),1037);
+  assert.equal(a.run('new Set(N5_VOCAB.map(c=>c.kana+"|"+c.kanji)).size'),1037);
+  assert.deepEqual(a.json('N5_VOCAB.flatMap(c=>c.referenceIds).sort()'),reference.map(c=>c.id).sort());
+  assert.equal(a.run('N5_VOCAB_ADDITIONS.length'),248);
+  assert.ok(a.run('N5_VOCAB_ADDITIONS.every(c=>c.meaning && c.example && c.translation && c.romaji)'));
+  assert.ok(a.run('DATA.every(c=>N5_VOCAB.some(n=>n.legacyIds?.includes(`${c.lesson}|${c.kana}|${c.kanji}`)))'));
+  for(const group of a.json('[...new Set(N5_VOCAB_ADDITIONS.map(c=>c.lesson))]')) {
+    a.run(`$('lesson').onchange({target:{value:${JSON.stringify(group)}}})`);
+    assert.ok(a.run('filtered().length')>0);
+    assert.ok(a.run('filtered().length')<=20);
+  }
+});
+
+test('N5 vocabulary and Kanji remain different card types with independent progress', () => {
+  const a=app();
+  assert.equal(a.run('activeData().length'),1037);
+  assert.ok(a.run('activeData().every(c=>c.kind==="vocab" && !c.on && !c.kun && !c.words)'));
+  a.run('mark(true)');
+  a.mode('kanji');assert.equal(a.run('activeData().length'),103);
+  assert.ok(a.run('activeData().every(c=>c.kind==="kanji" && c.character.length===1)'));
+  assert.equal(a.run('activeData().filter(isKnown).length'),0);
+  a.run('mark(true)');
+  a.mode('vocab');assert.equal(a.run('activeData().filter(isKnown).length'),1);
+  a.run('$("reset").onclick()');
+  a.mode('kanji');assert.equal(a.run('activeData().filter(isKnown).length'),1);
+});
+
+test('deduplication preserves progress on all old aliases and can unmark it', () => {
+  const first=app();
+  const duplicate=first.json('N5_VOCAB.find(c=>c.legacyIds?.length>1)');
+  assert.ok(duplicate);
+  const legacyId=duplicate.legacyIds.at(-1);
+  const a=app({known:{[legacyId]:1},status:'known',contentType:'vocab'});
+  assert.equal(a.run('filtered().length'),1);
+  assert.equal(a.run('current().id'),duplicate.id);
+  a.run('mark(false)');assert.equal(a.run('filtered().length'),0);
+  for(const id of duplicate.legacyIds)assert.equal(JSON.parse(a.storage.value).levels.N5.known[id],undefined);
+});
+
+test('search finds dictionary forms without adding a second polite-form flashcard', () => {
+  const a=app();
+  a.run(`$('search').oninput({target:{value:'会う'}})`);
+  assert.equal(a.run('filtered().length'),1);
+  assert.ok(a.run('current().dictionaryForms.includes("会う")'));
+  assert.match(a.get('kana').textContent,/あいます/);
+  a.run(`$('search').oninput({target:{value:'せっけん'}})`);
+  assert.match(a.get('meaning').textContent,/xà phòng/);
+  a.run(`$('search').oninput({target:{value:'半分'}})`);
+  assert.match(a.get('meaning').textContent,/một nửa/);
 });

@@ -1,5 +1,6 @@
 // Readings: NVL4826/kanji-data-hanviet @ 1ceaa5ffb6fe755d3f5a296d9cc3b4f24f0fe514 (MIT).
-// See KANJI-DATA-LICENSE.txt and STUDY-DATA-SOURCES.md. Vietnamese glosses and examples: OriJLPT.
+// N5: all 103 pre-2010 JLPT level 4 characters. N4: existing jlpt_new=4 set retained.
+// Vietnamese glosses and examples: OriJLPT. See STUDY-DATA-SOURCES.md.
 const KANJI_DATA = [
   {
     "character": "一",
@@ -39,7 +40,8 @@ const KANJI_DATA = [
         "example": "一週間、日本にいました。",
         "translation": "Tôi đã ở Nhật một tuần."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "二",
@@ -66,7 +68,8 @@ const KANJI_DATA = [
         "example": "二人で映画を見ます。",
         "translation": "Hai người cùng xem phim."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "九",
@@ -79,7 +82,7 @@ const KANJI_DATA = [
       "ここの",
       "ここの.つ"
     ],
-    "hanViet": "cửu ? cưu",
+    "hanViet": "cửu / cưu",
     "strokes": 2,
     "id": "N5-kanji-九",
     "lesson": 1,
@@ -92,7 +95,8 @@ const KANJI_DATA = [
         "example": "九月に学校が始まります。",
         "translation": "Trường bắt đầu học vào tháng chín."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "七",
@@ -118,7 +122,8 @@ const KANJI_DATA = [
         "example": "七月は暑いです。",
         "translation": "Tháng bảy nóng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "人",
@@ -132,7 +137,7 @@ const KANJI_DATA = [
       "-り",
       "-と"
     ],
-    "hanViet": "nhân ? nhơn",
+    "hanViet": "nhân / nhơn",
     "strokes": 2,
     "id": "N5-kanji-人",
     "lesson": 1,
@@ -166,7 +171,8 @@ const KANJI_DATA = [
         "example": "主人は会社員です。",
         "translation": "Chồng tôi là nhân viên công ty."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "入",
@@ -196,7 +202,8 @@ const KANJI_DATA = [
         "example": "入口は右にあります。",
         "translation": "Lối vào nằm bên phải."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "八",
@@ -223,7 +230,8 @@ const KANJI_DATA = [
         "example": "八月に海へ行きます。",
         "translation": "Tôi đi biển vào tháng tám."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "十",
@@ -250,7 +258,8 @@ const KANJI_DATA = [
         "example": "十月は涼しいです。",
         "translation": "Tháng mười mát mẻ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "三",
@@ -264,7 +273,7 @@ const KANJI_DATA = [
       "み.つ",
       "みっ.つ"
     ],
-    "hanViet": "tam ? tám ? tạm",
+    "hanViet": "tam / tám / tạm",
     "strokes": 3,
     "id": "N5-kanji-三",
     "lesson": 1,
@@ -284,7 +293,8 @@ const KANJI_DATA = [
         "example": "切符は三百円です。",
         "translation": "Vé giá ba trăm yên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "上",
@@ -311,7 +321,7 @@ const KANJI_DATA = [
       "のぼ.す",
       "たてまつ.る"
     ],
-    "hanViet": "thượng ? thướng",
+    "hanViet": "thượng / thướng",
     "strokes": 3,
     "id": "N5-kanji-上",
     "lesson": 1,
@@ -331,7 +341,8 @@ const KANJI_DATA = [
         "example": "十八歳以上の人が入れます。",
         "translation": "Người từ mười tám tuổi trở lên được vào."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "下",
@@ -354,7 +365,7 @@ const KANJI_DATA = [
       "お.ろす",
       "お.りる"
     ],
-    "hanViet": "hạ ? há",
+    "hanViet": "hạ / há",
     "strokes": 3,
     "id": "N5-kanji-下",
     "lesson": 2,
@@ -374,7 +385,8 @@ const KANJI_DATA = [
         "example": "食べ物の売り場は地下です。",
         "translation": "Khu bán thực phẩm ở tầng hầm."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "大",
@@ -388,7 +400,7 @@ const KANJI_DATA = [
       "おお.きい",
       "-おお.いに"
     ],
-    "hanViet": "đại ? thái",
+    "hanViet": "đại / thái",
     "strokes": 3,
     "id": "N5-kanji-大",
     "lesson": 2,
@@ -408,7 +420,8 @@ const KANJI_DATA = [
         "example": "今日は大雨です。",
         "translation": "Hôm nay mưa to."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "女",
@@ -422,7 +435,7 @@ const KANJI_DATA = [
       "おんな",
       "め"
     ],
-    "hanViet": "nữ ? nứ ? nhữ ? nự",
+    "hanViet": "nữ / nứ / nhữ / nự",
     "strokes": 3,
     "id": "N5-kanji-女",
     "lesson": 2,
@@ -435,7 +448,8 @@ const KANJI_DATA = [
         "example": "女の子が公園で遊んでいます。",
         "translation": "Một bé gái đang chơi trong công viên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "山",
@@ -447,7 +461,7 @@ const KANJI_DATA = [
     "kun": [
       "やま"
     ],
-    "hanViet": "sơn ? san",
+    "hanViet": "sơn / san",
     "strokes": 3,
     "id": "N5-kanji-山",
     "lesson": 2,
@@ -460,7 +474,8 @@ const KANJI_DATA = [
         "example": "富士山は高いです。",
         "translation": "Núi Phú Sĩ cao."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "川",
@@ -484,7 +499,8 @@ const KANJI_DATA = [
         "example": "家の前に小川があります。",
         "translation": "Trước nhà có một con suối."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "土",
@@ -496,7 +512,7 @@ const KANJI_DATA = [
     "kun": [
       "つち"
     ],
-    "hanViet": "thổ ? độ ? đỗ",
+    "hanViet": "thổ / độ / đỗ",
     "strokes": 3,
     "id": "N5-kanji-土",
     "lesson": 2,
@@ -509,7 +525,8 @@ const KANJI_DATA = [
         "example": "土曜日は休みです。",
         "translation": "Thứ bảy tôi được nghỉ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "千",
@@ -533,7 +550,8 @@ const KANJI_DATA = [
         "example": "この本は千円です。",
         "translation": "Cuốn sách này giá một nghìn yên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "子",
@@ -548,7 +566,7 @@ const KANJI_DATA = [
       "-こ",
       "ね"
     ],
-    "hanViet": "tử ? tý ? tí",
+    "hanViet": "tử / tý / tí",
     "strokes": 3,
     "id": "N5-kanji-子",
     "lesson": 2,
@@ -582,7 +600,8 @@ const KANJI_DATA = [
         "example": "子犬が寝ています。",
         "translation": "Chó con đang ngủ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "小",
@@ -623,7 +642,8 @@ const KANJI_DATA = [
         "example": "小鳥が木にいます。",
         "translation": "Có một chú chim nhỏ trên cây."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "中",
@@ -636,7 +656,7 @@ const KANJI_DATA = [
       "うち",
       "あた.る"
     ],
-    "hanViet": "trung ? trúng",
+    "hanViet": "trung / trúng",
     "strokes": 4,
     "id": "N5-kanji-中",
     "lesson": 2,
@@ -670,7 +690,8 @@ const KANJI_DATA = [
         "example": "中古の車を買いました。",
         "translation": "Tôi đã mua một chiếc xe cũ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "五",
@@ -695,7 +716,8 @@ const KANJI_DATA = [
         "example": "五月に旅行します。",
         "translation": "Tôi đi du lịch vào tháng năm."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "六",
@@ -723,7 +745,8 @@ const KANJI_DATA = [
         "example": "六月は雨が多いです。",
         "translation": "Tháng sáu có nhiều mưa."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "円",
@@ -765,7 +788,8 @@ const KANJI_DATA = [
         "example": "このかばんは一万円です。",
         "translation": "Chiếc cặp này giá mười nghìn yên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "天",
@@ -791,7 +815,8 @@ const KANJI_DATA = [
         "example": "今日は天気がいいです。",
         "translation": "Hôm nay thời tiết đẹp."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "日",
@@ -805,7 +830,7 @@ const KANJI_DATA = [
       "-び",
       "-か"
     ],
-    "hanViet": "nhật ? nhựt",
+    "hanViet": "nhật / nhựt",
     "strokes": 4,
     "id": "N5-kanji-日",
     "lesson": 3,
@@ -839,7 +864,8 @@ const KANJI_DATA = [
         "example": "月曜日から働きます。",
         "translation": "Tôi làm việc từ thứ hai."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "月",
@@ -885,7 +911,8 @@ const KANJI_DATA = [
         "example": "七月は暑いです。",
         "translation": "Tháng bảy nóng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "木",
@@ -911,7 +938,8 @@ const KANJI_DATA = [
         "example": "木曜日に友達と会います。",
         "translation": "Tôi gặp bạn vào thứ năm."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "水",
@@ -936,7 +964,8 @@ const KANJI_DATA = [
         "example": "水曜日に泳ぎます。",
         "translation": "Tôi đi bơi vào thứ tư."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "火",
@@ -962,7 +991,8 @@ const KANJI_DATA = [
         "example": "火曜日は授業があります。",
         "translation": "Thứ ba có tiết học."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "出",
@@ -979,7 +1009,7 @@ const KANJI_DATA = [
       "い.でる",
       "い.だす"
     ],
-    "hanViet": "xuất ? xích ? xuý",
+    "hanViet": "xuất / xích / xuý",
     "strokes": 5,
     "id": "N5-kanji-出",
     "lesson": 3,
@@ -1013,7 +1043,8 @@ const KANJI_DATA = [
         "example": "本の貸し出しは二週間です。",
         "translation": "Thời hạn cho mượn sách là hai tuần."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "右",
@@ -1038,7 +1069,8 @@ const KANJI_DATA = [
         "example": "右手で字を書きます。",
         "translation": "Tôi viết chữ bằng tay phải."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "四",
@@ -1065,7 +1097,8 @@ const KANJI_DATA = [
         "example": "四月に入学します。",
         "translation": "Tôi nhập học vào tháng tư."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "左",
@@ -1077,7 +1110,7 @@ const KANJI_DATA = [
     "kun": [
       "ひだり"
     ],
-    "hanViet": "tả ? tá",
+    "hanViet": "tả / tá",
     "strokes": 5,
     "id": "N5-kanji-左",
     "lesson": 4,
@@ -1090,7 +1123,8 @@ const KANJI_DATA = [
         "example": "左手に時計をしています。",
         "translation": "Tôi đeo đồng hồ ở tay trái."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "本",
@@ -1101,7 +1135,7 @@ const KANJI_DATA = [
     "kun": [
       "もと"
     ],
-    "hanViet": "bản ? bổn ? bôn",
+    "hanViet": "bản / bổn / bôn",
     "strokes": 5,
     "id": "N5-kanji-本",
     "lesson": 4,
@@ -1135,7 +1169,8 @@ const KANJI_DATA = [
         "example": "日本語が好きです。",
         "translation": "Tôi thích tiếng Nhật."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "白",
@@ -1162,7 +1197,8 @@ const KANJI_DATA = [
         "example": "白紙に名前を書いてください。",
         "translation": "Hãy viết tên lên tờ giấy trắng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "万",
@@ -1174,7 +1210,7 @@ const KANJI_DATA = [
     "kun": [
       "よろず"
     ],
-    "hanViet": "vạn ? mặc",
+    "hanViet": "vạn / mặc",
     "strokes": 3,
     "id": "N5-kanji-万",
     "lesson": 4,
@@ -1187,7 +1223,8 @@ const KANJI_DATA = [
         "example": "このかばんは一万円です。",
         "translation": "Chiếc cặp này giá mười nghìn yên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "今",
@@ -1233,7 +1270,8 @@ const KANJI_DATA = [
         "example": "今度、一緒に行きましょう。",
         "translation": "Lần tới hãy đi cùng nhau nhé."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "午",
@@ -1271,7 +1309,8 @@ const KANJI_DATA = [
         "example": "午後三時に会議があります。",
         "translation": "Có cuộc họp lúc ba giờ chiều."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "友",
@@ -1295,7 +1334,8 @@ const KANJI_DATA = [
         "example": "友達と昼ご飯を食べます。",
         "translation": "Tôi ăn trưa với bạn."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "父",
@@ -1306,7 +1346,7 @@ const KANJI_DATA = [
     "kun": [
       "ちち"
     ],
-    "hanViet": "phụ ? phủ",
+    "hanViet": "phụ / phủ",
     "strokes": 4,
     "id": "N5-kanji-父",
     "lesson": 4,
@@ -1319,7 +1359,8 @@ const KANJI_DATA = [
         "example": "学校で父母の会があります。",
         "translation": "Có buổi họp cha mẹ học sinh ở trường."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "北",
@@ -1330,7 +1371,7 @@ const KANJI_DATA = [
     "kun": [
       "きた"
     ],
-    "hanViet": "bắc ? bối ? bội",
+    "hanViet": "bắc / bối / bội",
     "strokes": 5,
     "id": "N5-kanji-北",
     "lesson": 5,
@@ -1343,7 +1384,8 @@ const KANJI_DATA = [
         "example": "北口で待っています。",
         "translation": "Tôi đang đợi ở cửa phía bắc."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "半",
@@ -1367,7 +1409,8 @@ const KANJI_DATA = [
         "example": "パンを半分食べました。",
         "translation": "Tôi đã ăn một nửa chiếc bánh mì."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "外",
@@ -1403,7 +1446,8 @@ const KANJI_DATA = [
         "example": "海外で働いています。",
         "translation": "Tôi đang làm việc ở nước ngoài."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "母",
@@ -1415,7 +1459,7 @@ const KANJI_DATA = [
       "はは",
       "も"
     ],
-    "hanViet": "mẫu ? mô",
+    "hanViet": "mẫu / mô",
     "strokes": 5,
     "id": "N5-kanji-母",
     "lesson": 5,
@@ -1435,7 +1479,8 @@ const KANJI_DATA = [
         "example": "学校で父母の会があります。",
         "translation": "Có buổi họp cha mẹ học sinh ở trường."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "休",
@@ -1448,7 +1493,7 @@ const KANJI_DATA = [
       "やす.まる",
       "やす.める"
     ],
-    "hanViet": "hưu ? hu",
+    "hanViet": "hưu / hu",
     "strokes": 6,
     "id": "N5-kanji-休",
     "lesson": 5,
@@ -1482,7 +1527,8 @@ const KANJI_DATA = [
         "example": "春休みに旅行します。",
         "translation": "Tôi đi du lịch vào kỳ nghỉ xuân."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "先",
@@ -1494,7 +1540,7 @@ const KANJI_DATA = [
       "さき",
       "ま.ず"
     ],
-    "hanViet": "tiên ? tiến",
+    "hanViet": "tiên / tiến",
     "strokes": 6,
     "id": "N5-kanji-先",
     "lesson": 5,
@@ -1507,7 +1553,8 @@ const KANJI_DATA = [
         "example": "先生に質問します。",
         "translation": "Tôi hỏi giáo viên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "名",
@@ -1540,7 +1587,8 @@ const KANJI_DATA = [
         "example": "この町はお茶で有名です。",
         "translation": "Thị trấn này nổi tiếng về trà."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "年",
@@ -1585,7 +1633,8 @@ const KANJI_DATA = [
         "example": "去年、日本に来ました。",
         "translation": "Tôi đã đến Nhật năm ngoái."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "気",
@@ -1631,7 +1680,8 @@ const KANJI_DATA = [
         "example": "病気で学校を休みました。",
         "translation": "Tôi đã nghỉ học vì bị ốm."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "百",
@@ -1643,7 +1693,7 @@ const KANJI_DATA = [
     "kun": [
       "もも"
     ],
-    "hanViet": "bách ? bá ? mạch",
+    "hanViet": "bách / bá / mạch",
     "strokes": 6,
     "id": "N5-kanji-百",
     "lesson": 5,
@@ -1663,7 +1713,8 @@ const KANJI_DATA = [
         "example": "このパンは百円です。",
         "translation": "Bánh mì này giá một trăm yên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "男",
@@ -1689,7 +1740,8 @@ const KANJI_DATA = [
         "example": "男の子が走っています。",
         "translation": "Một bé trai đang chạy."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "見",
@@ -1702,7 +1754,7 @@ const KANJI_DATA = [
       "み.える",
       "み.せる"
     ],
-    "hanViet": "kiến ? hiện",
+    "hanViet": "kiến / hiện",
     "strokes": 7,
     "id": "N5-kanji-見",
     "lesson": 6,
@@ -1722,7 +1774,8 @@ const KANJI_DATA = [
         "example": "春に花見をします。",
         "translation": "Mùa xuân tôi đi ngắm hoa."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "車",
@@ -1760,7 +1813,8 @@ const KANJI_DATA = [
         "example": "兄は自動車を持っています。",
         "translation": "Anh trai tôi có ô tô."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "毎",
@@ -1785,7 +1839,8 @@ const KANJI_DATA = [
         "example": "毎日、本を読みます。",
         "translation": "Mỗi ngày tôi đọc sách."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "行",
@@ -1805,7 +1860,7 @@ const KANJI_DATA = [
       "おこな.う",
       "おこ.なう"
     ],
-    "hanViet": "hành ? hàng ? hạnh ? hạng ? hãng",
+    "hanViet": "hành / hàng / hạnh / hạng / hãng",
     "strokes": 6,
     "id": "N5-kanji-行",
     "lesson": 6,
@@ -1832,7 +1887,8 @@ const KANJI_DATA = [
         "example": "急行で行くと速いです。",
         "translation": "Đi tàu tốc hành thì nhanh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "西",
@@ -1845,7 +1901,7 @@ const KANJI_DATA = [
     "kun": [
       "にし"
     ],
-    "hanViet": "tây ? tê",
+    "hanViet": "tây / tê",
     "strokes": 6,
     "id": "N5-kanji-西",
     "lesson": 6,
@@ -1865,7 +1921,8 @@ const KANJI_DATA = [
         "example": "西洋の歴史を学んでいます。",
         "translation": "Tôi đang học lịch sử phương Tây."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "何",
@@ -1892,7 +1949,8 @@ const KANJI_DATA = [
         "example": "今、何時ですか。",
         "translation": "Bây giờ là mấy giờ?"
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "来",
@@ -1910,7 +1968,7 @@ const KANJI_DATA = [
       "き",
       "こ"
     ],
-    "hanViet": "lai ? lãi",
+    "hanViet": "lai / lãi",
     "strokes": 7,
     "id": "N5-kanji-来",
     "lesson": 6,
@@ -1923,7 +1981,8 @@ const KANJI_DATA = [
         "example": "来年、日本へ行きます。",
         "translation": "Năm sau tôi đi Nhật."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "学",
@@ -1968,7 +2027,8 @@ const KANJI_DATA = [
         "example": "妹は中学校の先生です。",
         "translation": "Em gái tôi là giáo viên trung học cơ sở."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "金",
@@ -2010,7 +2070,8 @@ const KANJI_DATA = [
         "example": "料金はいくらですか。",
         "translation": "Phí là bao nhiêu?"
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "雨",
@@ -2023,7 +2084,7 @@ const KANJI_DATA = [
       "あま-",
       "-さめ"
     ],
-    "hanViet": "vũ ? vú ? vụ",
+    "hanViet": "vũ / vú / vụ",
     "strokes": 8,
     "id": "N5-kanji-雨",
     "lesson": 7,
@@ -2036,7 +2097,8 @@ const KANJI_DATA = [
         "example": "今日は大雨です。",
         "translation": "Hôm nay mưa to."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "国",
@@ -2081,7 +2143,8 @@ const KANJI_DATA = [
         "example": "国立の大学で学んでいます。",
         "translation": "Tôi đang học tại một đại học quốc lập."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "東",
@@ -2105,7 +2168,8 @@ const KANJI_DATA = [
         "example": "東京に住んでいます。",
         "translation": "Tôi sống ở Tokyo."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "長",
@@ -2117,7 +2181,7 @@ const KANJI_DATA = [
       "なが.い",
       "おさ"
     ],
-    "hanViet": "trưởng ? trường ? tràng ? trướng ? trượng",
+    "hanViet": "trưởng / trường / tràng / trướng / trượng",
     "strokes": 8,
     "id": "N5-kanji-長",
     "lesson": 7,
@@ -2130,7 +2194,8 @@ const KANJI_DATA = [
         "example": "校長は学生に話しました。",
         "translation": "Hiệu trưởng đã nói chuyện với học sinh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "前",
@@ -2142,7 +2207,7 @@ const KANJI_DATA = [
       "まえ",
       "-まえ"
     ],
-    "hanViet": "tiền ? tiễn",
+    "hanViet": "tiền / tiễn",
     "strokes": 9,
     "id": "N5-kanji-前",
     "lesson": 7,
@@ -2176,7 +2241,8 @@ const KANJI_DATA = [
         "example": "駅前で友達に会います。",
         "translation": "Tôi gặp bạn trước ga."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "南",
@@ -2188,7 +2254,7 @@ const KANJI_DATA = [
     "kun": [
       "みなみ"
     ],
-    "hanViet": "nam ? na",
+    "hanViet": "nam / na",
     "strokes": 9,
     "id": "N5-kanji-南",
     "lesson": 7,
@@ -2201,7 +2267,8 @@ const KANJI_DATA = [
         "example": "南口にバス停があります。",
         "translation": "Ở cửa phía nam có trạm xe buýt."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "後",
@@ -2217,7 +2284,7 @@ const KANJI_DATA = [
       "あと",
       "おく.れる"
     ],
-    "hanViet": "hậu ? hấu",
+    "hanViet": "hậu / hấu",
     "strokes": 9,
     "id": "N5-kanji-後",
     "lesson": 7,
@@ -2230,7 +2297,8 @@ const KANJI_DATA = [
         "example": "午後三時に会議があります。",
         "translation": "Có cuộc họp lúc ba giờ chiều."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "食",
@@ -2245,7 +2313,7 @@ const KANJI_DATA = [
       "た.べる",
       "は.む"
     ],
-    "hanViet": "thực ? tự",
+    "hanViet": "thực / tự",
     "strokes": 9,
     "id": "N5-kanji-食",
     "lesson": 7,
@@ -2272,7 +2340,8 @@ const KANJI_DATA = [
         "example": "学校の食堂で食べます。",
         "translation": "Tôi ăn ở nhà ăn của trường."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "校",
@@ -2282,7 +2351,7 @@ const KANJI_DATA = [
       "きょう"
     ],
     "kun": [],
-    "hanViet": "hiệu ? giáo ? hào",
+    "hanViet": "hiệu / giáo / hào",
     "strokes": 10,
     "id": "N5-kanji-校",
     "lesson": 7,
@@ -2316,7 +2385,8 @@ const KANJI_DATA = [
         "example": "校長は学生に話しました。",
         "translation": "Hiệu trưởng đã nói chuyện với học sinh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "時",
@@ -2328,7 +2398,7 @@ const KANJI_DATA = [
       "とき",
       "-どき"
     ],
-    "hanViet": "thì ? thời",
+    "hanViet": "thì / thời",
     "strokes": 10,
     "id": "N5-kanji-時",
     "lesson": 7,
@@ -2362,7 +2432,8 @@ const KANJI_DATA = [
         "example": "二人が同時に話しました。",
         "translation": "Hai người đã nói cùng một lúc."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "高",
@@ -2390,7 +2461,8 @@ const KANJI_DATA = [
         "example": "兄は高校の先生です。",
         "translation": "Anh trai tôi là giáo viên trung học phổ thông."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "間",
@@ -2404,7 +2476,7 @@ const KANJI_DATA = [
       "ま",
       "あい"
     ],
-    "hanViet": "gian ? gián ? nhàn",
+    "hanViet": "gian / gián / nhàn",
     "strokes": 12,
     "id": "N5-kanji-間",
     "lesson": 8,
@@ -2424,7 +2496,8 @@ const KANJI_DATA = [
         "example": "勉強する時間がありません。",
         "translation": "Tôi không có thời gian học."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "話",
@@ -2449,7 +2522,8 @@ const KANJI_DATA = [
         "example": "母に電話をかけます。",
         "translation": "Tôi gọi điện cho mẹ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "電",
@@ -2478,7 +2552,8 @@ const KANJI_DATA = [
         "example": "母に電話をかけます。",
         "translation": "Tôi gọi điện cho mẹ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "聞",
@@ -2491,7 +2566,7 @@ const KANJI_DATA = [
       "き.く",
       "き.こえる"
     ],
-    "hanViet": "văn ? vấn ? vặn",
+    "hanViet": "văn / vấn / vặn",
     "strokes": 14,
     "id": "N5-kanji-聞",
     "lesson": 8,
@@ -2504,7 +2579,8 @@ const KANJI_DATA = [
         "example": "毎朝、新聞を読みます。",
         "translation": "Mỗi sáng tôi đọc báo."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "語",
@@ -2516,7 +2592,7 @@ const KANJI_DATA = [
       "かた.る",
       "かた.らう"
     ],
-    "hanViet": "ngữ ? ngứ ? ngự",
+    "hanViet": "ngữ / ngứ / ngự",
     "strokes": 14,
     "id": "N5-kanji-語",
     "lesson": 8,
@@ -2543,7 +2619,8 @@ const KANJI_DATA = [
         "example": "英語も勉強しています。",
         "translation": "Tôi cũng đang học tiếng Anh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "読",
@@ -2557,7 +2634,7 @@ const KANJI_DATA = [
       "よ.む",
       "-よ.み"
     ],
-    "hanViet": "đậu ? độc",
+    "hanViet": "đậu / độc",
     "strokes": 14,
     "id": "N5-kanji-読",
     "lesson": 8,
@@ -2577,7 +2654,8 @@ const KANJI_DATA = [
         "example": "この漢字の読み方を教えてください。",
         "translation": "Hãy cho tôi biết cách đọc chữ Kanji này."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "生",
@@ -2606,7 +2684,7 @@ const KANJI_DATA = [
       "む.す",
       "-う"
     ],
-    "hanViet": "sinh ? sanh",
+    "hanViet": "sinh / sanh",
     "strokes": 5,
     "id": "N5-kanji-生",
     "lesson": 8,
@@ -2633,7 +2711,8 @@ const KANJI_DATA = [
         "example": "私は学生です。",
         "translation": "Tôi là sinh viên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "書",
@@ -2666,7 +2745,8 @@ const KANJI_DATA = [
         "example": "趣味は読書です。",
         "translation": "Sở thích của tôi là đọc sách."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "力",
@@ -2692,7 +2772,8 @@ const KANJI_DATA = [
         "example": "兄は力持ちです。",
         "translation": "Anh trai tôi là người khỏe mạnh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "口",
@@ -2738,7 +2819,8 @@ const KANJI_DATA = [
         "example": "北口で待っています。",
         "translation": "Tôi đang đợi ở cửa phía bắc."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "工",
@@ -2762,7 +2844,8 @@ const KANJI_DATA = [
         "example": "父は工場で働いています。",
         "translation": "Bố tôi làm việc ở nhà máy."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "夕",
@@ -2786,7 +2869,8 @@ const KANJI_DATA = [
         "example": "夕方、散歩します。",
         "translation": "Chiều tối tôi đi dạo."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "手",
@@ -2835,7 +2919,8 @@ const KANJI_DATA = [
         "example": "左手に時計をしています。",
         "translation": "Tôi đeo đồng hồ ở tay trái."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "文",
@@ -2848,7 +2933,7 @@ const KANJI_DATA = [
       "ふみ",
       "あや"
     ],
-    "hanViet": "văn ? vấn",
+    "hanViet": "văn / vấn",
     "strokes": 4,
     "id": "N4-kanji-文",
     "lesson": 1,
@@ -2861,7 +2946,8 @@ const KANJI_DATA = [
         "example": "日本語で作文を書きました。",
         "translation": "Tôi đã viết bài văn bằng tiếng Nhật."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "犬",
@@ -2886,7 +2972,8 @@ const KANJI_DATA = [
         "example": "子犬が寝ています。",
         "translation": "Chó con đang ngủ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "正",
@@ -2901,7 +2988,7 @@ const KANJI_DATA = [
       "まさ",
       "まさ.に"
     ],
-    "hanViet": "chính ? chánh ? chinh",
+    "hanViet": "chính / chánh / chinh",
     "strokes": 5,
     "id": "N4-kanji-正",
     "lesson": 1,
@@ -2914,7 +3001,8 @@ const KANJI_DATA = [
         "example": "正月は家族と過ごします。",
         "translation": "Tết tôi ở bên gia đình."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "田",
@@ -2938,7 +3026,8 @@ const KANJI_DATA = [
         "example": "村に田んぼがたくさんあります。",
         "translation": "Trong làng có nhiều ruộng lúa."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "目",
@@ -2965,7 +3054,8 @@ const KANJI_DATA = [
         "example": "旅行の目的は何ですか。",
         "translation": "Mục đích của chuyến đi là gì?"
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "立",
@@ -3007,7 +3097,8 @@ const KANJI_DATA = [
         "example": "妹は私立の学校に通っています。",
         "translation": "Em gái tôi học ở trường tư."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "元",
@@ -3039,7 +3130,8 @@ const KANJI_DATA = [
         "example": "母は元気です。",
         "translation": "Mẹ tôi khỏe."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "公",
@@ -3064,7 +3156,8 @@ const KANJI_DATA = [
         "example": "公園で友達を待ちます。",
         "translation": "Tôi đợi bạn ở công viên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "切",
@@ -3085,7 +3178,7 @@ const KANJI_DATA = [
       "-き.れ",
       "-ぎ.れ"
     ],
-    "hanViet": "thiết ? thế",
+    "hanViet": "thiết / thế",
     "strokes": 4,
     "id": "N4-kanji-切",
     "lesson": 2,
@@ -3098,7 +3191,8 @@ const KANJI_DATA = [
         "example": "郵便局で切手を買います。",
         "translation": "Tôi mua tem ở bưu điện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "少",
@@ -3110,7 +3204,7 @@ const KANJI_DATA = [
       "すく.ない",
       "すこ.し"
     ],
-    "hanViet": "thiểu ? thiếu",
+    "hanViet": "thiểu / thiếu",
     "strokes": 4,
     "id": "N4-kanji-少",
     "lesson": 2,
@@ -3123,7 +3217,8 @@ const KANJI_DATA = [
         "example": "少年が本を読んでいます。",
         "translation": "Một cậu bé đang đọc sách."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "心",
@@ -3148,7 +3243,8 @@ const KANJI_DATA = [
         "example": "試験が心配です。",
         "translation": "Tôi lo về kỳ thi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "方",
@@ -3161,7 +3257,7 @@ const KANJI_DATA = [
       "-かた",
       "-がた"
     ],
-    "hanViet": "phương ? bàng",
+    "hanViet": "phương / bàng",
     "strokes": 4,
     "id": "N4-kanji-方",
     "lesson": 2,
@@ -3195,7 +3291,8 @@ const KANJI_DATA = [
         "example": "先生に走り方を教わりました。",
         "translation": "Tôi đã được giáo viên dạy cách chạy."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "牛",
@@ -3226,7 +3323,8 @@ const KANJI_DATA = [
         "example": "牛肉を焼きます。",
         "translation": "Tôi nướng thịt bò."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "止",
@@ -3250,7 +3348,7 @@ const KANJI_DATA = [
       "-さ.す",
       "-さ.し"
     ],
-    "hanViet": "chỉ ? chi",
+    "hanViet": "chỉ / chi",
     "strokes": 4,
     "id": "N4-kanji-止",
     "lesson": 2,
@@ -3263,7 +3361,8 @@ const KANJI_DATA = [
         "example": "雨で試合が中止になりました。",
         "translation": "Trận đấu đã bị hủy vì mưa."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "兄",
@@ -3275,7 +3374,7 @@ const KANJI_DATA = [
     "kun": [
       "あに"
     ],
-    "hanViet": "huynh ? huống",
+    "hanViet": "huynh / huống",
     "strokes": 5,
     "id": "N4-kanji-兄",
     "lesson": 2,
@@ -3288,7 +3387,8 @@ const KANJI_DATA = [
         "example": "兄弟は二人です。",
         "translation": "Nhà tôi có hai anh chị em."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "冬",
@@ -3312,7 +3412,8 @@ const KANJI_DATA = [
         "example": "冬休みに国へ帰ります。",
         "translation": "Tôi về nước vào kỳ nghỉ đông."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "古",
@@ -3338,7 +3439,8 @@ const KANJI_DATA = [
         "example": "中古の車を買いました。",
         "translation": "Tôi đã mua một chiếc xe cũ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "台",
@@ -3352,7 +3454,7 @@ const KANJI_DATA = [
       "われ",
       "つかさ"
     ],
-    "hanViet": "đài ? thai ? di",
+    "hanViet": "đài / thai / di",
     "strokes": 5,
     "id": "N4-kanji-台",
     "lesson": 3,
@@ -3365,7 +3467,8 @@ const KANJI_DATA = [
         "example": "台風が近づいています。",
         "translation": "Bão đang đến gần."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "広",
@@ -3380,7 +3483,7 @@ const KANJI_DATA = [
       "ひろ.がる",
       "ひろ.げる"
     ],
-    "hanViet": "khoát ? khoáng ? quảng",
+    "hanViet": "khoát / khoáng / quảng",
     "strokes": 5,
     "id": "N4-kanji-広",
     "lesson": 3,
@@ -3393,7 +3496,8 @@ const KANJI_DATA = [
         "example": "広場で子供が遊んでいます。",
         "translation": "Trẻ em đang chơi ở quảng trường."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "用",
@@ -3417,7 +3521,8 @@ const KANJI_DATA = [
         "example": "午後は用事があります。",
         "translation": "Buổi chiều tôi có việc."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "世",
@@ -3450,7 +3555,8 @@ const KANJI_DATA = [
         "example": "世界中を旅行したいです。",
         "translation": "Tôi muốn đi du lịch khắp thế giới."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "主",
@@ -3465,7 +3571,7 @@ const KANJI_DATA = [
       "おも",
       "あるじ"
     ],
-    "hanViet": "chủ ? chúa",
+    "hanViet": "chủ / chúa",
     "strokes": 5,
     "id": "N4-kanji-主",
     "lesson": 3,
@@ -3478,7 +3584,8 @@ const KANJI_DATA = [
         "example": "主人は会社員です。",
         "translation": "Chồng tôi là nhân viên công ty."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "代",
@@ -3511,7 +3618,8 @@ const KANJI_DATA = [
         "example": "時代が変わりました。",
         "translation": "Thời đại đã thay đổi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "写",
@@ -3539,7 +3647,8 @@ const KANJI_DATA = [
         "example": "旅行の写真を見せます。",
         "translation": "Tôi cho xem ảnh chuyến du lịch."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "去",
@@ -3552,7 +3661,7 @@ const KANJI_DATA = [
       "さ.る",
       "-さ.る"
     ],
-    "hanViet": "khứ ? khử ? khu",
+    "hanViet": "khứ / khử / khu",
     "strokes": 5,
     "id": "N4-kanji-去",
     "lesson": 3,
@@ -3565,7 +3674,8 @@ const KANJI_DATA = [
         "example": "去年、日本に来ました。",
         "translation": "Tôi đã đến Nhật năm ngoái."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "字",
@@ -3591,7 +3701,8 @@ const KANJI_DATA = [
         "example": "毎日、漢字を書きます。",
         "translation": "Mỗi ngày tôi viết Kanji."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "早",
@@ -3621,7 +3732,8 @@ const KANJI_DATA = [
         "example": "早朝に出発しました。",
         "translation": "Tôi đã khởi hành vào sáng sớm."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "町",
@@ -3632,7 +3744,7 @@ const KANJI_DATA = [
     "kun": [
       "まち"
     ],
-    "hanViet": "đinh ? đỉnh",
+    "hanViet": "đinh / đỉnh",
     "strokes": 7,
     "id": "N4-kanji-町",
     "lesson": 4,
@@ -3645,7 +3757,8 @@ const KANJI_DATA = [
         "example": "町中に店がたくさんあります。",
         "translation": "Trong phố có nhiều cửa hàng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "花",
@@ -3670,7 +3783,8 @@ const KANJI_DATA = [
         "example": "春に花見をします。",
         "translation": "Mùa xuân tôi đi ngắm hoa."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "赤",
@@ -3686,7 +3800,7 @@ const KANJI_DATA = [
       "あか.らむ",
       "あか.らめる"
     ],
-    "hanViet": "xích ? thích",
+    "hanViet": "xích / thích",
     "strokes": 7,
     "id": "N4-kanji-赤",
     "lesson": 4,
@@ -3699,7 +3813,8 @@ const KANJI_DATA = [
         "example": "赤ちゃんが笑っています。",
         "translation": "Em bé đang cười."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "足",
@@ -3713,7 +3828,7 @@ const KANJI_DATA = [
       "た.る",
       "た.す"
     ],
-    "hanViet": "túc ? tú",
+    "hanViet": "túc / tú",
     "strokes": 7,
     "id": "N4-kanji-足",
     "lesson": 4,
@@ -3726,7 +3841,8 @@ const KANJI_DATA = [
         "example": "廊下から足音が聞こえます。",
         "translation": "Tôi nghe thấy tiếng bước chân từ hành lang."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "不",
@@ -3736,7 +3852,7 @@ const KANJI_DATA = [
       "ぶ"
     ],
     "kun": [],
-    "hanViet": "bất ? phầu ? phủ ? phi ? phu ? bưu ? bỉ",
+    "hanViet": "bất / phầu / phủ / phi / phu / bưu / bỉ",
     "strokes": 4,
     "id": "N4-kanji-不",
     "lesson": 4,
@@ -3749,7 +3865,8 @@ const KANJI_DATA = [
         "example": "車がないと不便です。",
         "translation": "Không có ô tô thì bất tiện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "仕",
@@ -3774,7 +3891,8 @@ const KANJI_DATA = [
         "example": "仕事は五時に終わります。",
         "translation": "Công việc kết thúc lúc năm giờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "会",
@@ -3788,7 +3906,7 @@ const KANJI_DATA = [
       "あ.わせる",
       "あつ.まる"
     ],
-    "hanViet": "hội ? cối",
+    "hanViet": "hội / cối",
     "strokes": 6,
     "id": "N4-kanji-会",
     "lesson": 4,
@@ -3815,7 +3933,8 @@ const KANJI_DATA = [
         "example": "父は会社員です。",
         "translation": "Bố tôi là nhân viên công ty."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "同",
@@ -3839,7 +3958,8 @@ const KANJI_DATA = [
         "example": "二人が同時に話しました。",
         "translation": "Hai người đã nói cùng một lúc."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "多",
@@ -3865,7 +3985,8 @@ const KANJI_DATA = [
         "example": "多数の人が参加しました。",
         "translation": "Nhiều người đã tham gia."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "考",
@@ -3890,7 +4011,8 @@ const KANJI_DATA = [
         "example": "人によって考え方が違います。",
         "translation": "Cách suy nghĩ khác nhau tùy người."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "肉",
@@ -3901,7 +4023,7 @@ const KANJI_DATA = [
     "kun": [
       "しし"
     ],
-    "hanViet": "nhục ? nhụ ? nậu",
+    "hanViet": "nhục / nhụ / nậu",
     "strokes": 6,
     "id": "N4-kanji-肉",
     "lesson": 5,
@@ -3914,7 +4036,8 @@ const KANJI_DATA = [
         "example": "牛肉を焼きます。",
         "translation": "Tôi nướng thịt bò."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "自",
@@ -3955,7 +4078,8 @@ const KANJI_DATA = [
         "example": "兄は自動車を持っています。",
         "translation": "Anh trai tôi có ô tô."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "色",
@@ -3980,7 +4104,8 @@ const KANJI_DATA = [
         "example": "山の景色がきれいです。",
         "translation": "Phong cảnh núi rất đẹp."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "体",
@@ -3993,7 +4118,7 @@ const KANJI_DATA = [
       "からだ",
       "かたち"
     ],
-    "hanViet": "thể ? bổn",
+    "hanViet": "thể / bổn",
     "strokes": 7,
     "id": "N4-kanji-体",
     "lesson": 5,
@@ -4013,7 +4138,8 @@ const KANJI_DATA = [
         "example": "体重計に乗ってください。",
         "translation": "Hãy bước lên cân."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "作",
@@ -4027,7 +4153,7 @@ const KANJI_DATA = [
       "つく.り",
       "-づく.り"
     ],
-    "hanViet": "tác ? tá",
+    "hanViet": "tác / tá",
     "strokes": 7,
     "id": "N4-kanji-作",
     "lesson": 5,
@@ -4047,7 +4173,8 @@ const KANJI_DATA = [
         "example": "日本語で作文を書きました。",
         "translation": "Tôi đã viết bài văn bằng tiếng Nhật."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "図",
@@ -4080,7 +4207,8 @@ const KANJI_DATA = [
         "example": "図書館で本を借ります。",
         "translation": "Tôi mượn sách ở thư viện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "売",
@@ -4105,7 +4233,8 @@ const KANJI_DATA = [
         "example": "駅の売店で水を買いました。",
         "translation": "Tôi đã mua nước ở quầy bán hàng trong ga."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "弟",
@@ -4118,7 +4247,7 @@ const KANJI_DATA = [
     "kun": [
       "おとうと"
     ],
-    "hanViet": "đệ ? đễ",
+    "hanViet": "đệ / đễ",
     "strokes": 7,
     "id": "N4-kanji-弟",
     "lesson": 5,
@@ -4138,7 +4267,8 @@ const KANJI_DATA = [
         "example": "兄弟は二人です。",
         "translation": "Nhà tôi có hai anh chị em."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "社",
@@ -4176,7 +4306,8 @@ const KANJI_DATA = [
         "example": "父は会社員です。",
         "translation": "Bố tôi là nhân viên công ty."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "言",
@@ -4189,7 +4320,7 @@ const KANJI_DATA = [
       "い.う",
       "こと"
     ],
-    "hanViet": "ngôn ? ngân",
+    "hanViet": "ngôn / ngân",
     "strokes": 7,
     "id": "N4-kanji-言",
     "lesson": 6,
@@ -4202,7 +4333,8 @@ const KANJI_DATA = [
         "example": "この言葉の意味が分かりません。",
         "translation": "Tôi không hiểu nghĩa của từ này."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "走",
@@ -4226,7 +4358,8 @@ const KANJI_DATA = [
         "example": "先生に走り方を教わりました。",
         "translation": "Tôi đã được giáo viên dạy cách chạy."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "近",
@@ -4238,7 +4371,7 @@ const KANJI_DATA = [
     "kun": [
       "ちか.い"
     ],
-    "hanViet": "cận ? cấn ? ký",
+    "hanViet": "cận / cấn / ký",
     "strokes": 7,
     "id": "N4-kanji-近",
     "lesson": 6,
@@ -4251,7 +4384,8 @@ const KANJI_DATA = [
         "example": "近所に公園があります。",
         "translation": "Gần nhà có công viên."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "空",
@@ -4269,7 +4403,7 @@ const KANJI_DATA = [
       "す.かす",
       "むな.しい"
     ],
-    "hanViet": "không ? khống ? khổng",
+    "hanViet": "không / khống / khổng",
     "strokes": 8,
     "id": "N4-kanji-空",
     "lesson": 6,
@@ -4289,7 +4423,8 @@ const KANJI_DATA = [
         "example": "今日は青空が広がっています。",
         "translation": "Hôm nay bầu trời xanh trải rộng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "青",
@@ -4316,7 +4451,8 @@ const KANJI_DATA = [
         "example": "今日は青空が広がっています。",
         "translation": "Hôm nay bầu trời xanh trải rộng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "音",
@@ -4330,7 +4466,7 @@ const KANJI_DATA = [
       "おと",
       "ね"
     ],
-    "hanViet": "âm ? ấm",
+    "hanViet": "âm / ấm",
     "strokes": 9,
     "id": "N4-kanji-音",
     "lesson": 6,
@@ -4350,7 +4486,8 @@ const KANJI_DATA = [
         "example": "廊下から足音が聞こえます。",
         "translation": "Tôi nghe thấy tiếng bước chân từ hành lang."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "地",
@@ -4387,7 +4524,8 @@ const KANJI_DATA = [
         "example": "地図で駅を探します。",
         "translation": "Tôi tìm ga trên bản đồ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "安",
@@ -4401,7 +4539,7 @@ const KANJI_DATA = [
       "やす",
       "やす.らか"
     ],
-    "hanViet": "an ? yên",
+    "hanViet": "an / yên",
     "strokes": 6,
     "id": "N4-kanji-安",
     "lesson": 6,
@@ -4414,7 +4552,8 @@ const KANJI_DATA = [
         "example": "この道は安全です。",
         "translation": "Con đường này an toàn."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "有",
@@ -4426,7 +4565,7 @@ const KANJI_DATA = [
     "kun": [
       "あ.る"
     ],
-    "hanViet": "hữu ? dựu ? hựu",
+    "hanViet": "hữu / dựu / hựu",
     "strokes": 6,
     "id": "N4-kanji-有",
     "lesson": 6,
@@ -4439,7 +4578,8 @@ const KANJI_DATA = [
         "example": "この町はお茶で有名です。",
         "translation": "Thị trấn này nổi tiếng về trà."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "死",
@@ -4464,7 +4604,8 @@ const KANJI_DATA = [
         "example": "事故で死者が出ました。",
         "translation": "Tai nạn đã có người thiệt mạng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "京",
@@ -4477,7 +4618,7 @@ const KANJI_DATA = [
     "kun": [
       "みやこ"
     ],
-    "hanViet": "kinh ? nguyên",
+    "hanViet": "kinh / nguyên",
     "strokes": 8,
     "id": "N4-kanji-京",
     "lesson": 7,
@@ -4497,7 +4638,8 @@ const KANJI_DATA = [
         "example": "東京に住んでいます。",
         "translation": "Tôi sống ở Tokyo."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "夜",
@@ -4509,7 +4651,7 @@ const KANJI_DATA = [
       "よ",
       "よる"
     ],
-    "hanViet": "dạ ? dịch",
+    "hanViet": "dạ / dịch",
     "strokes": 8,
     "id": "N4-kanji-夜",
     "lesson": 7,
@@ -4522,7 +4664,8 @@ const KANJI_DATA = [
         "example": "今夜は早く寝ます。",
         "translation": "Đêm nay tôi đi ngủ sớm."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "妹",
@@ -4546,7 +4689,8 @@ const KANJI_DATA = [
         "example": "あの二人は姉妹です。",
         "translation": "Hai người kia là chị em gái."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "姉",
@@ -4578,7 +4722,8 @@ const KANJI_DATA = [
         "example": "あの二人は姉妹です。",
         "translation": "Hai người kia là chị em gái."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "店",
@@ -4617,7 +4762,8 @@ const KANJI_DATA = [
         "example": "この店の開店は十時です。",
         "translation": "Cửa hàng này mở lúc mười giờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "明",
@@ -4652,7 +4798,8 @@ const KANJI_DATA = [
         "example": "明日は休みです。",
         "translation": "Ngày mai tôi được nghỉ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "歩",
@@ -4679,7 +4826,8 @@ const KANJI_DATA = [
         "example": "犬と散歩します。",
         "translation": "Tôi đi dạo với chó."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "画",
@@ -4697,7 +4845,7 @@ const KANJI_DATA = [
       "はかりごと",
       "はか.る"
     ],
-    "hanViet": "hoạ ? hoạch",
+    "hanViet": "hoạ / hoạch",
     "strokes": 8,
     "id": "N4-kanji-画",
     "lesson": 7,
@@ -4717,7 +4865,8 @@ const KANJI_DATA = [
         "example": "映画館で映画を見ます。",
         "translation": "Tôi xem phim ở rạp."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "知",
@@ -4729,7 +4878,7 @@ const KANJI_DATA = [
       "し.る",
       "し.らせる"
     ],
-    "hanViet": "tri ? trí",
+    "hanViet": "tri / trí",
     "strokes": 8,
     "id": "N4-kanji-知",
     "lesson": 7,
@@ -4742,7 +4891,8 @@ const KANJI_DATA = [
         "example": "駅で知り合いに会いました。",
         "translation": "Tôi đã gặp người quen ở ga."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "室",
@@ -4773,7 +4923,8 @@ const KANJI_DATA = [
         "example": "待合室で待ってください。",
         "translation": "Hãy đợi ở phòng chờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "思",
@@ -4786,7 +4937,7 @@ const KANJI_DATA = [
       "おもえら.く",
       "おぼ.す"
     ],
-    "hanViet": "tư ? tứ ? tai",
+    "hanViet": "tư / tứ / tai",
     "strokes": 9,
     "id": "N4-kanji-思",
     "lesson": 8,
@@ -4799,7 +4950,8 @@ const KANJI_DATA = [
         "example": "旅行の思い出を話しました。",
         "translation": "Tôi đã kể kỷ niệm chuyến đi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "海",
@@ -4823,7 +4975,8 @@ const KANJI_DATA = [
         "example": "海外で働いています。",
         "translation": "Tôi đang làm việc ở nước ngoài."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "茶",
@@ -4846,7 +4999,8 @@ const KANJI_DATA = [
         "example": "お茶を一杯飲みます。",
         "translation": "Tôi uống một tách trà."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "以",
@@ -4870,7 +5024,8 @@ const KANJI_DATA = [
         "example": "十八歳以上の人が入れます。",
         "translation": "Người từ mười tám tuổi trở lên được vào."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "夏",
@@ -4883,7 +5038,7 @@ const KANJI_DATA = [
     "kun": [
       "なつ"
     ],
-    "hanViet": "hạ ? giạ ? giá",
+    "hanViet": "hạ / giạ / giá",
     "strokes": 10,
     "id": "N4-kanji-夏",
     "lesson": 8,
@@ -4896,7 +5051,8 @@ const KANJI_DATA = [
         "example": "夏休みに海へ行きます。",
         "translation": "Tôi đi biển vào kỳ nghỉ hè."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "家",
@@ -4910,7 +5066,7 @@ const KANJI_DATA = [
       "や",
       "うち"
     ],
-    "hanViet": "gia ? cô",
+    "hanViet": "gia / cô",
     "strokes": 10,
     "id": "N4-kanji-家",
     "lesson": 8,
@@ -4923,7 +5079,8 @@ const KANJI_DATA = [
         "example": "家族は四人です。",
         "translation": "Gia đình tôi có bốn người."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "紙",
@@ -4961,7 +5118,8 @@ const KANJI_DATA = [
         "example": "友達に手紙を書きます。",
         "translation": "Tôi viết thư cho bạn."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "通",
@@ -4993,7 +5151,8 @@ const KANJI_DATA = [
         "example": "この町は交通が便利です。",
         "translation": "Giao thông ở thị trấn này thuận tiện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "強",
@@ -5009,7 +5168,7 @@ const KANJI_DATA = [
       "し.いる",
       "こわ.い"
     ],
-    "hanViet": "cường ? cưỡng",
+    "hanViet": "cường / cưỡng",
     "strokes": 11,
     "id": "N4-kanji-強",
     "lesson": 8,
@@ -5022,7 +5181,8 @@ const KANJI_DATA = [
         "example": "毎日、二時間勉強します。",
         "translation": "Mỗi ngày tôi học hai giờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "教",
@@ -5034,7 +5194,7 @@ const KANJI_DATA = [
       "おし.える",
       "おそ.わる"
     ],
-    "hanViet": "giáo ? giao",
+    "hanViet": "giáo / giao",
     "strokes": 11,
     "id": "N4-kanji-教",
     "lesson": 9,
@@ -5054,7 +5214,8 @@ const KANJI_DATA = [
         "example": "教室で先生を待ちます。",
         "translation": "Tôi đợi giáo viên trong lớp."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "理",
@@ -5065,7 +5226,7 @@ const KANJI_DATA = [
     "kun": [
       "ことわり"
     ],
-    "hanViet": "lý ? lí",
+    "hanViet": "lý / lí",
     "strokes": 11,
     "id": "N4-kanji-理",
     "lesson": 9,
@@ -5078,7 +5239,8 @@ const KANJI_DATA = [
         "example": "日本の料理が好きです。",
         "translation": "Tôi thích món ăn Nhật."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "週",
@@ -5107,7 +5269,8 @@ const KANJI_DATA = [
         "example": "一週間、日本にいました。",
         "translation": "Tôi đã ở Nhật một tuần."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "魚",
@@ -5133,7 +5296,8 @@ const KANJI_DATA = [
         "example": "家で金魚を飼っています。",
         "translation": "Tôi nuôi cá vàng ở nhà."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "鳥",
@@ -5157,7 +5321,8 @@ const KANJI_DATA = [
         "example": "小鳥が木にいます。",
         "translation": "Có một chú chim nhỏ trên cây."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "黒",
@@ -5183,7 +5348,8 @@ const KANJI_DATA = [
         "example": "黒板に答えを書いてください。",
         "translation": "Hãy viết đáp án lên bảng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "住",
@@ -5198,7 +5364,7 @@ const KANJI_DATA = [
       "す.まう",
       "-ず.まい"
     ],
-    "hanViet": "trú ? trụ",
+    "hanViet": "trú / trụ",
     "strokes": 7,
     "id": "N4-kanji-住",
     "lesson": 9,
@@ -5211,7 +5377,8 @@ const KANJI_DATA = [
         "example": "住所を教えてください。",
         "translation": "Hãy cho tôi biết địa chỉ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "医",
@@ -5224,7 +5391,7 @@ const KANJI_DATA = [
       "い.する",
       "くすし"
     ],
-    "hanViet": "y ? ế",
+    "hanViet": "y / ế",
     "strokes": 7,
     "id": "N4-kanji-医",
     "lesson": 9,
@@ -5237,7 +5404,8 @@ const KANJI_DATA = [
         "example": "医者に相談しました。",
         "translation": "Tôi đã hỏi ý kiến bác sĩ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "究",
@@ -5269,7 +5437,8 @@ const KANJI_DATA = [
         "example": "姉は研究者です。",
         "translation": "Chị tôi là nhà nghiên cứu."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "者",
@@ -5314,7 +5483,8 @@ const KANJI_DATA = [
         "example": "姉は研究者です。",
         "translation": "Chị tôi là nhà nghiên cứu."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "研",
@@ -5325,7 +5495,7 @@ const KANJI_DATA = [
     "kun": [
       "と.ぐ"
     ],
-    "hanViet": "nghiên ? nghiễn",
+    "hanViet": "nghiên / nghiễn",
     "strokes": 9,
     "id": "N4-kanji-研",
     "lesson": 10,
@@ -5345,7 +5515,8 @@ const KANJI_DATA = [
         "example": "大学で日本語を研究しています。",
         "translation": "Tôi đang nghiên cứu tiếng Nhật ở đại học."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "場",
@@ -5357,7 +5528,7 @@ const KANJI_DATA = [
     "kun": [
       "ば"
     ],
-    "hanViet": "trường ? tràng",
+    "hanViet": "trường / tràng",
     "strokes": 12,
     "id": "N4-kanji-場",
     "lesson": 10,
@@ -5384,7 +5555,8 @@ const KANJI_DATA = [
         "example": "広場で子供が遊んでいます。",
         "translation": "Trẻ em đang chơi ở quảng trường."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "朝",
@@ -5395,7 +5567,7 @@ const KANJI_DATA = [
     "kun": [
       "あさ"
     ],
-    "hanViet": "triêu ? triều ? trào",
+    "hanViet": "triêu / triều / trào",
     "strokes": 12,
     "id": "N4-kanji-朝",
     "lesson": 10,
@@ -5422,7 +5594,8 @@ const KANJI_DATA = [
         "example": "毎朝、朝ご飯を食べます。",
         "translation": "Mỗi sáng tôi ăn sáng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "答",
@@ -5447,7 +5620,8 @@ const KANJI_DATA = [
         "example": "答案に名前を書きます。",
         "translation": "Tôi viết tên vào bài thi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "買",
@@ -5471,7 +5645,8 @@ const KANJI_DATA = [
         "example": "母と買い物に行きます。",
         "translation": "Tôi đi mua sắm với mẹ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "道",
@@ -5484,7 +5659,7 @@ const KANJI_DATA = [
       "みち",
       "いう"
     ],
-    "hanViet": "đạo ? đáo",
+    "hanViet": "đạo / đáo",
     "strokes": 12,
     "id": "N4-kanji-道",
     "lesson": 10,
@@ -5497,7 +5672,8 @@ const KANJI_DATA = [
         "example": "この道路は広いです。",
         "translation": "Con đường này rộng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "楽",
@@ -5532,7 +5708,8 @@ const KANJI_DATA = [
         "example": "音楽を聞くのが好きです。",
         "translation": "Tôi thích nghe nhạc."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "事",
@@ -5573,7 +5750,8 @@ const KANJI_DATA = [
         "example": "仕事は五時に終わります。",
         "translation": "Công việc kết thúc lúc năm giờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "使",
@@ -5587,7 +5765,7 @@ const KANJI_DATA = [
       "-つか.い",
       "-づか.い"
     ],
-    "hanViet": "sử ? sứ",
+    "hanViet": "sử / sứ",
     "strokes": 8,
     "id": "N4-kanji-使",
     "lesson": 10,
@@ -5600,7 +5778,8 @@ const KANJI_DATA = [
         "example": "この機械の使い方を教えてください。",
         "translation": "Hãy chỉ cho tôi cách dùng máy này."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "始",
@@ -5613,7 +5792,7 @@ const KANJI_DATA = [
       "-はじ.める",
       "はじ.まる"
     ],
-    "hanViet": "thuỷ ? thí ? thỉ",
+    "hanViet": "thuỷ / thí / thỉ",
     "strokes": 8,
     "id": "N4-kanji-始",
     "lesson": 10,
@@ -5626,7 +5805,8 @@ const KANJI_DATA = [
         "example": "試験開始の時間を確認しました。",
         "translation": "Tôi đã kiểm tra giờ bắt đầu thi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "服",
@@ -5648,7 +5828,8 @@ const KANJI_DATA = [
         "example": "新しい洋服を買いました。",
         "translation": "Tôi đã mua quần áo mới."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "物",
@@ -5695,7 +5876,8 @@ const KANJI_DATA = [
         "example": "あの建物は病院です。",
         "translation": "Tòa nhà kia là bệnh viện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "屋",
@@ -5726,7 +5908,8 @@ const KANJI_DATA = [
         "example": "駅の前に本屋があります。",
         "translation": "Trước ga có một hiệu sách."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "度",
@@ -5740,7 +5923,7 @@ const KANJI_DATA = [
       "たび",
       "-た.い"
     ],
-    "hanViet": "độ ? đạc",
+    "hanViet": "độ / đạc",
     "strokes": 9,
     "id": "N4-kanji-度",
     "lesson": 11,
@@ -5753,7 +5936,8 @@ const KANJI_DATA = [
         "example": "今度、一緒に行きましょう。",
         "translation": "Lần tới hãy đi cùng nhau nhé."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "待",
@@ -5778,7 +5962,8 @@ const KANJI_DATA = [
         "example": "待合室で待ってください。",
         "translation": "Hãy đợi ở phòng chờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "持",
@@ -5811,7 +5996,8 @@ const KANJI_DATA = [
         "example": "兄は力持ちです。",
         "translation": "Anh trai tôi là người khỏe mạnh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "界",
@@ -5840,7 +6026,8 @@ const KANJI_DATA = [
         "example": "世界の国を勉強します。",
         "translation": "Tôi học về các nước trên thế giới."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "発",
@@ -5869,7 +6056,8 @@ const KANJI_DATA = [
         "example": "出発は明日の朝です。",
         "translation": "Giờ khởi hành là sáng mai."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "送",
@@ -5893,7 +6081,8 @@ const KANJI_DATA = [
         "example": "駅の放送を聞きました。",
         "translation": "Tôi đã nghe thông báo phát thanh ở ga."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "重",
@@ -5911,7 +6100,7 @@ const KANJI_DATA = [
       "かさ.なる",
       "おも"
     ],
-    "hanViet": "trùng ? trọng",
+    "hanViet": "trùng / trọng",
     "strokes": 9,
     "id": "N4-kanji-重",
     "lesson": 11,
@@ -5931,7 +6120,8 @@ const KANJI_DATA = [
         "example": "毎朝、体重を測ります。",
         "translation": "Mỗi sáng tôi đo cân nặng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "起",
@@ -5946,7 +6136,7 @@ const KANJI_DATA = [
       "おこ.す",
       "た.つ"
     ],
-    "hanViet": "khởi ? khỉ",
+    "hanViet": "khởi / khỉ",
     "strokes": 10,
     "id": "N4-kanji-起",
     "lesson": 12,
@@ -5959,7 +6149,8 @@ const KANJI_DATA = [
         "example": "起床は毎朝六時です。",
         "translation": "Giờ thức dậy là sáu giờ mỗi sáng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "院",
@@ -5981,7 +6172,8 @@ const KANJI_DATA = [
         "example": "病院で薬をもらいました。",
         "translation": "Tôi đã nhận thuốc ở bệnh viện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "終",
@@ -6010,7 +6202,8 @@ const KANJI_DATA = [
         "example": "この電車の終点は東京です。",
         "translation": "Ga cuối của tàu này là Tokyo."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "習",
@@ -6036,7 +6229,8 @@ const KANJI_DATA = [
         "example": "毎日、会話の練習をします。",
         "translation": "Mỗi ngày tôi luyện hội thoại."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "転",
@@ -6074,7 +6268,8 @@ const KANJI_DATA = [
         "example": "自転車で学校へ行きます。",
         "translation": "Tôi đi học bằng xe đạp."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "運",
@@ -6105,7 +6300,8 @@ const KANJI_DATA = [
         "example": "父は車の運転が上手です。",
         "translation": "Bố tôi lái xe giỏi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "開",
@@ -6141,7 +6337,8 @@ const KANJI_DATA = [
         "example": "試験開始の時間を確認しました。",
         "translation": "Tôi đã kiểm tra giờ bắt đầu thi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "集",
@@ -6167,7 +6364,8 @@ const KANJI_DATA = [
         "example": "集合場所は駅の前です。",
         "translation": "Địa điểm tập trung là trước ga."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "飲",
@@ -6180,7 +6378,7 @@ const KANJI_DATA = [
       "の.む",
       "-の.み"
     ],
-    "hanViet": "ẩm ? ấm",
+    "hanViet": "ẩm / ấm",
     "strokes": 12,
     "id": "N4-kanji-飲",
     "lesson": 12,
@@ -6193,7 +6391,8 @@ const KANJI_DATA = [
         "example": "冷たい飲み物が欲しいです。",
         "translation": "Tôi muốn đồ uống lạnh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "業",
@@ -6218,7 +6417,8 @@ const KANJI_DATA = [
         "example": "九時から授業があります。",
         "translation": "Có tiết học từ chín giờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "漢",
@@ -6240,7 +6440,8 @@ const KANJI_DATA = [
         "example": "この漢字は読めますか。",
         "translation": "Bạn có đọc được chữ Kanji này không?"
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "歌",
@@ -6265,7 +6466,8 @@ const KANJI_DATA = [
         "example": "姉は歌手になりたいです。",
         "translation": "Chị tôi muốn trở thành ca sĩ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "親",
@@ -6279,7 +6481,7 @@ const KANJI_DATA = [
       "した.しい",
       "した.しむ"
     ],
-    "hanViet": "thân ? thấn",
+    "hanViet": "thân / thấn",
     "strokes": 16,
     "id": "N4-kanji-親",
     "lesson": 13,
@@ -6292,7 +6494,8 @@ const KANJI_DATA = [
         "example": "両親はベトナムにいます。",
         "translation": "Bố mẹ tôi ở Việt Nam."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "病",
@@ -6326,7 +6529,8 @@ const KANJI_DATA = [
         "example": "病院で薬をもらいました。",
         "translation": "Tôi đã nhận thuốc ở bệnh viện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "別",
@@ -6351,7 +6555,8 @@ const KANJI_DATA = [
         "example": "今日は特別な日です。",
         "translation": "Hôm nay là ngày đặc biệt."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "注",
@@ -6377,7 +6582,8 @@ const KANJI_DATA = [
         "example": "車に注意してください。",
         "translation": "Hãy chú ý xe cộ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "洋",
@@ -6406,7 +6612,8 @@ const KANJI_DATA = [
         "example": "新しい洋服を買いました。",
         "translation": "Tôi đã mua quần áo mới."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "特",
@@ -6435,7 +6642,8 @@ const KANJI_DATA = [
         "example": "今日は特別な日です。",
         "translation": "Hôm nay là ngày đặc biệt."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "意",
@@ -6444,7 +6652,7 @@ const KANJI_DATA = [
       "い"
     ],
     "kun": [],
-    "hanViet": "ý ? y",
+    "hanViet": "ý / y",
     "strokes": 13,
     "id": "N4-kanji-意",
     "lesson": 13,
@@ -6464,7 +6672,8 @@ const KANJI_DATA = [
         "example": "車に注意してください。",
         "translation": "Hãy chú ý xe cộ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "味",
@@ -6496,7 +6705,8 @@ const KANJI_DATA = [
         "example": "この言葉の意味を調べます。",
         "translation": "Tôi tra nghĩa của từ này."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "勉",
@@ -6507,7 +6717,7 @@ const KANJI_DATA = [
     "kun": [
       "つと.める"
     ],
-    "hanViet": "miễn ? mẫn",
+    "hanViet": "miễn / mẫn",
     "strokes": 10,
     "id": "N4-kanji-勉",
     "lesson": 14,
@@ -6520,7 +6730,8 @@ const KANJI_DATA = [
         "example": "友達と勉強しています。",
         "translation": "Tôi đang học cùng bạn."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "旅",
@@ -6544,7 +6755,8 @@ const KANJI_DATA = [
         "example": "家族と旅行に行きます。",
         "translation": "Tôi đi du lịch với gia đình."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "員",
@@ -6553,7 +6765,7 @@ const KANJI_DATA = [
       "いん"
     ],
     "kun": [],
-    "hanViet": "viên ? vân",
+    "hanViet": "viên / vân",
     "strokes": 10,
     "id": "N4-kanji-員",
     "lesson": 14,
@@ -6580,7 +6792,8 @@ const KANJI_DATA = [
         "example": "店員に値段を聞きました。",
         "translation": "Tôi đã hỏi nhân viên cửa hàng về giá."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "動",
@@ -6619,7 +6832,8 @@ const KANJI_DATA = [
         "example": "毎朝、運動をします。",
         "translation": "Mỗi sáng tôi tập thể dục."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "悪",
@@ -6652,7 +6866,8 @@ const KANJI_DATA = [
         "example": "人の悪口を言わないでください。",
         "translation": "Đừng nói xấu người khác."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "族",
@@ -6661,7 +6876,7 @@ const KANJI_DATA = [
       "ぞく"
     ],
     "kun": [],
-    "hanViet": "tộc ? tấu ? thấu",
+    "hanViet": "tộc / tấu / thấu",
     "strokes": 11,
     "id": "N4-kanji-族",
     "lesson": 14,
@@ -6674,7 +6889,8 @@ const KANJI_DATA = [
         "example": "週末は家族に会います。",
         "translation": "Cuối tuần tôi gặp gia đình."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "着",
@@ -6691,7 +6907,7 @@ const KANJI_DATA = [
       "つ.く",
       "つ.ける"
     ],
-    "hanViet": "trước ? hồ ? trứ ? trữ",
+    "hanViet": "trước / hồ / trứ / trữ",
     "strokes": 12,
     "id": "N4-kanji-着",
     "lesson": 14,
@@ -6704,7 +6920,8 @@ const KANJI_DATA = [
         "example": "到着は午後三時です。",
         "translation": "Giờ đến là ba giờ chiều."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "野",
@@ -6730,7 +6947,8 @@ const KANJI_DATA = [
         "example": "毎日、野菜を食べます。",
         "translation": "Mỗi ngày tôi ăn rau."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "風",
@@ -6744,7 +6962,7 @@ const KANJI_DATA = [
       "かざ-",
       "-かぜ"
     ],
-    "hanViet": "phong ? phóng ? phúng",
+    "hanViet": "phong / phóng / phúng",
     "strokes": 9,
     "id": "N4-kanji-風",
     "lesson": 14,
@@ -6764,7 +6982,8 @@ const KANJI_DATA = [
         "example": "台風が近づいています。",
         "translation": "Bão đang đến gần."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "新",
@@ -6791,7 +7010,8 @@ const KANJI_DATA = [
         "example": "父は毎朝、新聞を読みます。",
         "translation": "Bố tôi đọc báo mỗi sáng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "問",
@@ -6824,7 +7044,8 @@ const KANJI_DATA = [
         "example": "質問がある人は手を上げてください。",
         "translation": "Ai có câu hỏi hãy giơ tay."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "銀",
@@ -6848,7 +7069,8 @@ const KANJI_DATA = [
         "example": "銀行は三時に閉まります。",
         "translation": "Ngân hàng đóng cửa lúc ba giờ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "題",
@@ -6857,7 +7079,7 @@ const KANJI_DATA = [
       "だい"
     ],
     "kun": [],
-    "hanViet": "đề ? đệ",
+    "hanViet": "đề / đệ",
     "strokes": 18,
     "id": "N4-kanji-題",
     "lesson": 15,
@@ -6877,7 +7099,8 @@ const KANJI_DATA = [
         "example": "この問題は難しいです。",
         "translation": "Câu hỏi này khó."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "館",
@@ -6909,7 +7132,8 @@ const KANJI_DATA = [
         "example": "映画館で映画を見ます。",
         "translation": "Tôi xem phim ở rạp."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "駅",
@@ -6931,7 +7155,8 @@ const KANJI_DATA = [
         "example": "駅前で友達に会います。",
         "translation": "Tôi gặp bạn trước ga."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "料",
@@ -6940,7 +7165,7 @@ const KANJI_DATA = [
       "りょう"
     ],
     "kun": [],
-    "hanViet": "liệu ? liêu",
+    "hanViet": "liệu / liêu",
     "strokes": 10,
     "id": "N4-kanji-料",
     "lesson": 15,
@@ -6960,7 +7185,8 @@ const KANJI_DATA = [
         "example": "日本の料理が好きです。",
         "translation": "Tôi thích món ăn Nhật."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "映",
@@ -6994,7 +7220,8 @@ const KANJI_DATA = [
         "example": "週末に映画を見ます。",
         "translation": "Cuối tuần tôi xem phim."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "私",
@@ -7019,7 +7246,8 @@ const KANJI_DATA = [
         "example": "妹は私立の学校に通っています。",
         "translation": "Em gái tôi học ở trường tư."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "帰",
@@ -7046,7 +7274,8 @@ const KANJI_DATA = [
         "example": "来月、帰国します。",
         "translation": "Tháng sau tôi về nước."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "春",
@@ -7070,7 +7299,8 @@ const KANJI_DATA = [
         "example": "春休みに旅行します。",
         "translation": "Tôi đi du lịch vào kỳ nghỉ xuân."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "昼",
@@ -7094,7 +7324,8 @@ const KANJI_DATA = [
         "example": "昼休みに本を読みます。",
         "translation": "Tôi đọc sách trong giờ nghỉ trưa."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "秋",
@@ -7106,7 +7337,7 @@ const KANJI_DATA = [
       "あき",
       "とき"
     ],
-    "hanViet": "thu ? thâu",
+    "hanViet": "thu / thâu",
     "strokes": 9,
     "id": "N4-kanji-秋",
     "lesson": 16,
@@ -7119,7 +7350,8 @@ const KANJI_DATA = [
         "example": "秋分の日は祝日です。",
         "translation": "Ngày thu phân là ngày lễ."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "計",
@@ -7131,7 +7363,7 @@ const KANJI_DATA = [
       "はか.る",
       "はか.らう"
     ],
-    "hanViet": "kế ? kê",
+    "hanViet": "kế / kê",
     "strokes": 9,
     "id": "N4-kanji-計",
     "lesson": 16,
@@ -7151,7 +7383,8 @@ const KANJI_DATA = [
         "example": "体重計に乗ってください。",
         "translation": "Hãy bước lên cân."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "建",
@@ -7166,7 +7399,7 @@ const KANJI_DATA = [
       "-だ.て",
       "た.つ"
     ],
-    "hanViet": "kiến ? kiển",
+    "hanViet": "kiến / kiển",
     "strokes": 9,
     "id": "N4-kanji-建",
     "lesson": 16,
@@ -7179,7 +7412,8 @@ const KANJI_DATA = [
         "example": "あの建物は病院です。",
         "translation": "Tòa nhà kia là bệnh viện."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "英",
@@ -7203,7 +7437,8 @@ const KANJI_DATA = [
         "example": "英語も勉強しています。",
         "translation": "Tôi cũng đang học tiếng Anh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "飯",
@@ -7214,7 +7449,7 @@ const KANJI_DATA = [
     "kun": [
       "めし"
     ],
-    "hanViet": "phạn ? phãn",
+    "hanViet": "phạn / phãn",
     "strokes": 12,
     "id": "N4-kanji-飯",
     "lesson": 16,
@@ -7227,7 +7462,8 @@ const KANJI_DATA = [
         "example": "毎朝、朝ご飯を食べます。",
         "translation": "Mỗi sáng tôi ăn sáng."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "曜",
@@ -7270,7 +7506,8 @@ const KANJI_DATA = [
         "example": "木曜日に友達と会います。",
         "translation": "Tôi gặp bạn vào thứ năm."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "品",
@@ -7302,7 +7539,8 @@ const KANJI_DATA = [
         "example": "学生の作品を見ました。",
         "translation": "Tôi đã xem tác phẩm của học sinh."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "急",
@@ -7335,7 +7573,8 @@ const KANJI_DATA = [
         "example": "特急で京都へ行きます。",
         "translation": "Tôi đi Kyoto bằng tàu tốc hành đặc biệt."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "真",
@@ -7368,7 +7607,8 @@ const KANJI_DATA = [
         "example": "旅行の写真を見せます。",
         "translation": "Tôi cho xem ảnh chuyến du lịch."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "堂",
@@ -7377,7 +7617,7 @@ const KANJI_DATA = [
       "どう"
     ],
     "kun": [],
-    "hanViet": "đường ? đàng",
+    "hanViet": "đường / đàng",
     "strokes": 11,
     "id": "N4-kanji-堂",
     "lesson": 17,
@@ -7390,7 +7630,8 @@ const KANJI_DATA = [
         "example": "学校の食堂で食べます。",
         "translation": "Tôi ăn ở nhà ăn của trường."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "試",
@@ -7415,7 +7656,8 @@ const KANJI_DATA = [
         "example": "来週、試験があります。",
         "translation": "Tuần sau có kỳ thi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "借",
@@ -7439,7 +7681,8 @@ const KANJI_DATA = [
         "example": "この傘は借り物です。",
         "translation": "Chiếc ô này là đồ đi mượn."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "験",
@@ -7474,7 +7717,8 @@ const KANJI_DATA = [
         "example": "来週、試験があります。",
         "translation": "Tuần sau có kỳ thi."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "質",
@@ -7490,7 +7734,7 @@ const KANJI_DATA = [
       "もと",
       "わりふ"
     ],
-    "hanViet": "chất ? chí",
+    "hanViet": "chất / chí",
     "strokes": 15,
     "id": "N4-kanji-質",
     "lesson": 17,
@@ -7503,7 +7747,8 @@ const KANJI_DATA = [
         "example": "質問がある人は手を上げてください。",
         "translation": "Ai có câu hỏi hãy giơ tay."
       }
-    ]
+    ],
+    "kind": "kanji"
   },
   {
     "character": "貸",
@@ -7516,7 +7761,7 @@ const KANJI_DATA = [
       "か.し-",
       "かし-"
     ],
-    "hanViet": "thải ? thắc",
+    "hanViet": "thải / thắc",
     "strokes": 12,
     "id": "N4-kanji-貸",
     "lesson": 17,
@@ -7529,6 +7774,781 @@ const KANJI_DATA = [
         "example": "本の貸し出しは二週間です。",
         "translation": "Thời hạn cho mượn sách là hai tuần."
       }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "口",
+    "level": "N5",
+    "on": [
+      "こう",
+      "く"
+    ],
+    "kun": [
+      "くち"
+    ],
+    "hanViet": "khẩu",
+    "strokes": 3,
+    "id": "N5-kanji-口",
+    "lesson": 8,
+    "meaning": "miệng; cửa",
+    "words": [
+      {
+        "word": "人口",
+        "reading": "じんこう",
+        "meaning": "dân số",
+        "example": "この町は人口が少ないです。",
+        "translation": "Thị trấn này có dân số ít."
+      },
+      {
+        "word": "入口",
+        "reading": "いりぐち",
+        "meaning": "lối vào",
+        "example": "入口は右にあります。",
+        "translation": "Lối vào nằm bên phải."
+      },
+      {
+        "word": "出口",
+        "reading": "でぐち",
+        "meaning": "lối ra",
+        "example": "出口はあそこです。",
+        "translation": "Lối ra ở đằng kia."
+      },
+      {
+        "word": "北口",
+        "reading": "きたぐち",
+        "meaning": "cửa phía bắc",
+        "example": "北口で待っています。",
+        "translation": "Tôi đang đợi ở cửa phía bắc."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "手",
+    "level": "N5",
+    "on": [
+      "しゅ",
+      "ず"
+    ],
+    "kun": [
+      "て",
+      "て-",
+      "-て",
+      "た-"
+    ],
+    "hanViet": "thủ",
+    "strokes": 4,
+    "id": "N5-kanji-手",
+    "lesson": 9,
+    "meaning": "tay",
+    "words": [
+      {
+        "word": "手紙",
+        "reading": "てがみ",
+        "meaning": "thư",
+        "example": "友達に手紙を書きます。",
+        "translation": "Tôi viết thư cho bạn."
+      },
+      {
+        "word": "上手",
+        "reading": "じょうず",
+        "meaning": "giỏi; khéo",
+        "example": "姉は料理が上手です。",
+        "translation": "Chị tôi nấu ăn giỏi."
+      },
+      {
+        "word": "右手",
+        "reading": "みぎて",
+        "meaning": "tay phải",
+        "example": "右手で字を書きます。",
+        "translation": "Tôi viết chữ bằng tay phải."
+      },
+      {
+        "word": "左手",
+        "reading": "ひだりて",
+        "meaning": "tay trái",
+        "example": "左手に時計をしています。",
+        "translation": "Tôi đeo đồng hồ ở tay trái."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "目",
+    "level": "N5",
+    "on": [
+      "もく",
+      "ぼく"
+    ],
+    "kun": [
+      "め",
+      "-め",
+      "ま-"
+    ],
+    "hanViet": "mục",
+    "strokes": 5,
+    "id": "N5-kanji-目",
+    "lesson": 9,
+    "meaning": "mắt; mục",
+    "words": [
+      {
+        "word": "目的",
+        "reading": "もくてき",
+        "meaning": "mục đích",
+        "example": "旅行の目的は何ですか。",
+        "translation": "Mục đích của chuyến đi là gì?"
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "立",
+    "level": "N5",
+    "on": [
+      "りつ",
+      "りゅう",
+      "りっとる"
+    ],
+    "kun": [
+      "た.つ",
+      "-た.つ",
+      "た.ち-",
+      "た.てる",
+      "-た.てる",
+      "た.て-",
+      "たて-",
+      "-た.て",
+      "-だ.て",
+      "-だ.てる"
+    ],
+    "hanViet": "lập",
+    "strokes": 5,
+    "id": "N5-kanji-立",
+    "lesson": 9,
+    "meaning": "đứng; lập",
+    "words": [
+      {
+        "word": "国立",
+        "reading": "こくりつ",
+        "meaning": "quốc lập",
+        "example": "国立の大学で学んでいます。",
+        "translation": "Tôi đang học tại một đại học quốc lập."
+      },
+      {
+        "word": "私立",
+        "reading": "しりつ",
+        "meaning": "tư lập",
+        "example": "妹は私立の学校に通っています。",
+        "translation": "Em gái tôi học ở trường tư."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "分",
+    "on": [
+      "ぶん",
+      "ふん",
+      "ぶ"
+    ],
+    "kun": [
+      "わ.ける",
+      "わ.け",
+      "わ.かれる",
+      "わ.かる",
+      "わ.かつ"
+    ],
+    "hanViet": "phân / phận / phần",
+    "strokes": 4,
+    "id": "N5-kanji-分",
+    "level": "N5",
+    "lesson": 9,
+    "kind": "kanji",
+    "meaning": "phần; phút; chia",
+    "words": [
+      {
+        "word": "半分",
+        "reading": "はんぶん",
+        "meaning": "một nửa",
+        "example": "パンを半分食べました。",
+        "translation": "Tôi đã ăn một nửa chiếc bánh mì."
+      },
+      {
+        "word": "十分",
+        "reading": "じゅっぷん",
+        "meaning": "mười phút (cũng đọc じっぷん; じゅうぶん mang nghĩa khác: đầy đủ)",
+        "example": "駅まで十分かかります。",
+        "translation": "Đến ga mất mười phút."
+      }
     ]
+  },
+  {
+    "character": "少",
+    "level": "N5",
+    "on": [
+      "しょう"
+    ],
+    "kun": [
+      "すく.ない",
+      "すこ.し"
+    ],
+    "hanViet": "thiểu / thiếu",
+    "strokes": 4,
+    "id": "N5-kanji-少",
+    "lesson": 9,
+    "meaning": "ít",
+    "words": [
+      {
+        "word": "少年",
+        "reading": "しょうねん",
+        "meaning": "thiếu niên; cậu bé",
+        "example": "少年が本を読んでいます。",
+        "translation": "Một cậu bé đang đọc sách."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "古",
+    "level": "N5",
+    "on": [
+      "こ"
+    ],
+    "kun": [
+      "ふる.い",
+      "ふる-",
+      "-ふる.す"
+    ],
+    "hanViet": "cổ",
+    "strokes": 5,
+    "id": "N5-kanji-古",
+    "lesson": 9,
+    "meaning": "cũ; xưa",
+    "words": [
+      {
+        "word": "中古",
+        "reading": "ちゅうこ",
+        "meaning": "đã qua sử dụng",
+        "example": "中古の車を買いました。",
+        "translation": "Tôi đã mua một chiếc xe cũ."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "耳",
+    "on": [
+      "じ"
+    ],
+    "kun": [
+      "みみ"
+    ],
+    "hanViet": "nhĩ",
+    "strokes": 6,
+    "id": "N5-kanji-耳",
+    "level": "N5",
+    "lesson": 9,
+    "kind": "kanji",
+    "meaning": "tai",
+    "words": [
+      {
+        "word": "耳鼻科",
+        "reading": "じびか",
+        "meaning": "khoa tai mũi họng",
+        "example": "耳が痛いので、耳鼻科に行きます。",
+        "translation": "Vì bị đau tai nên tôi đi khám tai mũi họng."
+      },
+      {
+        "word": "耳元",
+        "reading": "みみもと",
+        "meaning": "bên tai; sát tai",
+        "example": "友達が耳元で小さな声で話しました。",
+        "translation": "Bạn tôi đã nói nhỏ bên tai tôi."
+      }
+    ]
+  },
+  {
+    "character": "花",
+    "level": "N5",
+    "on": [
+      "か",
+      "け"
+    ],
+    "kun": [
+      "はな"
+    ],
+    "hanViet": "hoa",
+    "strokes": 7,
+    "id": "N5-kanji-花",
+    "lesson": 9,
+    "meaning": "hoa",
+    "words": [
+      {
+        "word": "花見",
+        "reading": "はなみ",
+        "meaning": "ngắm hoa (thường là anh đào)",
+        "example": "春に花見をします。",
+        "translation": "Mùa xuân tôi đi ngắm hoa."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "足",
+    "level": "N5",
+    "on": [
+      "そく"
+    ],
+    "kun": [
+      "あし",
+      "た.りる",
+      "た.る",
+      "た.す"
+    ],
+    "hanViet": "túc / tú",
+    "strokes": 7,
+    "id": "N5-kanji-足",
+    "lesson": 9,
+    "meaning": "chân; đủ",
+    "words": [
+      {
+        "word": "足音",
+        "reading": "あしおと",
+        "meaning": "tiếng bước chân",
+        "example": "廊下から足音が聞こえます。",
+        "translation": "Tôi nghe thấy tiếng bước chân từ hành lang."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "会",
+    "level": "N5",
+    "on": [
+      "かい",
+      "え"
+    ],
+    "kun": [
+      "あ.う",
+      "あ.わせる",
+      "あつ.まる"
+    ],
+    "hanViet": "hội / cối",
+    "strokes": 6,
+    "id": "N5-kanji-会",
+    "lesson": 9,
+    "meaning": "gặp; hội",
+    "words": [
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "meaning": "công ty",
+        "example": "会社は駅の近くです。",
+        "translation": "Công ty ở gần ga."
+      },
+      {
+        "word": "教会",
+        "reading": "きょうかい",
+        "meaning": "nhà thờ",
+        "example": "駅の隣に教会があります。",
+        "translation": "Cạnh ga có một nhà thờ."
+      },
+      {
+        "word": "会社員",
+        "reading": "かいしゃいん",
+        "meaning": "nhân viên công ty",
+        "example": "父は会社員です。",
+        "translation": "Bố tôi là nhân viên công ty."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "多",
+    "level": "N5",
+    "on": [
+      "た"
+    ],
+    "kun": [
+      "おお.い",
+      "まさ.に",
+      "まさ.る"
+    ],
+    "hanViet": "đa",
+    "strokes": 6,
+    "id": "N5-kanji-多",
+    "lesson": 10,
+    "meaning": "nhiều",
+    "words": [
+      {
+        "word": "多数",
+        "reading": "たすう",
+        "meaning": "số đông; nhiều",
+        "example": "多数の人が参加しました。",
+        "translation": "Nhiều người đã tham gia."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "社",
+    "level": "N5",
+    "on": [
+      "しゃ"
+    ],
+    "kun": [
+      "やしろ"
+    ],
+    "hanViet": "xã",
+    "strokes": 7,
+    "id": "N5-kanji-社",
+    "lesson": 10,
+    "meaning": "công ty; đền",
+    "words": [
+      {
+        "word": "社員",
+        "reading": "しゃいん",
+        "meaning": "nhân viên công ty",
+        "example": "新しい社員を紹介します。",
+        "translation": "Tôi giới thiệu nhân viên mới."
+      },
+      {
+        "word": "会社",
+        "reading": "かいしゃ",
+        "meaning": "công ty",
+        "example": "会社は駅の近くです。",
+        "translation": "Công ty ở gần ga."
+      },
+      {
+        "word": "会社員",
+        "reading": "かいしゃいん",
+        "meaning": "nhân viên công ty",
+        "example": "父は会社員です。",
+        "translation": "Bố tôi là nhân viên công ty."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "言",
+    "level": "N5",
+    "on": [
+      "げん",
+      "ごん"
+    ],
+    "kun": [
+      "い.う",
+      "こと"
+    ],
+    "hanViet": "ngôn / ngân",
+    "strokes": 7,
+    "id": "N5-kanji-言",
+    "lesson": 10,
+    "meaning": "nói; lời",
+    "words": [
+      {
+        "word": "言葉",
+        "reading": "ことば",
+        "meaning": "từ ngữ; lời nói",
+        "example": "この言葉の意味が分かりません。",
+        "translation": "Tôi không hiểu nghĩa của từ này."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "空",
+    "level": "N5",
+    "on": [
+      "くう"
+    ],
+    "kun": [
+      "そら",
+      "あ.く",
+      "あ.き",
+      "あ.ける",
+      "から",
+      "す.く",
+      "す.かす",
+      "むな.しい"
+    ],
+    "hanViet": "không / khống / khổng",
+    "strokes": 8,
+    "id": "N5-kanji-空",
+    "lesson": 10,
+    "meaning": "trời; trống",
+    "words": [
+      {
+        "word": "空港",
+        "reading": "くうこう",
+        "meaning": "sân bay",
+        "example": "空港までバスで行きます。",
+        "translation": "Tôi đi xe buýt đến sân bay."
+      },
+      {
+        "word": "青空",
+        "reading": "あおぞら",
+        "meaning": "bầu trời xanh",
+        "example": "今日は青空が広がっています。",
+        "translation": "Hôm nay bầu trời xanh trải rộng."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "安",
+    "level": "N5",
+    "on": [
+      "あん"
+    ],
+    "kun": [
+      "やす.い",
+      "やす.まる",
+      "やす",
+      "やす.らか"
+    ],
+    "hanViet": "an / yên",
+    "strokes": 6,
+    "id": "N5-kanji-安",
+    "lesson": 10,
+    "meaning": "yên; rẻ",
+    "words": [
+      {
+        "word": "安全",
+        "reading": "あんぜん",
+        "meaning": "an toàn",
+        "example": "この道は安全です。",
+        "translation": "Con đường này an toàn."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "店",
+    "level": "N5",
+    "on": [
+      "てん"
+    ],
+    "kun": [
+      "みせ",
+      "たな"
+    ],
+    "hanViet": "điếm",
+    "strokes": 8,
+    "id": "N5-kanji-店",
+    "lesson": 10,
+    "meaning": "cửa hàng",
+    "words": [
+      {
+        "word": "店員",
+        "reading": "てんいん",
+        "meaning": "nhân viên cửa hàng",
+        "example": "店員に値段を聞きました。",
+        "translation": "Tôi đã hỏi nhân viên cửa hàng về giá."
+      },
+      {
+        "word": "売店",
+        "reading": "ばいてん",
+        "meaning": "quầy bán hàng",
+        "example": "駅の売店で水を買いました。",
+        "translation": "Tôi đã mua nước ở quầy bán hàng trong ga."
+      },
+      {
+        "word": "開店",
+        "reading": "かいてん",
+        "meaning": "mở cửa hàng; giờ mở cửa",
+        "example": "この店の開店は十時です。",
+        "translation": "Cửa hàng này mở lúc mười giờ."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "週",
+    "level": "N5",
+    "on": [
+      "しゅう"
+    ],
+    "kun": [],
+    "hanViet": "chu",
+    "strokes": 11,
+    "id": "N5-kanji-週",
+    "lesson": 10,
+    "meaning": "tuần",
+    "words": [
+      {
+        "word": "週末",
+        "reading": "しゅうまつ",
+        "meaning": "cuối tuần",
+        "example": "週末は何をしますか。",
+        "translation": "Cuối tuần bạn làm gì?"
+      },
+      {
+        "word": "一週間",
+        "reading": "いっしゅうかん",
+        "meaning": "một tuần",
+        "example": "一週間、日本にいました。",
+        "translation": "Tôi đã ở Nhật một tuần."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "魚",
+    "level": "N5",
+    "on": [
+      "ぎょ"
+    ],
+    "kun": [
+      "うお",
+      "さかな",
+      "-ざかな"
+    ],
+    "hanViet": "ngư",
+    "strokes": 11,
+    "id": "N5-kanji-魚",
+    "lesson": 10,
+    "meaning": "cá",
+    "words": [
+      {
+        "word": "金魚",
+        "reading": "きんぎょ",
+        "meaning": "cá vàng",
+        "example": "家で金魚を飼っています。",
+        "translation": "Tôi nuôi cá vàng ở nhà."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "買",
+    "level": "N5",
+    "on": [
+      "ばい"
+    ],
+    "kun": [
+      "か.う"
+    ],
+    "hanViet": "mãi",
+    "strokes": 12,
+    "id": "N5-kanji-買",
+    "lesson": 10,
+    "meaning": "mua",
+    "words": [
+      {
+        "word": "買い物",
+        "reading": "かいもの",
+        "meaning": "mua sắm",
+        "example": "母と買い物に行きます。",
+        "translation": "Tôi đi mua sắm với mẹ."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "道",
+    "level": "N5",
+    "on": [
+      "どう",
+      "とう"
+    ],
+    "kun": [
+      "みち",
+      "いう"
+    ],
+    "hanViet": "đạo / đáo",
+    "strokes": 12,
+    "id": "N5-kanji-道",
+    "lesson": 10,
+    "meaning": "đường; đạo",
+    "words": [
+      {
+        "word": "道路",
+        "reading": "どうろ",
+        "meaning": "đường sá",
+        "example": "この道路は広いです。",
+        "translation": "Con đường này rộng."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "飲",
+    "level": "N5",
+    "on": [
+      "いん",
+      "おん"
+    ],
+    "kun": [
+      "の.む",
+      "-の.み"
+    ],
+    "hanViet": "ẩm / ấm",
+    "strokes": 12,
+    "id": "N5-kanji-飲",
+    "lesson": 11,
+    "meaning": "uống",
+    "words": [
+      {
+        "word": "飲み物",
+        "reading": "のみもの",
+        "meaning": "đồ uống",
+        "example": "冷たい飲み物が欲しいです。",
+        "translation": "Tôi muốn đồ uống lạnh."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "新",
+    "level": "N5",
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "あたら.しい",
+      "あら.た",
+      "あら-",
+      "にい-"
+    ],
+    "hanViet": "tân",
+    "strokes": 13,
+    "id": "N5-kanji-新",
+    "lesson": 11,
+    "meaning": "mới",
+    "words": [
+      {
+        "word": "新聞",
+        "reading": "しんぶん",
+        "meaning": "báo",
+        "example": "父は毎朝、新聞を読みます。",
+        "translation": "Bố tôi đọc báo mỗi sáng."
+      }
+    ],
+    "kind": "kanji"
+  },
+  {
+    "character": "駅",
+    "level": "N5",
+    "on": [
+      "えき"
+    ],
+    "kun": [],
+    "hanViet": "dịch",
+    "strokes": 14,
+    "id": "N5-kanji-駅",
+    "lesson": 11,
+    "meaning": "ga",
+    "words": [
+      {
+        "word": "駅前",
+        "reading": "えきまえ",
+        "meaning": "trước ga; khu vực trước ga",
+        "example": "駅前で友達に会います。",
+        "translation": "Tôi gặp bạn trước ga."
+      }
+    ],
+    "kind": "kanji"
   }
 ];

@@ -1,0 +1,8801 @@
+[
+  {
+    "id": "ada066edfd",
+    "word": "会う",
+    "reading": "あう",
+    "romaji": "au",
+    "meanings": [
+      "to meet"
+    ],
+    "pos": [
+      "v5u",
+      "vi"
+    ]
+  },
+  {
+    "id": "ebec658463",
+    "word": "青",
+    "reading": "あお",
+    "romaji": "ao",
+    "meanings": [
+      "blue"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "51a671ec17",
+    "word": "青い",
+    "reading": "あおい",
+    "romaji": "aoi",
+    "meanings": [
+      "blue"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "2dacb910b2",
+    "word": "赤",
+    "reading": "あか",
+    "romaji": "aka",
+    "meanings": [
+      "red"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "44ba38cf8b",
+    "word": "赤い",
+    "reading": "あかい",
+    "romaji": "akai",
+    "meanings": [
+      "red"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "91987ae840",
+    "word": "明るい",
+    "reading": "あかるい",
+    "romaji": "akarui",
+    "meanings": [
+      "bright"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "8dc7006bda",
+    "word": "秋",
+    "reading": "あき",
+    "romaji": "aki",
+    "meanings": [
+      "autumn"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "fc3bc1e6f1",
+    "word": "開く",
+    "reading": "あく",
+    "romaji": "aku",
+    "meanings": [
+      "to open",
+      "to become open"
+    ],
+    "pos": [
+      "v5k",
+      "vi"
+    ]
+  },
+  {
+    "id": "321963ed35",
+    "word": "開ける",
+    "reading": "あける",
+    "romaji": "akeru",
+    "meanings": [
+      "to open"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "9661cbac61",
+    "word": "上げる",
+    "reading": "あげる",
+    "romaji": "ageru",
+    "meanings": [
+      "to give"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "other_forms": [
+      "あげる"
+    ]
+  },
+  {
+    "id": "d46ae79a26",
+    "word": "朝",
+    "reading": "あさ",
+    "romaji": "asa",
+    "meanings": [
+      "morning"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "98bc6f72ae",
+    "word": "朝ごはん",
+    "reading": "あさごはん",
+    "romaji": "asagohan",
+    "meanings": [
+      "breakfast"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "朝御飯"
+    ]
+  },
+  {
+    "id": "b3b4041c52",
+    "word": "あさって",
+    "reading": "あさって",
+    "romaji": "asatte",
+    "meanings": [
+      "day after tomorrow"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "other_forms": [
+      "明後日"
+    ]
+  },
+  {
+    "id": "27df3d5802",
+    "word": "足",
+    "reading": "あし",
+    "romaji": "ashi",
+    "meanings": [
+      "foot",
+      "leg"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "115ec83476",
+    "word": "明日",
+    "reading": "あした",
+    "romaji": "ashita",
+    "meanings": [
+      "tomorrow"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "other_forms": [
+      "あした"
+    ]
+  },
+  {
+    "id": "bee501faf0",
+    "word": "あそこ",
+    "reading": "あそこ",
+    "romaji": "asoko",
+    "meanings": [
+      "over there"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "彼処"
+    ]
+  },
+  {
+    "id": "2d55571300",
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "romaji": "asobu",
+    "meanings": [
+      "to play",
+      "to make a visit"
+    ],
+    "pos": [
+      "v5b",
+      "vi"
+    ]
+  },
+  {
+    "id": "f665c2128a",
+    "word": "暖かい",
+    "reading": "あたたかい",
+    "romaji": "atatakai",
+    "meanings": [
+      "warm"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "b62cb9ce4c",
+    "word": "頭",
+    "reading": "あたま",
+    "romaji": "atama",
+    "meanings": [
+      "head"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8ae27e3b51",
+    "word": "新しい",
+    "reading": "あたらしい",
+    "romaji": "atarashii",
+    "meanings": [
+      "new"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "34e6f7d220",
+    "word": "あちら",
+    "reading": "あちら",
+    "romaji": "achira",
+    "meanings": [
+      "there"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "彼方"
+    ]
+  },
+  {
+    "id": "9949d87445",
+    "word": "厚い",
+    "reading": "あつい",
+    "romaji": "atsui",
+    "meanings": [
+      "kind",
+      "deep",
+      "thick"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "7b4aecdf7b",
+    "word": "暑い",
+    "reading": "あつい",
+    "romaji": "atsui",
+    "meanings": [
+      "hot"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "a379d413fd",
+    "word": "熱い",
+    "reading": "あつい",
+    "romaji": "atsui",
+    "meanings": [
+      "hot to the touch"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "60dd63379e",
+    "word": "あっち",
+    "reading": "あっち",
+    "romaji": "atchi",
+    "meanings": [
+      "over there"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "4f134c9b38",
+    "word": "後",
+    "reading": "あと",
+    "romaji": "ato",
+    "meanings": [
+      "afterwards"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "afdf384f68",
+    "word": "あなた",
+    "reading": "あなた",
+    "romaji": "anata",
+    "meanings": [
+      "you"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "貴女"
+    ]
+  },
+  {
+    "id": "4aab699864",
+    "word": "兄",
+    "reading": "あに",
+    "romaji": "ani",
+    "meanings": [
+      "(humble) older brother"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8bfeb208b4",
+    "word": "姉",
+    "reading": "あね",
+    "romaji": "ane",
+    "meanings": [
+      "(humble) older sister"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ac4706068b",
+    "word": "あの",
+    "reading": "あの",
+    "romaji": "ano",
+    "meanings": [
+      "that over there"
+    ],
+    "pos": [
+      "adj-pn"
+    ],
+    "other_forms": [
+      "彼の"
+    ]
+  },
+  {
+    "id": "0cf05b3a0d",
+    "word": "アパート",
+    "reading": "アパート",
+    "romaji": "apaato",
+    "meanings": [
+      "apartment"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a5aceb6426",
+    "word": "あびる",
+    "reading": "あびる",
+    "romaji": "abiru",
+    "meanings": [
+      "to bathe",
+      "to shower"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "other_forms": [
+      "浴びる"
+    ]
+  },
+  {
+    "id": "0509cb3b27",
+    "word": "危ない",
+    "reading": "あぶない",
+    "romaji": "abunai",
+    "meanings": [
+      "dangerous"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "4afffe5811",
+    "word": "甘い",
+    "reading": "あまい",
+    "romaji": "amai",
+    "meanings": [
+      "sweet"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "eac90e8e98",
+    "word": "あまり",
+    "reading": "あまり",
+    "romaji": "amari",
+    "meanings": [
+      "not very"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "余り"
+    ]
+  },
+  {
+    "id": "5d72771a3c",
+    "word": "飴",
+    "reading": "あめ",
+    "romaji": "ame",
+    "meanings": [
+      "candy"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "277a58c9df",
+    "word": "雨",
+    "reading": "あめ",
+    "romaji": "ame",
+    "meanings": [
+      "rain"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f8fa96946f",
+    "word": "洗う",
+    "reading": "あらう",
+    "romaji": "arau",
+    "meanings": [
+      "to wash"
+    ],
+    "pos": [
+      "v5u",
+      "vt"
+    ]
+  },
+  {
+    "id": "93461820fe",
+    "word": "ありがとう",
+    "reading": "ありがとう",
+    "romaji": "arigatou",
+    "meanings": [
+      "Thank you"
+    ],
+    "pos": [
+      "int"
+    ],
+    "other_forms": [
+      "有難う"
+    ]
+  },
+  {
+    "id": "ac08788418",
+    "word": "ある",
+    "reading": "ある",
+    "romaji": "aru",
+    "meanings": [
+      "to be",
+      "to have (used for inanimate objects)"
+    ],
+    "pos": [
+      "v5r-i",
+      "vi"
+    ],
+    "other_forms": [
+      "有る",
+      "在る"
+    ]
+  },
+  {
+    "id": "55f3080ce4",
+    "word": "歩く",
+    "reading": "あるく",
+    "romaji": "aruku",
+    "meanings": [
+      "to walk"
+    ],
+    "pos": [
+      "v5k",
+      "vi"
+    ]
+  },
+  {
+    "id": "d727a76b22",
+    "word": "あれ",
+    "reading": "あれ",
+    "romaji": "are",
+    "meanings": [
+      "that"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "e37a087c0f",
+    "word": "いい",
+    "reading": "いい",
+    "romaji": "ii",
+    "meanings": [
+      "good"
+    ],
+    "pos": [
+      "adj-ix"
+    ],
+    "other_forms": [
+      "よい"
+    ]
+  },
+  {
+    "id": "6d4596ae46",
+    "word": "いいえ",
+    "reading": "いいえ",
+    "romaji": "iie",
+    "meanings": [
+      "no"
+    ],
+    "pos": [
+      "int"
+    ]
+  },
+  {
+    "id": "ae0cc00f94",
+    "word": "言う",
+    "reading": "いう",
+    "romaji": "iu",
+    "meanings": [
+      "to say"
+    ],
+    "pos": [
+      "v5u",
+      "vt"
+    ]
+  },
+  {
+    "id": "9f074820b1",
+    "word": "家",
+    "reading": "いえ",
+    "romaji": "ie",
+    "meanings": [
+      "house"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a3f296ad9a",
+    "word": "いかが",
+    "reading": "いかが",
+    "romaji": "ikaga",
+    "meanings": [
+      "how"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "如何"
+    ]
+  },
+  {
+    "id": "66e4692df7",
+    "word": "行く",
+    "reading": "いく",
+    "romaji": "iku",
+    "meanings": [
+      "to go"
+    ],
+    "pos": [
+      "v5k-s",
+      "vi"
+    ]
+  },
+  {
+    "id": "026ae57b50",
+    "word": "いくつ",
+    "reading": "いくつ",
+    "romaji": "ikutsu",
+    "meanings": [
+      "how many?",
+      "how old?"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "幾つ"
+    ]
+  },
+  {
+    "id": "4fc98c6938",
+    "word": "いくら",
+    "reading": "いくら",
+    "romaji": "ikura",
+    "meanings": [
+      "how much?"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "other_forms": [
+      "幾ら"
+    ]
+  },
+  {
+    "id": "43c874a6c8",
+    "word": "池",
+    "reading": "いけ",
+    "romaji": "ike",
+    "meanings": [
+      "pond"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ca76162587",
+    "word": "医者",
+    "reading": "いしゃ",
+    "romaji": "isha",
+    "meanings": [
+      "medical doctor"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d305fa14a8",
+    "word": "いす",
+    "reading": "いす",
+    "romaji": "isu",
+    "meanings": [
+      "chair"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "椅子"
+    ]
+  },
+  {
+    "id": "cd1bcc2b1b",
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "romaji": "isogashii",
+    "meanings": [
+      "busy",
+      "irritated"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "4dae367794",
+    "word": "痛い",
+    "reading": "いたい",
+    "romaji": "itai",
+    "meanings": [
+      "painful"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "eac7a22620",
+    "word": "いただきます",
+    "reading": "いただきます",
+    "romaji": "itadakimasu",
+    "meanings": [
+      "expression of gratitude before meals"
+    ],
+    "pos": [
+      "exp"
+    ],
+    "other_forms": [
+      "頂きます"
+    ]
+  },
+  {
+    "id": "9d8f862791",
+    "word": "一",
+    "reading": "いち",
+    "romaji": "ichi",
+    "meanings": [
+      "one"
+    ],
+    "pos": [
+      "num",
+      "pref"
+    ]
+  },
+  {
+    "id": "1cfccd0cdd",
+    "word": "一日",
+    "reading": "いちにち",
+    "romaji": "ichinichi",
+    "meanings": [
+      "one day",
+      "first of month"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "cb96f363df",
+    "word": "いちばん",
+    "reading": "いちばん",
+    "romaji": "ichiban",
+    "meanings": [
+      "best",
+      "first"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "other_forms": [
+      "一番"
+    ]
+  },
+  {
+    "id": "fac6fc0838",
+    "word": "いつ",
+    "reading": "いつ",
+    "romaji": "itsu",
+    "meanings": [
+      "when"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "何時"
+    ]
+  },
+  {
+    "id": "2a7c4baf86",
+    "word": "五日",
+    "reading": "いつか",
+    "romaji": "itsuka",
+    "meanings": [
+      "five days",
+      "fifth day"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "2dc7289c82",
+    "word": "一緒",
+    "reading": "いっしょ",
+    "romaji": "issho",
+    "meanings": [
+      "together"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9ac35c3990",
+    "word": "五つ",
+    "reading": "いつつ",
+    "romaji": "itsutsu",
+    "meanings": [
+      "five"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "dea2a1df8b",
+    "word": "いつも",
+    "reading": "いつも",
+    "romaji": "itsumo",
+    "meanings": [
+      "always"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "何時も"
+    ]
+  },
+  {
+    "id": "0df89f5010",
+    "word": "犬",
+    "reading": "いぬ",
+    "romaji": "inu",
+    "meanings": [
+      "dog"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ce75c75644",
+    "word": "今",
+    "reading": "いま",
+    "romaji": "ima",
+    "meanings": [
+      "now"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ]
+  },
+  {
+    "id": "cb29ccdd2a",
+    "word": "意味",
+    "reading": "いみ",
+    "romaji": "imi",
+    "meanings": [
+      "meaning"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "12047d019b",
+    "word": "妹",
+    "reading": "いもうと",
+    "romaji": "imouto",
+    "meanings": [
+      "(humble) younger sister"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "eda751e069",
+    "word": "嫌",
+    "reading": "いや",
+    "romaji": "iya",
+    "meanings": [
+      "unpleasant"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "1ff0529d03",
+    "word": "入口",
+    "reading": "いりぐち",
+    "romaji": "iriguchi",
+    "meanings": [
+      "entrance"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9438889173",
+    "word": "いる",
+    "reading": "いる",
+    "romaji": "iru",
+    "meanings": [
+      "to be",
+      "to have (used for people and animals)"
+    ],
+    "pos": [
+      "aux-v",
+      "v1"
+    ],
+    "other_forms": [
+      "居る"
+    ]
+  },
+  {
+    "id": "7a84208708",
+    "word": "要る",
+    "reading": "いる",
+    "romaji": "iru",
+    "meanings": [
+      "to need"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "6d824d5110",
+    "word": "入れる",
+    "reading": "いれる",
+    "romaji": "ireru",
+    "meanings": [
+      "to put in"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "523266ea6f",
+    "word": "色",
+    "reading": "いろ",
+    "romaji": "iro",
+    "meanings": [
+      "colour"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f74dd1ee9a",
+    "word": "いろいろ",
+    "reading": "いろいろ",
+    "romaji": "iroiro",
+    "meanings": [
+      "various"
+    ],
+    "pos": [
+      "adj-na",
+      "adj-no"
+    ],
+    "other_forms": [
+      "色々"
+    ]
+  },
+  {
+    "id": "08a3ed212d",
+    "word": "上",
+    "reading": "うえ",
+    "romaji": "ue",
+    "meanings": [
+      "on top of"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "93bdc81dd9",
+    "word": "後ろ",
+    "reading": "うしろ",
+    "romaji": "ushiro",
+    "meanings": [
+      "behind"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "d2b2316e45",
+    "word": "薄い",
+    "reading": "うすい",
+    "romaji": "usui",
+    "meanings": [
+      "thin",
+      "weak"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "036f4180a2",
+    "word": "歌",
+    "reading": "うた",
+    "romaji": "uta",
+    "meanings": [
+      "song"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3464318c23",
+    "word": "歌う",
+    "reading": "うたう",
+    "romaji": "utau",
+    "meanings": [
+      "to sing"
+    ],
+    "pos": [
+      "v5u",
+      "vt",
+      "vi"
+    ]
+  },
+  {
+    "id": "63bc7722fa",
+    "word": "生まれる",
+    "reading": "うまれる",
+    "romaji": "umareru",
+    "meanings": [
+      "to be born"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "06ac21dc7d",
+    "word": "海",
+    "reading": "うみ",
+    "romaji": "umi",
+    "meanings": [
+      "sea"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f7e1da43df",
+    "word": "売る",
+    "reading": "うる",
+    "romaji": "uru",
+    "meanings": [
+      "to sell"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ]
+  },
+  {
+    "id": "7ecfe0d248",
+    "word": "煩い",
+    "reading": "うるさい",
+    "romaji": "urusai",
+    "meanings": [
+      "noisy",
+      "annoying"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "other_forms": [
+      "うるさい"
+    ]
+  },
+  {
+    "id": "1ef8a05bf3",
+    "word": "上着",
+    "reading": "うわぎ",
+    "romaji": "uwagi",
+    "meanings": [
+      "jacket"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5bb390da0b",
+    "word": "絵",
+    "reading": "え",
+    "romaji": "e",
+    "meanings": [
+      "picture"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "92b1621231",
+    "word": "映画",
+    "reading": "えいが",
+    "romaji": "eiga",
+    "meanings": [
+      "movie"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8a88cfbcb8",
+    "word": "映画館",
+    "reading": "えいがかん",
+    "romaji": "eigakan",
+    "meanings": [
+      "cinema"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "16adc7bd03",
+    "word": "英語",
+    "reading": "えいご",
+    "romaji": "eigo",
+    "meanings": [
+      "English language"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8ac60a4060",
+    "word": "ええ",
+    "reading": "ええ",
+    "romaji": "ee",
+    "meanings": [
+      "yes"
+    ],
+    "pos": [
+      "int"
+    ]
+  },
+  {
+    "id": "d5f359c20b",
+    "word": "駅",
+    "reading": "えき",
+    "romaji": "eki",
+    "meanings": [
+      "station"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "eb1695baf6",
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "romaji": "erebeetaa",
+    "meanings": [
+      "elevator"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "381da4d060",
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "romaji": "enpitsu",
+    "meanings": [
+      "pencil"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7f02ae8fa1",
+    "word": "おいしい",
+    "reading": "おいしい",
+    "romaji": "oishii",
+    "meanings": [
+      "delicious"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "other_forms": [
+      "美味しい"
+    ]
+  },
+  {
+    "id": "60813fffd1",
+    "word": "多い",
+    "reading": "おおい",
+    "romaji": "ooi",
+    "meanings": [
+      "many"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "8fa5a63fc7",
+    "word": "大きい",
+    "reading": "おおきい",
+    "romaji": "ookii",
+    "meanings": [
+      "big"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "3a2de0afca",
+    "word": "大きな",
+    "reading": "おおきな",
+    "romaji": "ookina",
+    "meanings": [
+      "big"
+    ],
+    "pos": [
+      "adj-pn"
+    ]
+  },
+  {
+    "id": "57ed89b240",
+    "word": "大勢",
+    "reading": "おおぜい",
+    "romaji": "oozei",
+    "meanings": [
+      "great number of people"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "2007947770",
+    "word": "お母さん",
+    "reading": "おかあさん",
+    "romaji": "okaasan",
+    "meanings": [
+      "(honorable) mother"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "669019c625",
+    "word": "お菓子",
+    "reading": "おかし",
+    "romaji": "okashi",
+    "meanings": [
+      "sweets",
+      "candy"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3e015d0a8b",
+    "word": "お金",
+    "reading": "おかね",
+    "romaji": "okane",
+    "meanings": [
+      "money"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "248a353e09",
+    "word": "起きる",
+    "reading": "おきる",
+    "romaji": "okiru",
+    "meanings": [
+      "to get up"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "96845304fd",
+    "word": "置く",
+    "reading": "おく",
+    "romaji": "oku",
+    "meanings": [
+      "to put"
+    ],
+    "pos": [
+      "v5k",
+      "vt"
+    ]
+  },
+  {
+    "id": "6c4661d672",
+    "word": "奥さん",
+    "reading": "おくさん",
+    "romaji": "okusan",
+    "meanings": [
+      "(honorable) wife"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "おくさん"
+    ]
+  },
+  {
+    "id": "f843b00173",
+    "word": "お酒",
+    "reading": "おさけ",
+    "romaji": "osake",
+    "meanings": [
+      "alcohol",
+      "rice wine"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "101d46a061",
+    "word": "お皿",
+    "reading": "おさら",
+    "romaji": "osara",
+    "meanings": [
+      "plate",
+      "dish"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1b89f0f993",
+    "word": "お祖父さん",
+    "reading": "おじいさん",
+    "romaji": "ojiisan",
+    "meanings": [
+      "grandfather",
+      "male senior citizen"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "お爺さん",
+      "おじいさん"
+    ]
+  },
+  {
+    "id": "f2fa049fdd",
+    "word": "教える",
+    "reading": "おしえる",
+    "romaji": "oshieru",
+    "meanings": [
+      "to teach",
+      "to tell"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "ce8facdf69",
+    "word": "押す",
+    "reading": "おす",
+    "romaji": "osu",
+    "meanings": [
+      "to push",
+      "to stamp something"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "a082687f7a",
+    "word": "遅い",
+    "reading": "おそい",
+    "romaji": "osoi",
+    "meanings": [
+      "late",
+      "slow"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "edca336b1f",
+    "word": "お茶",
+    "reading": "おちゃ",
+    "romaji": "ocha",
+    "meanings": [
+      "green tea"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "75a36b034c",
+    "word": "お手洗い",
+    "reading": "おてあらい",
+    "romaji": "otearai",
+    "meanings": [
+      "bathroom"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "御手洗"
+    ]
+  },
+  {
+    "id": "89807c7c22",
+    "word": "お父さん",
+    "reading": "おとうさん",
+    "romaji": "otousan",
+    "meanings": [
+      "(honorable) father"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "db32745bbc",
+    "word": "弟",
+    "reading": "おとうと",
+    "romaji": "otouto",
+    "meanings": [
+      "younger brother"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "2fd7d45c8d",
+    "word": "男",
+    "reading": "おとこ",
+    "romaji": "otoko",
+    "meanings": [
+      "man"
+    ],
+    "pos": [
+      "n",
+      "n-pref"
+    ]
+  },
+  {
+    "id": "6f664d3ded",
+    "word": "男の子",
+    "reading": "おとこのこ",
+    "romaji": "otokonoko",
+    "meanings": [
+      "boy"
+    ],
+    "pos": [
+      "exp",
+      "n"
+    ]
+  },
+  {
+    "id": "f0f3826045",
+    "word": "一昨日",
+    "reading": "おととい",
+    "romaji": "ototoi",
+    "meanings": [
+      "day before yesterday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "other_forms": [
+      "おととい"
+    ]
+  },
+  {
+    "id": "b75778f0ce",
+    "word": "一昨年",
+    "reading": "おととし",
+    "romaji": "ototoshi",
+    "meanings": [
+      "year before last"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ],
+    "other_forms": [
+      "おととし"
+    ]
+  },
+  {
+    "id": "6f5049e2d4",
+    "word": "大人",
+    "reading": "おとな",
+    "romaji": "otona",
+    "meanings": [
+      "adult"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adj-na"
+    ]
+  },
+  {
+    "id": "3707072a6b",
+    "word": "おなか",
+    "reading": "おなか",
+    "romaji": "onaka",
+    "meanings": [
+      "stomach"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "お腹"
+    ]
+  },
+  {
+    "id": "7c134ec812",
+    "word": "同じ",
+    "reading": "おなじ",
+    "romaji": "onaji",
+    "meanings": [
+      "same"
+    ],
+    "pos": [
+      "adj-f",
+      "adj-na"
+    ]
+  },
+  {
+    "id": "c6f43a8cc3",
+    "word": "お兄さん",
+    "reading": "おにいさん",
+    "romaji": "oniisan",
+    "meanings": [
+      "(honorable) older brother"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "af378a4c86",
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "romaji": "oneesan",
+    "meanings": [
+      "(honorable) older sister"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4df6eda2a2",
+    "word": "お願いします",
+    "reading": "おねがいします",
+    "romaji": "onegaishimasu",
+    "meanings": [
+      "please"
+    ],
+    "pos": [
+      "exp"
+    ],
+    "other_forms": [
+      "おねがいします"
+    ]
+  },
+  {
+    "id": "12d9487797",
+    "word": "おばあさん",
+    "reading": "おばあさん",
+    "romaji": "obaasan",
+    "meanings": [
+      "grandmother",
+      "female senior-citizen"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "お祖母さん"
+    ]
+  },
+  {
+    "id": "03d7b15720",
+    "word": "伯母さん",
+    "reading": "おばさん",
+    "romaji": "obasan",
+    "meanings": [
+      "aunt"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "36bff8d879",
+    "word": "おはよう",
+    "reading": "おはよう",
+    "romaji": "ohayou",
+    "meanings": [
+      "(abbreviation) Good morning"
+    ],
+    "pos": [
+      "int"
+    ],
+    "other_forms": [
+      "お早う"
+    ]
+  },
+  {
+    "id": "f347485004",
+    "word": "お風呂",
+    "reading": "おふろ",
+    "romaji": "ofuro",
+    "meanings": [
+      "bath"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7a073616e5",
+    "word": "お弁当",
+    "reading": "おべんとう",
+    "romaji": "obentou",
+    "meanings": [
+      "boxed lunch"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "dad2d16220",
+    "word": "覚える",
+    "reading": "おぼえる",
+    "romaji": "oboeru",
+    "meanings": [
+      "to remember"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "ae5d1778d1",
+    "word": "おまわりさん",
+    "reading": "おまわりさん",
+    "romaji": "omawarisan",
+    "meanings": [
+      "friendly term for policeman"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "お巡りさん"
+    ]
+  },
+  {
+    "id": "cdfb776826",
+    "word": "重い",
+    "reading": "おもい",
+    "romaji": "omoi",
+    "meanings": [
+      "heavy"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "2568873ebd",
+    "word": "おもしろい",
+    "reading": "おもしろい",
+    "romaji": "omoshiroi",
+    "meanings": [
+      "interesting"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "other_forms": [
+      "面白い"
+    ]
+  },
+  {
+    "id": "3c5bb8f223",
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "romaji": "oyogu",
+    "meanings": [
+      "to swim"
+    ],
+    "pos": [
+      "v5g",
+      "vi"
+    ]
+  },
+  {
+    "id": "ae00442122",
+    "word": "降りる",
+    "reading": "おりる",
+    "romaji": "oriru",
+    "meanings": [
+      "to get off",
+      "to descend"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "d7960dc78d",
+    "word": "終る",
+    "reading": "おわる",
+    "romaji": "owaru",
+    "meanings": [
+      "to finish"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "other_forms": [
+      "終わる"
+    ]
+  },
+  {
+    "id": "cdea017272",
+    "word": "音楽",
+    "reading": "おんがく",
+    "romaji": "ongaku",
+    "meanings": [
+      "music"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "980a922ad3",
+    "word": "女",
+    "reading": "おんな",
+    "romaji": "onna",
+    "meanings": [
+      "woman"
+    ],
+    "pos": [
+      "n",
+      "n-pref"
+    ]
+  },
+  {
+    "id": "e6afab391a",
+    "word": "女の子",
+    "reading": "おんなのこ",
+    "romaji": "onnanoko",
+    "meanings": [
+      "girl"
+    ],
+    "pos": [
+      "exp",
+      "n"
+    ]
+  },
+  {
+    "id": "31a803c7f5",
+    "word": "外国",
+    "reading": "がいこく",
+    "romaji": "gaikoku",
+    "meanings": [
+      "foreign country"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "70f1678111",
+    "word": "外国人",
+    "reading": "がいこくじん",
+    "romaji": "gaikokujin",
+    "meanings": [
+      "foreigner"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "2120ff505c",
+    "word": "会社",
+    "reading": "かいしゃ",
+    "romaji": "kaisha",
+    "meanings": [
+      "company"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7cb27c411e",
+    "word": "階段",
+    "reading": "かいだん",
+    "romaji": "kaidan",
+    "meanings": [
+      "stairs"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a771d4f949",
+    "word": "買い物",
+    "reading": "かいもの",
+    "romaji": "kaimono",
+    "meanings": [
+      "shopping"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ]
+  },
+  {
+    "id": "bdb125e5c6",
+    "word": "買う",
+    "reading": "かう",
+    "romaji": "kau",
+    "meanings": [
+      "to buy"
+    ],
+    "pos": [
+      "v5u",
+      "vt"
+    ]
+  },
+  {
+    "id": "8ea4b03d7f",
+    "word": "返す",
+    "reading": "かえす",
+    "romaji": "kaesu",
+    "meanings": [
+      "to return something"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "1d22f1d023",
+    "word": "帰る",
+    "reading": "かえる",
+    "romaji": "kaeru",
+    "meanings": [
+      "to go back"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "687082e55c",
+    "word": "かかる",
+    "reading": "かかる",
+    "romaji": "kakaru",
+    "meanings": [
+      "to take time or money"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "other_forms": [
+      "掛かる"
+    ]
+  },
+  {
+    "id": "e2d6576c76",
+    "word": "かぎ",
+    "reading": "かぎ",
+    "romaji": "kagi",
+    "meanings": [
+      "key"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "鍵"
+    ]
+  },
+  {
+    "id": "f7c7f35d9e",
+    "word": "書く",
+    "reading": "かく",
+    "romaji": "kaku",
+    "meanings": [
+      "to write"
+    ],
+    "pos": [
+      "v5k",
+      "vt"
+    ]
+  },
+  {
+    "id": "452102ad0a",
+    "word": "学生",
+    "reading": "がくせい",
+    "romaji": "gakusei",
+    "meanings": [
+      "student"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0ce2b98d3b",
+    "word": "かける",
+    "reading": "かける",
+    "romaji": "kakeru",
+    "meanings": [
+      "to call by phone"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "other_forms": [
+      "掛ける"
+    ]
+  },
+  {
+    "id": "6f54881e59",
+    "word": "傘",
+    "reading": "かさ",
+    "romaji": "kasa",
+    "meanings": [
+      "umbrella"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1122cac409",
+    "word": "貸す",
+    "reading": "かす",
+    "romaji": "kasu",
+    "meanings": [
+      "to lend"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "c1a28465a2",
+    "word": "風",
+    "reading": "かぜ",
+    "romaji": "kaze",
+    "meanings": [
+      "wind"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "c9b5da4d10",
+    "word": "風邪",
+    "reading": "かぜ",
+    "romaji": "kaze",
+    "meanings": [
+      "a cold"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1c9db63bdc",
+    "word": "家族",
+    "reading": "かぞく",
+    "romaji": "kazoku",
+    "meanings": [
+      "family"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "e34295f3e1",
+    "word": "方",
+    "reading": "かた",
+    "romaji": "kata",
+    "meanings": [
+      "person",
+      "way of doing"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "dd8ac16bd2",
+    "word": "学校",
+    "reading": "がっこう",
+    "romaji": "gakkou",
+    "meanings": [
+      "school"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "613c41bd1d",
+    "word": "カップ",
+    "reading": "カップ",
+    "romaji": "kappu",
+    "meanings": [
+      "cup"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "66eeeb818b",
+    "word": "家庭",
+    "reading": "かてい",
+    "romaji": "katei",
+    "meanings": [
+      "household"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4092bfd9bb",
+    "word": "角",
+    "reading": "かど",
+    "romaji": "kado",
+    "meanings": [
+      "a corner"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "6e6a06687d",
+    "word": "かばん",
+    "reading": "かばん",
+    "romaji": "kaban",
+    "meanings": [
+      "bag",
+      "basket"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "749f78c9d1",
+    "word": "花瓶",
+    "reading": "かびん",
+    "romaji": "kabin",
+    "meanings": [
+      "a vase"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "cd08f9cdc2",
+    "word": "紙",
+    "reading": "かみ",
+    "romaji": "kami",
+    "meanings": [
+      "paper"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9d648d38ad",
+    "word": "カメラ",
+    "reading": "カメラ",
+    "romaji": "kamera",
+    "meanings": [
+      "camera"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0dbf9ef8ca",
+    "word": "火曜日",
+    "reading": "かようび",
+    "romaji": "kayoubi",
+    "meanings": [
+      "Tuesday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "d2546ac97b",
+    "word": "辛い",
+    "reading": "からい",
+    "romaji": "karai",
+    "meanings": [
+      "spicy"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "a556e5edce",
+    "word": "体",
+    "reading": "からだ",
+    "romaji": "karada",
+    "meanings": [
+      "body"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "身体"
+    ]
+  },
+  {
+    "id": "8cd440a181",
+    "word": "借りる",
+    "reading": "かりる",
+    "romaji": "kariru",
+    "meanings": [
+      "to borrow"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "a8b9eb425d",
+    "word": "軽い",
+    "reading": "かるい",
+    "romaji": "karui",
+    "meanings": [
+      "light"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "9decc44f4e",
+    "word": "カレー",
+    "reading": "カレー",
+    "romaji": "karee",
+    "meanings": [
+      "curry"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "6382448bd3",
+    "word": "カレンダー",
+    "reading": "カレンダー",
+    "romaji": "karendaa",
+    "meanings": [
+      "calendar"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "bcf12e002d",
+    "word": "川",
+    "reading": "かわ",
+    "romaji": "kawa",
+    "meanings": [
+      "river"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "bad3423a93",
+    "word": "かわいい",
+    "reading": "かわいい",
+    "romaji": "kawaii",
+    "meanings": [
+      "cute"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "other_forms": [
+      "可愛い"
+    ]
+  },
+  {
+    "id": "fdc787af58",
+    "word": "漢字",
+    "reading": "かんじ",
+    "romaji": "kanji",
+    "meanings": [
+      "Chinese character"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "22836046e2",
+    "word": "木",
+    "reading": "き",
+    "romaji": "ki",
+    "meanings": [
+      "tree",
+      "wood"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5d679a1af2",
+    "word": "黄色",
+    "reading": "きいろ",
+    "romaji": "kiiro",
+    "meanings": [
+      "yellow"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adj-na"
+    ]
+  },
+  {
+    "id": "0b36c8d6c6",
+    "word": "黄色い",
+    "reading": "きいろい",
+    "romaji": "kiiroi",
+    "meanings": [
+      "yellow"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "6030b50276",
+    "word": "消える",
+    "reading": "きえる",
+    "romaji": "kieru",
+    "meanings": [
+      "to disappear"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "dc19a213cd",
+    "word": "聞く",
+    "reading": "きく",
+    "romaji": "kiku",
+    "meanings": [
+      "to hear",
+      "to listen to",
+      "to ask"
+    ],
+    "pos": [
+      "v5k",
+      "vt"
+    ]
+  },
+  {
+    "id": "fa320a51ea",
+    "word": "北",
+    "reading": "きた",
+    "romaji": "kita",
+    "meanings": [
+      "north"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4fb1c0d758",
+    "word": "ギター",
+    "reading": "ギター",
+    "romaji": "gitaa",
+    "meanings": [
+      "guitar"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7d1cf1538b",
+    "word": "汚い",
+    "reading": "きたない",
+    "romaji": "kitanai",
+    "meanings": [
+      "dirty"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "5620a00afc",
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "romaji": "kissaten",
+    "meanings": [
+      "coffee lounge"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "e101e41f54",
+    "word": "切手",
+    "reading": "きって",
+    "romaji": "kitte",
+    "meanings": [
+      "postage stamp"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4fee5be397",
+    "word": "切符",
+    "reading": "きっぷ",
+    "romaji": "kippu",
+    "meanings": [
+      "ticket"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a94a4be08f",
+    "word": "昨日",
+    "reading": "きのう",
+    "romaji": "kinou",
+    "meanings": [
+      "yesterday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "8f81565ad7",
+    "word": "九",
+    "reading": "きゅう",
+    "romaji": "kyuu",
+    "meanings": [
+      "nine"
+    ],
+    "pos": [
+      "num"
+    ],
+    "other_readings": [
+      "く"
+    ]
+  },
+  {
+    "id": "b4faf372f3",
+    "word": "牛肉",
+    "reading": "ぎゅうにく",
+    "romaji": "gyuuniku",
+    "meanings": [
+      "beef"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "797ae8d562",
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "romaji": "gyuunyuu",
+    "meanings": [
+      "milk"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0400a204bd",
+    "word": "今日",
+    "reading": "きょう",
+    "romaji": "kyou",
+    "meanings": [
+      "today"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "85eb994887",
+    "word": "教室",
+    "reading": "きょうしつ",
+    "romaji": "kyoushitsu",
+    "meanings": [
+      "classroom"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "976c4f7174",
+    "word": "兄弟",
+    "reading": "きょうだい",
+    "romaji": "kyoudai",
+    "meanings": [
+      "(humble) siblings"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ec4e1dfc87",
+    "word": "去年",
+    "reading": "きょねん",
+    "romaji": "kyonen",
+    "meanings": [
+      "last year"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "d106dac023",
+    "word": "嫌い",
+    "reading": "きらい",
+    "romaji": "kirai",
+    "meanings": [
+      "hate"
+    ],
+    "pos": [
+      "adj-na",
+      "n"
+    ]
+  },
+  {
+    "id": "cf23f5fba1",
+    "word": "切る",
+    "reading": "きる",
+    "romaji": "kiru",
+    "meanings": [
+      "to cut"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ]
+  },
+  {
+    "id": "45fbcb8670",
+    "word": "着る",
+    "reading": "きる",
+    "romaji": "kiru",
+    "meanings": [
+      "to put on from the shoulders down"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "43cd9825f0",
+    "word": "きれい",
+    "reading": "きれい",
+    "romaji": "kirei",
+    "meanings": [
+      "pretty",
+      "clean"
+    ],
+    "pos": [
+      "adj-na"
+    ],
+    "other_forms": [
+      "奇麗"
+    ]
+  },
+  {
+    "id": "36016e0c51",
+    "word": "キロ",
+    "reading": "キロ",
+    "romaji": "kiro",
+    "meanings": [
+      "kilometre",
+      "kilogram"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "キロメートル",
+      "キログラム"
+    ]
+  },
+  {
+    "id": "a59efa3057",
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "romaji": "ginkou",
+    "meanings": [
+      "bank"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "b00c4af0a2",
+    "word": "金曜日",
+    "reading": "きんようび",
+    "romaji": "kin'youbi",
+    "meanings": [
+      "Friday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "95ccaa32f5",
+    "word": "薬",
+    "reading": "くすり",
+    "romaji": "kusuri",
+    "meanings": [
+      "medicine"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a36841ba49",
+    "word": "ください",
+    "reading": "ください",
+    "romaji": "kudasai",
+    "meanings": [
+      "please"
+    ],
+    "pos": [
+      "exp"
+    ]
+  },
+  {
+    "id": "6b454b895e",
+    "word": "果物",
+    "reading": "くだもの",
+    "romaji": "kudamono",
+    "meanings": [
+      "fruit"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a123a147d7",
+    "word": "口",
+    "reading": "くち",
+    "romaji": "kuchi",
+    "meanings": [
+      "mouth",
+      "opening"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9dd0572f05",
+    "word": "靴",
+    "reading": "くつ",
+    "romaji": "kutsu",
+    "meanings": [
+      "shoes"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "20a1278928",
+    "word": "靴下",
+    "reading": "くつした",
+    "romaji": "kutsushita",
+    "meanings": [
+      "socks"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "b55dd305d1",
+    "word": "国",
+    "reading": "くに",
+    "romaji": "kuni",
+    "meanings": [
+      "country"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "eec0f93991",
+    "word": "曇り",
+    "reading": "くもり",
+    "romaji": "kumori",
+    "meanings": [
+      "cloudy weather"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "曇"
+    ]
+  },
+  {
+    "id": "c34fdb6092",
+    "word": "曇る",
+    "reading": "くもる",
+    "romaji": "kumoru",
+    "meanings": [
+      "to become cloudy",
+      "to become dim"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "01a0587b49",
+    "word": "暗い",
+    "reading": "くらい",
+    "romaji": "kurai",
+    "meanings": [
+      "gloomy"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "72c04ce067",
+    "word": "クラス",
+    "reading": "クラス",
+    "romaji": "kurasu",
+    "meanings": [
+      "class"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5538df2bce",
+    "word": "グラム",
+    "reading": "グラム",
+    "romaji": "guramu",
+    "meanings": [
+      "gram"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "2e2abd26ca",
+    "word": "来る",
+    "reading": "くる",
+    "romaji": "kuru",
+    "meanings": [
+      "to come"
+    ],
+    "pos": [
+      "vk",
+      "vi"
+    ]
+  },
+  {
+    "id": "d6b85573f3",
+    "word": "車",
+    "reading": "くるま",
+    "romaji": "kuruma",
+    "meanings": [
+      "car",
+      "vehicle"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3c32cfb08a",
+    "word": "黒",
+    "reading": "くろ",
+    "romaji": "kuro",
+    "meanings": [
+      "black"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "5e5300cf62",
+    "word": "黒い",
+    "reading": "くろい",
+    "romaji": "kuroi",
+    "meanings": [
+      "black"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "e1634cb3e9",
+    "word": "警官",
+    "reading": "けいかん",
+    "romaji": "keikan",
+    "meanings": [
+      "policeman"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9c1d724a61",
+    "word": "今朝",
+    "reading": "けさ",
+    "romaji": "kesa",
+    "meanings": [
+      "this morning"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "19f270c68f",
+    "word": "消す",
+    "reading": "けす",
+    "romaji": "kesu",
+    "meanings": [
+      "to erase",
+      "to turn off power"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "dd34250740",
+    "word": "結構",
+    "reading": "けっこう",
+    "romaji": "kekkou",
+    "meanings": [
+      "splendid",
+      "enough"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "2eb252da72",
+    "word": "結婚",
+    "reading": "けっこん",
+    "romaji": "kekkon",
+    "meanings": [
+      "marriage"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ]
+  },
+  {
+    "id": "04e80a2ba1",
+    "word": "月曜日",
+    "reading": "げつようび",
+    "romaji": "getsuyoubi",
+    "meanings": [
+      "Monday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "2e1642b248",
+    "word": "玄関",
+    "reading": "げんかん",
+    "romaji": "genkan",
+    "meanings": [
+      "entry hall"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "442c4aa1ca",
+    "word": "元気",
+    "reading": "げんき",
+    "romaji": "genki",
+    "meanings": [
+      "health",
+      "vitality"
+    ],
+    "pos": [
+      "adj-na",
+      "n"
+    ]
+  },
+  {
+    "id": "47c1fdbe2f",
+    "word": "五",
+    "reading": "ご",
+    "romaji": "go",
+    "meanings": [
+      "five"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "05cf590971",
+    "word": "公園",
+    "reading": "こうえん",
+    "romaji": "kouen",
+    "meanings": [
+      "park"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8699b8bec2",
+    "word": "交差点",
+    "reading": "こうさてん",
+    "romaji": "kousaten",
+    "meanings": [
+      "intersection"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1288e600be",
+    "word": "紅茶",
+    "reading": "こうちゃ",
+    "romaji": "koucha",
+    "meanings": [
+      "black tea"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "402eb0d21f",
+    "word": "交番",
+    "reading": "こうばん",
+    "romaji": "kouban",
+    "meanings": [
+      "police box"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d890e45616",
+    "word": "声",
+    "reading": "こえ",
+    "romaji": "koe",
+    "meanings": [
+      "voice"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "c552e79d34",
+    "word": "コート",
+    "reading": "コート",
+    "romaji": "kooto",
+    "meanings": [
+      "coat",
+      "tennis court"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "67126059f1",
+    "word": "コーヒー",
+    "reading": "コーヒー",
+    "romaji": "koohii",
+    "meanings": [
+      "coffee"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "05123676c2",
+    "word": "ここ",
+    "reading": "ここ",
+    "romaji": "koko",
+    "meanings": [
+      "here"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "9a7c962266",
+    "word": "午後",
+    "reading": "ごご",
+    "romaji": "gogo",
+    "meanings": [
+      "afternoon"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "f114f6f499",
+    "word": "九日",
+    "reading": "ここのか",
+    "romaji": "kokonoka",
+    "meanings": [
+      "nine days",
+      "ninth day"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "cff3c57405",
+    "word": "九つ",
+    "reading": "ここのつ",
+    "romaji": "kokonotsu",
+    "meanings": [
+      "nine"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "c92dbe626a",
+    "word": "午前",
+    "reading": "ごぜん",
+    "romaji": "gozen",
+    "meanings": [
+      "morning"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "d5d8c608aa",
+    "word": "答える",
+    "reading": "こたえる",
+    "romaji": "kotaeru",
+    "meanings": [
+      "to answer"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "a9191729e3",
+    "word": "ごちそうさま",
+    "reading": "ごちそうさま",
+    "romaji": "gochisousama",
+    "meanings": [
+      "feast"
+    ],
+    "pos": [
+      "int"
+    ],
+    "other_forms": [
+      "ご馳走さま"
+    ]
+  },
+  {
+    "id": "e9e492c68a",
+    "word": "こちら",
+    "reading": "こちら",
+    "romaji": "kochira",
+    "meanings": [
+      "this person or way"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "be9b8bcb5e",
+    "word": "こっち",
+    "reading": "こっち",
+    "romaji": "kotchi",
+    "meanings": [
+      "this person or way"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "2da7034c1e",
+    "word": "コップ",
+    "reading": "コップ",
+    "romaji": "koppu",
+    "meanings": [
+      "a glass"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0020b9ee4e",
+    "word": "今年",
+    "reading": "ことし",
+    "romaji": "kotoshi",
+    "meanings": [
+      "this year"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "491cfa69be",
+    "word": "言葉",
+    "reading": "ことば",
+    "romaji": "kotoba",
+    "meanings": [
+      "word",
+      "language"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1f4bb6e503",
+    "word": "子供",
+    "reading": "こども",
+    "romaji": "kodomo",
+    "meanings": [
+      "child"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "bd3a2ad2ad",
+    "word": "この",
+    "reading": "この",
+    "romaji": "kono",
+    "meanings": [
+      "this"
+    ],
+    "pos": [
+      "adj-pn"
+    ],
+    "other_forms": [
+      "此の"
+    ]
+  },
+  {
+    "id": "a2694d259e",
+    "word": "御飯",
+    "reading": "ごはん",
+    "romaji": "gohan",
+    "meanings": [
+      "cooked rice",
+      "meal"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f586d7d023",
+    "word": "コピーする",
+    "reading": "コピーする",
+    "romaji": "kopiisuru",
+    "meanings": [
+      "to copy"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "61994485cb",
+    "word": "困る",
+    "reading": "こまる",
+    "romaji": "komaru",
+    "meanings": [
+      "to be worried"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "4a11eb5fb4",
+    "word": "ごめんなさい",
+    "reading": "ごめんなさい",
+    "romaji": "gomennasai",
+    "meanings": [
+      "I beg your pardon",
+      "excuse me"
+    ],
+    "pos": [
+      "exp"
+    ],
+    "other_forms": [
+      "御免なさい"
+    ]
+  },
+  {
+    "id": "6313cc9cb5",
+    "word": "これ",
+    "reading": "これ",
+    "romaji": "kore",
+    "meanings": [
+      "this"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "此れ"
+    ]
+  },
+  {
+    "id": "3793173687",
+    "word": "今月",
+    "reading": "こんげつ",
+    "romaji": "kongetsu",
+    "meanings": [
+      "this month"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "7a27eadef1",
+    "word": "今週",
+    "reading": "こんしゅう",
+    "romaji": "konshuu",
+    "meanings": [
+      "this week"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "e1978f90df",
+    "word": "こんな",
+    "reading": "こんな",
+    "romaji": "konna",
+    "meanings": [
+      "such"
+    ],
+    "pos": [
+      "adj-pn"
+    ]
+  },
+  {
+    "id": "0a65b39cf7",
+    "word": "こんにちは",
+    "reading": "こんにちは",
+    "romaji": "konnichiwa",
+    "meanings": [
+      "hello",
+      "good day (daytime greeting, id)"
+    ],
+    "pos": [
+      "int"
+    ],
+    "other_forms": [
+      "今日は"
+    ]
+  },
+  {
+    "id": "eb1c9a5df9",
+    "word": "今晩",
+    "reading": "こんばん",
+    "romaji": "konban",
+    "meanings": [
+      "this evening"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "6c0551dd8a",
+    "word": "こんばんは",
+    "reading": "こんばんは",
+    "romaji": "konbanwa",
+    "meanings": [
+      "good evening"
+    ],
+    "pos": [
+      "int"
+    ],
+    "other_forms": [
+      "今晩は"
+    ]
+  },
+  {
+    "id": "7ba7ba2434",
+    "word": "さあ",
+    "reading": "さあ",
+    "romaji": "saa",
+    "meanings": [
+      "well…"
+    ],
+    "pos": [
+      "int"
+    ]
+  },
+  {
+    "id": "a96e3a2b33",
+    "word": "財布",
+    "reading": "さいふ",
+    "romaji": "saifu",
+    "meanings": [
+      "wallet"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "dbd7cd319c",
+    "word": "魚",
+    "reading": "さかな",
+    "romaji": "sakana",
+    "meanings": [
+      "fish"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "20fcc4f54f",
+    "word": "先",
+    "reading": "さき",
+    "romaji": "saki",
+    "meanings": [
+      "the future",
+      "previous"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "4c39babf5f",
+    "word": "咲く",
+    "reading": "さく",
+    "romaji": "saku",
+    "meanings": [
+      "to bloom"
+    ],
+    "pos": [
+      "v5k",
+      "vi"
+    ]
+  },
+  {
+    "id": "c10cb3070d",
+    "word": "作文",
+    "reading": "さくぶん",
+    "romaji": "sakubun",
+    "meanings": [
+      "composition",
+      "writing"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ]
+  },
+  {
+    "id": "4e2aefb855",
+    "word": "差す",
+    "reading": "さす",
+    "romaji": "sasu",
+    "meanings": [
+      "to stretch out hands",
+      "to raise an umbrella"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "a371cc6a54",
+    "word": "雑誌",
+    "reading": "ざっし",
+    "romaji": "zasshi",
+    "meanings": [
+      "magazine"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8af5030b7a",
+    "word": "砂糖",
+    "reading": "さとう",
+    "romaji": "satou",
+    "meanings": [
+      "sugar"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "688bc67044",
+    "word": "寒い",
+    "reading": "さむい",
+    "romaji": "samui",
+    "meanings": [
+      "cold"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "0a1f511640",
+    "word": "さようなら",
+    "reading": "さようなら",
+    "romaji": "sayounara",
+    "meanings": [
+      "good-bye"
+    ],
+    "pos": [
+      "int"
+    ],
+    "other_forms": [
+      "左様なら"
+    ]
+  },
+  {
+    "id": "45c705d5b2",
+    "word": "再来年",
+    "reading": "さらいねん",
+    "romaji": "sarainen",
+    "meanings": [
+      "year after next"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "5cb07674a3",
+    "word": "三",
+    "reading": "さん",
+    "romaji": "san",
+    "meanings": [
+      "three"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "e2695084c9",
+    "word": "散歩",
+    "reading": "さんぽ",
+    "romaji": "sanpo",
+    "meanings": [
+      "to stroll"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ]
+  },
+  {
+    "id": "da4b805e0b",
+    "word": "四",
+    "reading": "し",
+    "romaji": "shi",
+    "meanings": [
+      "four"
+    ],
+    "pos": [
+      "num"
+    ],
+    "other_readings": [
+      "よん"
+    ]
+  },
+  {
+    "id": "b366a3d677",
+    "word": "塩",
+    "reading": "しお",
+    "romaji": "shio",
+    "meanings": [
+      "salt"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "2c41aedcba",
+    "word": "しかし",
+    "reading": "しかし",
+    "romaji": "shikashi",
+    "meanings": [
+      "however"
+    ],
+    "pos": [
+      "conj"
+    ],
+    "other_forms": [
+      "然し"
+    ]
+  },
+  {
+    "id": "d5c916ca85",
+    "word": "時間",
+    "reading": "じかん",
+    "romaji": "jikan",
+    "meanings": [
+      "time"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "573bc15b1d",
+    "word": "仕事",
+    "reading": "しごと",
+    "romaji": "shigoto",
+    "meanings": [
+      "job"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ]
+  },
+  {
+    "id": "8ec35978bd",
+    "word": "辞書",
+    "reading": "じしょ",
+    "romaji": "jisho",
+    "meanings": [
+      "dictionary"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "178469ba7a",
+    "word": "静か",
+    "reading": "しずか",
+    "romaji": "shizuka",
+    "meanings": [
+      "quiet"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "dd36cae3a9",
+    "word": "下",
+    "reading": "した",
+    "romaji": "shita",
+    "meanings": [
+      "below"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "988db98632",
+    "word": "七",
+    "reading": "しち",
+    "romaji": "shichi",
+    "meanings": [
+      "seven"
+    ],
+    "pos": [
+      "num"
+    ],
+    "other_readings": [
+      "なな"
+    ]
+  },
+  {
+    "id": "2c5c99977c",
+    "word": "質問",
+    "reading": "しつもん",
+    "romaji": "shitsumon",
+    "meanings": [
+      "question"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "vi",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "ebf194a316",
+    "word": "自転車",
+    "reading": "じてんしゃ",
+    "romaji": "jitensha",
+    "meanings": [
+      "bicycle"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "78fd1a0e8a",
+    "word": "自動車",
+    "reading": "じどうしゃ",
+    "romaji": "jidousha",
+    "meanings": [
+      "automobile"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ec6fd2f845",
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "romaji": "shinu",
+    "meanings": [
+      "to die"
+    ],
+    "pos": [
+      "v5n",
+      "vi"
+    ]
+  },
+  {
+    "id": "6156bfb418",
+    "word": "字引",
+    "reading": "じびき",
+    "romaji": "jibiki",
+    "meanings": [
+      "dictionary"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "995a632b12",
+    "word": "自分",
+    "reading": "じぶん",
+    "romaji": "jibun",
+    "meanings": [
+      "oneself"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "01420cdf0f",
+    "word": "閉まる",
+    "reading": "しまる",
+    "romaji": "shimaru",
+    "meanings": [
+      "to close",
+      "to be closed"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "8e6c15bef9",
+    "word": "締める",
+    "reading": "しめる",
+    "romaji": "shimeru",
+    "meanings": [
+      "to tie"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "95827b08e3",
+    "word": "閉める",
+    "reading": "しめる",
+    "romaji": "shimeru",
+    "meanings": [
+      "to close something"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "091c8c0e07",
+    "word": "じゃ",
+    "reading": "じゃ",
+    "romaji": "ja",
+    "meanings": [
+      "well then…"
+    ],
+    "pos": [
+      "conj"
+    ],
+    "other_forms": [
+      "じゃあ"
+    ]
+  },
+  {
+    "id": "5101640e7e",
+    "word": "写真",
+    "reading": "しゃしん",
+    "romaji": "shashin",
+    "meanings": [
+      "photograph"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f71424e3ff",
+    "word": "シャツ",
+    "reading": "シャツ",
+    "romaji": "shatsu",
+    "meanings": [
+      "shirt"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d9c88143a2",
+    "word": "シャワー",
+    "reading": "シャワー",
+    "romaji": "shawaa",
+    "meanings": [
+      "shower"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "db9f5d4422",
+    "word": "十",
+    "reading": "じゅう",
+    "romaji": "juu",
+    "meanings": [
+      "ten"
+    ],
+    "pos": [
+      "num"
+    ],
+    "other_readings": [
+      "とお"
+    ]
+  },
+  {
+    "id": "5bae559507",
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "romaji": "jugyou",
+    "meanings": [
+      "lesson",
+      "class work"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ]
+  },
+  {
+    "id": "4daa103d7d",
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "romaji": "shukudai",
+    "meanings": [
+      "homework"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1763fc412a",
+    "word": "上手",
+    "reading": "じょうず",
+    "romaji": "jouzu",
+    "meanings": [
+      "skillful"
+    ],
+    "pos": [
+      "adj-na",
+      "n"
+    ]
+  },
+  {
+    "id": "50525927ee",
+    "word": "丈夫",
+    "reading": "じょうぶ",
+    "romaji": "joubu",
+    "meanings": [
+      "strong",
+      "durable"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "9476d7966d",
+    "word": "しょうゆ",
+    "reading": "しょうゆ",
+    "romaji": "shouyu",
+    "meanings": [
+      "soy sauce"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "醤油"
+    ]
+  },
+  {
+    "id": "dcc87a37fb",
+    "word": "食堂",
+    "reading": "しょくどう",
+    "romaji": "shokudou",
+    "meanings": [
+      "dining hall"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1fcb2fece8",
+    "word": "知る",
+    "reading": "しる",
+    "romaji": "shiru",
+    "meanings": [
+      "to know"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ]
+  },
+  {
+    "id": "98eace7008",
+    "word": "白",
+    "reading": "しろ",
+    "romaji": "shiro",
+    "meanings": [
+      "white"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "8997f64f52",
+    "word": "白い",
+    "reading": "しろい",
+    "romaji": "shiroi",
+    "meanings": [
+      "white"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "b8317395af",
+    "word": "新聞",
+    "reading": "しんぶん",
+    "romaji": "shinbun",
+    "meanings": [
+      "newspaper"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "44d9d70862",
+    "word": "水曜日",
+    "reading": "すいようび",
+    "romaji": "suiyoubi",
+    "meanings": [
+      "Wednesday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "e82727193e",
+    "word": "吸う",
+    "reading": "すう",
+    "romaji": "suu",
+    "meanings": [
+      "to smoke",
+      "to suck"
+    ],
+    "pos": [
+      "v5u",
+      "vt"
+    ]
+  },
+  {
+    "id": "f0f5f6b29b",
+    "word": "スカート",
+    "reading": "スカート",
+    "romaji": "sukaato",
+    "meanings": [
+      "skirt"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "20cbecd474",
+    "word": "好き",
+    "reading": "すき",
+    "romaji": "suki",
+    "meanings": [
+      "likeable"
+    ],
+    "pos": [
+      "adj-na",
+      "n"
+    ]
+  },
+  {
+    "id": "ce75057c4c",
+    "word": "すぐ",
+    "reading": "すぐ",
+    "romaji": "sugu",
+    "meanings": [
+      "immediately",
+      "soon",
+      "easily",
+      "right (near)",
+      "honest",
+      "upright"
+    ],
+    "pos": [
+      "adv",
+      "n"
+    ],
+    "other_forms": [
+      "直ぐ"
+    ]
+  },
+  {
+    "id": "0d38b01113",
+    "word": "少ない",
+    "reading": "すくない",
+    "romaji": "sukunai",
+    "meanings": [
+      "a few"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "a8722990f1",
+    "word": "すぐに",
+    "reading": "すぐに",
+    "romaji": "suguni",
+    "meanings": [
+      "instantly"
+    ],
+    "pos": [
+      "adv"
+    ]
+  },
+  {
+    "id": "c373555102",
+    "word": "少し",
+    "reading": "すこし",
+    "romaji": "sukoshi",
+    "meanings": [
+      "few"
+    ],
+    "pos": [
+      "adv"
+    ]
+  },
+  {
+    "id": "67f5908e10",
+    "word": "涼しい",
+    "reading": "すずしい",
+    "romaji": "suzushii",
+    "meanings": [
+      "refreshing"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "8149d77689",
+    "word": "ストーブ",
+    "reading": "ストーブ",
+    "romaji": "sutoobu",
+    "meanings": [
+      "heater"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "938a169f6c",
+    "word": "スプーン",
+    "reading": "スプーン",
+    "romaji": "supuun",
+    "meanings": [
+      "spoon"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0a33903ccf",
+    "word": "スポーツ",
+    "reading": "スポーツ",
+    "romaji": "supootsu",
+    "meanings": [
+      "sport"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "10fe0704ca",
+    "word": "ズボン",
+    "reading": "ズボン",
+    "romaji": "zubon",
+    "meanings": [
+      "trousers"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "feae64eac4",
+    "word": "すみません",
+    "reading": "すみません",
+    "romaji": "sumimasen",
+    "meanings": [
+      "sorry",
+      "excuse me"
+    ],
+    "pos": [
+      "exp",
+      "int"
+    ],
+    "other_forms": [
+      "済みません"
+    ]
+  },
+  {
+    "id": "d671097071",
+    "word": "住む",
+    "reading": "すむ",
+    "romaji": "sumu",
+    "meanings": [
+      "to live in"
+    ],
+    "pos": [
+      "v5m",
+      "vi"
+    ]
+  },
+  {
+    "id": "508131fe89",
+    "word": "スリッパ",
+    "reading": "スリッパ",
+    "romaji": "surippa",
+    "meanings": [
+      "slippers"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "c4cdc162d7",
+    "word": "する",
+    "reading": "する",
+    "romaji": "suru",
+    "meanings": [
+      "to do"
+    ],
+    "pos": [
+      "vs-i"
+    ],
+    "other_forms": [
+      "為る"
+    ]
+  },
+  {
+    "id": "c9a15e8777",
+    "word": "座る",
+    "reading": "すわる",
+    "romaji": "suwaru",
+    "meanings": [
+      "to sit"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "898b067287",
+    "word": "背",
+    "reading": "せ",
+    "romaji": "se",
+    "meanings": [
+      "height",
+      "stature"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "af7459ef1e",
+    "word": "生徒",
+    "reading": "せいと",
+    "romaji": "seito",
+    "meanings": [
+      "pupil"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4b0b49a42d",
+    "word": "セーター",
+    "reading": "セーター",
+    "romaji": "seetaa",
+    "meanings": [
+      "sweater",
+      "jumper"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "b48d0c99d4",
+    "word": "せっけん",
+    "reading": "せっけん",
+    "romaji": "sekken",
+    "meanings": [
+      "economy"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ]
+  },
+  {
+    "id": "9d432ac114",
+    "word": "背広",
+    "reading": "せびろ",
+    "romaji": "sebiro",
+    "meanings": [
+      "business suit"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d12ee2e932",
+    "word": "狭い",
+    "reading": "せまい",
+    "romaji": "semai",
+    "meanings": [
+      "narrow"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "434707d737",
+    "word": "ゼロ",
+    "reading": "ゼロ",
+    "romaji": "zero",
+    "meanings": [
+      "zero"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1729d60f09",
+    "word": "千",
+    "reading": "せん",
+    "romaji": "sen",
+    "meanings": [
+      "thousand"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "0eaa93c144",
+    "word": "先月",
+    "reading": "せんげつ",
+    "romaji": "sengetsu",
+    "meanings": [
+      "last month"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "b8c4cd80db",
+    "word": "先週",
+    "reading": "せんしゅう",
+    "romaji": "senshuu",
+    "meanings": [
+      "last week"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "814bdc2cec",
+    "word": "先生",
+    "reading": "せんせい",
+    "romaji": "sensei",
+    "meanings": [
+      "teacher",
+      "doctor"
+    ],
+    "pos": [
+      "n",
+      "n-suf"
+    ]
+  },
+  {
+    "id": "4d0ca7b320",
+    "word": "洗濯",
+    "reading": "せんたく",
+    "romaji": "sentaku",
+    "meanings": [
+      "washing"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "acba6e07ba",
+    "word": "全部",
+    "reading": "ぜんぶ",
+    "romaji": "zenbu",
+    "meanings": [
+      "all"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ]
+  },
+  {
+    "id": "501df34d31",
+    "word": "掃除",
+    "reading": "そうじ",
+    "romaji": "souji",
+    "meanings": [
+      "to clean",
+      "to sweep"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "e75777d218",
+    "word": "そうして",
+    "reading": "そうして",
+    "romaji": "soushite",
+    "meanings": [
+      "and"
+    ],
+    "pos": [
+      "conj"
+    ],
+    "other_forms": [
+      "そして",
+      "然うして"
+    ]
+  },
+  {
+    "id": "5ef867ff81",
+    "word": "そこ",
+    "reading": "そこ",
+    "romaji": "soko",
+    "meanings": [
+      "that place"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "其処"
+    ]
+  },
+  {
+    "id": "105df79571",
+    "word": "そちら",
+    "reading": "そちら",
+    "romaji": "sochira",
+    "meanings": [
+      "over there"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "其方"
+    ]
+  },
+  {
+    "id": "80981fa136",
+    "word": "そっち",
+    "reading": "そっち",
+    "romaji": "sotchi",
+    "meanings": [
+      "over there"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "68ad5f4363",
+    "word": "外",
+    "reading": "そと",
+    "romaji": "soto",
+    "meanings": [
+      "outside"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "cb1c02a574",
+    "word": "その",
+    "reading": "その",
+    "romaji": "sono",
+    "meanings": [
+      "that"
+    ],
+    "pos": [
+      "adj-pn"
+    ]
+  },
+  {
+    "id": "38c854e97f",
+    "word": "そば",
+    "reading": "そば",
+    "romaji": "soba",
+    "meanings": [
+      "near",
+      "beside"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "側"
+    ]
+  },
+  {
+    "id": "6ff51bace3",
+    "word": "空",
+    "reading": "そら",
+    "romaji": "sora",
+    "meanings": [
+      "sky"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "79d922e359",
+    "word": "それ",
+    "reading": "それ",
+    "romaji": "sore",
+    "meanings": [
+      "that"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "其れ"
+    ]
+  },
+  {
+    "id": "799b7cabe0",
+    "word": "それから",
+    "reading": "それから",
+    "romaji": "sorekara",
+    "meanings": [
+      "after that"
+    ],
+    "pos": [
+      "exp"
+    ]
+  },
+  {
+    "id": "46c1721526",
+    "word": "それでは",
+    "reading": "それでは",
+    "romaji": "soredewa",
+    "meanings": [
+      "in that situation"
+    ],
+    "pos": [
+      "exp"
+    ]
+  },
+  {
+    "id": "5b303264b9",
+    "word": "大学",
+    "reading": "だいがく",
+    "romaji": "daigaku",
+    "meanings": [
+      "university"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "992fc07339",
+    "word": "大使館",
+    "reading": "たいしかん",
+    "romaji": "taishikan",
+    "meanings": [
+      "embassy"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "2f62b9db5e",
+    "word": "大丈夫",
+    "reading": "だいじょうぶ",
+    "romaji": "daijoubu",
+    "meanings": [
+      "all right"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "9ee7cd3382",
+    "word": "大好き",
+    "reading": "だいすき",
+    "romaji": "daisuki",
+    "meanings": [
+      "to be very likeable"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "b3a8593e53",
+    "word": "大切",
+    "reading": "たいせつ",
+    "romaji": "taisetsu",
+    "meanings": [
+      "important"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "1c0b0f77b6",
+    "word": "台所",
+    "reading": "だいどころ",
+    "romaji": "daidokoro",
+    "meanings": [
+      "kitchen"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "e04372c490",
+    "word": "たいへん",
+    "reading": "たいへん",
+    "romaji": "taihen",
+    "meanings": [
+      "very"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "大変"
+    ]
+  },
+  {
+    "id": "c74892f565",
+    "word": "高い",
+    "reading": "たかい",
+    "romaji": "takai",
+    "meanings": [
+      "tall",
+      "expensive"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "a7c72d9bb1",
+    "word": "たくさん",
+    "reading": "たくさん",
+    "romaji": "takusan",
+    "meanings": [
+      "many"
+    ],
+    "pos": [
+      "adj-no",
+      "adj-na",
+      "n",
+      "adv"
+    ],
+    "other_forms": [
+      "沢山"
+    ]
+  },
+  {
+    "id": "2d5a93eb11",
+    "word": "タクシー",
+    "reading": "タクシー",
+    "romaji": "takushii",
+    "meanings": [
+      "taxi"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "6298cfc5d6",
+    "word": "出す",
+    "reading": "だす",
+    "romaji": "dasu",
+    "meanings": [
+      "to put out"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "932afda20b",
+    "word": "立つ",
+    "reading": "たつ",
+    "romaji": "tatsu",
+    "meanings": [
+      "to stand"
+    ],
+    "pos": [
+      "v5t",
+      "vi"
+    ]
+  },
+  {
+    "id": "e7ca1b2fd5",
+    "word": "たて",
+    "reading": "たて",
+    "romaji": "tate",
+    "meanings": [
+      "length",
+      "height"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "縦"
+    ]
+  },
+  {
+    "id": "372b08211e",
+    "word": "建物",
+    "reading": "たてもの",
+    "romaji": "tatemono",
+    "meanings": [
+      "building"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9b2d455dfe",
+    "word": "楽しい",
+    "reading": "たのしい",
+    "romaji": "tanoshii",
+    "meanings": [
+      "enjoyable"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "7e9d38afeb",
+    "word": "頼む",
+    "reading": "たのむ",
+    "romaji": "tanomu",
+    "meanings": [
+      "to ask"
+    ],
+    "pos": [
+      "v5m",
+      "vt"
+    ]
+  },
+  {
+    "id": "80beed00bf",
+    "word": "たばこ",
+    "reading": "たばこ",
+    "romaji": "tabako",
+    "meanings": [
+      "tobacco",
+      "cigarettes"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "煙草"
+    ]
+  },
+  {
+    "id": "d9eba03b7b",
+    "word": "たぶん",
+    "reading": "たぶん",
+    "romaji": "tabun",
+    "meanings": [
+      "probably"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "多分"
+    ]
+  },
+  {
+    "id": "5c89b3094a",
+    "word": "食べ物",
+    "reading": "たべもの",
+    "romaji": "tabemono",
+    "meanings": [
+      "food"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "86f67e2dc3",
+    "word": "食べる",
+    "reading": "たべる",
+    "romaji": "taberu",
+    "meanings": [
+      "to eat"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "4d66739694",
+    "word": "卵",
+    "reading": "たまご",
+    "romaji": "tamago",
+    "meanings": [
+      "egg"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3d2ca62c5f",
+    "word": "誰",
+    "reading": "だれ",
+    "romaji": "dare",
+    "meanings": [
+      "who"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "2e610178ae",
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "romaji": "tanjoubi",
+    "meanings": [
+      "birthday"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "55dbb815ba",
+    "word": "だんだん",
+    "reading": "だんだん",
+    "romaji": "dandan",
+    "meanings": [
+      "gradually"
+    ],
+    "pos": [
+      "adv",
+      "adv-to"
+    ],
+    "other_forms": [
+      "段々"
+    ]
+  },
+  {
+    "id": "d4779ac36c",
+    "word": "小さい",
+    "reading": "ちいさい",
+    "romaji": "chiisai",
+    "meanings": [
+      "little"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "38a8411ec3",
+    "word": "小さな",
+    "reading": "ちいさな",
+    "romaji": "chiisana",
+    "meanings": [
+      "little"
+    ],
+    "pos": [
+      "adj-pn"
+    ]
+  },
+  {
+    "id": "a21ba677f2",
+    "word": "近い",
+    "reading": "ちかい",
+    "romaji": "chikai",
+    "meanings": [
+      "near"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "35e9881c22",
+    "word": "違う",
+    "reading": "ちがう",
+    "romaji": "chigau",
+    "meanings": [
+      "to differ"
+    ],
+    "pos": [
+      "v5u",
+      "vi"
+    ]
+  },
+  {
+    "id": "6d7293f7cf",
+    "word": "近く",
+    "reading": "ちかく",
+    "romaji": "chikaku",
+    "meanings": [
+      "near"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adv"
+    ]
+  },
+  {
+    "id": "3134199c25",
+    "word": "地下鉄",
+    "reading": "ちかてつ",
+    "romaji": "chikatetsu",
+    "meanings": [
+      "underground train"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ffa3dda331",
+    "word": "地図",
+    "reading": "ちず",
+    "romaji": "chizu",
+    "meanings": [
+      "map"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f9b377e253",
+    "word": "茶色",
+    "reading": "ちゃいろ",
+    "romaji": "chairo",
+    "meanings": [
+      "brown"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "3d12036023",
+    "word": "ちゃわん",
+    "reading": "ちゃわん",
+    "romaji": "chawan",
+    "meanings": [
+      "rice bowl"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "茶碗"
+    ]
+  },
+  {
+    "id": "9b08365493",
+    "word": "ちょうど",
+    "reading": "ちょうど",
+    "romaji": "choudo",
+    "meanings": [
+      "exactly"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "丁度",
+      "恰度"
+    ]
+  },
+  {
+    "id": "602fdffbf2",
+    "word": "ちょっと",
+    "reading": "ちょっと",
+    "romaji": "chotto",
+    "meanings": [
+      "somewhat"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "一寸"
+    ]
+  },
+  {
+    "id": "c88e0ba104",
+    "word": "使う",
+    "reading": "つかう",
+    "romaji": "tsukau",
+    "meanings": [
+      "to use"
+    ],
+    "pos": [
+      "v5u",
+      "vt"
+    ]
+  },
+  {
+    "id": "156f17113e",
+    "word": "疲れる",
+    "reading": "つかれる",
+    "romaji": "tsukareru",
+    "meanings": [
+      "to get tired"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "d00ef0a9d5",
+    "word": "次",
+    "reading": "つぎ",
+    "romaji": "tsugi",
+    "meanings": [
+      "next"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "9d4a68ce12",
+    "word": "着く",
+    "reading": "つく",
+    "romaji": "tsuku",
+    "meanings": [
+      "to arrive at"
+    ],
+    "pos": [
+      "v5k",
+      "vi"
+    ]
+  },
+  {
+    "id": "672321bac9",
+    "word": "机",
+    "reading": "つくえ",
+    "romaji": "tsukue",
+    "meanings": [
+      "desk"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "6e922a750e",
+    "word": "作る",
+    "reading": "つくる",
+    "romaji": "tsukuru",
+    "meanings": [
+      "to make"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ]
+  },
+  {
+    "id": "edc22b8d98",
+    "word": "つける",
+    "reading": "つける",
+    "romaji": "tsukeru",
+    "meanings": [
+      "to turn on"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "other_forms": [
+      "点ける"
+    ]
+  },
+  {
+    "id": "ba6c46f68c",
+    "word": "勤める",
+    "reading": "つとめる",
+    "romaji": "tsutomeru",
+    "meanings": [
+      "to work for someone"
+    ],
+    "pos": [
+      "v1",
+      "vt",
+      "vi"
+    ]
+  },
+  {
+    "id": "3a94b5e981",
+    "word": "つまらない",
+    "reading": "つまらない",
+    "romaji": "tsumaranai",
+    "meanings": [
+      "boring"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "other_forms": [
+      "詰らない"
+    ]
+  },
+  {
+    "id": "a23d308800",
+    "word": "冷たい",
+    "reading": "つめたい",
+    "romaji": "tsumetai",
+    "meanings": [
+      "cold to the touch"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "d99745fbb6",
+    "word": "強い",
+    "reading": "つよい",
+    "romaji": "tsuyoi",
+    "meanings": [
+      "powerful"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "5b9670420a",
+    "word": "手",
+    "reading": "て",
+    "romaji": "te",
+    "meanings": [
+      "hand"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0cf2b43e9c",
+    "word": "テープ",
+    "reading": "テープ",
+    "romaji": "teepu",
+    "meanings": [
+      "tape"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ff161262dd",
+    "word": "テーブル",
+    "reading": "テーブル",
+    "romaji": "teeburu",
+    "meanings": [
+      "table"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "dc0ae29019",
+    "word": "テープレコーダー",
+    "reading": "テープレコーダー",
+    "romaji": "teepurekoodaa",
+    "meanings": [
+      "tape recorder"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "375cfbefdd",
+    "word": "出かける",
+    "reading": "でかける",
+    "romaji": "dekakeru",
+    "meanings": [
+      "to go out"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ],
+    "other_forms": [
+      "出掛ける"
+    ]
+  },
+  {
+    "id": "218ea67735",
+    "word": "手紙",
+    "reading": "てがみ",
+    "romaji": "tegami",
+    "meanings": [
+      "letter"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "69d0d632fa",
+    "word": "できる",
+    "reading": "できる",
+    "romaji": "dekiru",
+    "meanings": [
+      "to be able to"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "151fd72164",
+    "word": "出口",
+    "reading": "でぐち",
+    "romaji": "deguchi",
+    "meanings": [
+      "exit"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "90e9410bff",
+    "word": "テスト",
+    "reading": "テスト",
+    "romaji": "tesuto",
+    "meanings": [
+      "test"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "d33540fe8e",
+    "word": "では",
+    "reading": "では",
+    "romaji": "dewa",
+    "meanings": [
+      "with that..."
+    ],
+    "pos": [
+      "exp"
+    ]
+  },
+  {
+    "id": "0144505953",
+    "word": "デパート",
+    "reading": "デパート",
+    "romaji": "depaato",
+    "meanings": [
+      "department store"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3f71089c32",
+    "word": "でも",
+    "reading": "でも",
+    "romaji": "demo",
+    "meanings": [
+      "but"
+    ],
+    "pos": [
+      "conj"
+    ]
+  },
+  {
+    "id": "5ef4f7dde9",
+    "word": "出る",
+    "reading": "でる",
+    "romaji": "deru",
+    "meanings": [
+      "to appear",
+      "to leave"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "c7e14d8454",
+    "word": "テレビ",
+    "reading": "テレビ",
+    "romaji": "terebi",
+    "meanings": [
+      "television"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "679e34031e",
+    "word": "天気",
+    "reading": "てんき",
+    "romaji": "tenki",
+    "meanings": [
+      "weather"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a7c36fdb70",
+    "word": "電気",
+    "reading": "でんき",
+    "romaji": "denki",
+    "meanings": [
+      "electricity",
+      "electric light"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "62b5c13164",
+    "word": "電車",
+    "reading": "でんしゃ",
+    "romaji": "densha",
+    "meanings": [
+      "electric train"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3c039918ba",
+    "word": "電話",
+    "reading": "でんわ",
+    "romaji": "denwa",
+    "meanings": [
+      "telephone"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt",
+      "vi"
+    ]
+  },
+  {
+    "id": "6f4691297f",
+    "word": "戸",
+    "reading": "と",
+    "romaji": "to",
+    "meanings": [
+      "Japanese style door"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "677d3c5fac",
+    "word": "ドア",
+    "reading": "ドア",
+    "romaji": "doa",
+    "meanings": [
+      "Western style door"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "e1e7c2d290",
+    "word": "トイレ",
+    "reading": "トイレ",
+    "romaji": "toire",
+    "meanings": [
+      "toilet"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d0fb41651f",
+    "word": "どう",
+    "reading": "どう",
+    "romaji": "dou",
+    "meanings": [
+      "how",
+      "in what way"
+    ],
+    "pos": [
+      "adv"
+    ]
+  },
+  {
+    "id": "a891b73f8b",
+    "word": "どうして",
+    "reading": "どうして",
+    "romaji": "doushite",
+    "meanings": [
+      "for what reason"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "如何して"
+    ]
+  },
+  {
+    "id": "a71cbc3ce4",
+    "word": "どうぞ",
+    "reading": "どうぞ",
+    "romaji": "douzo",
+    "meanings": [
+      "please"
+    ],
+    "pos": [
+      "adv"
+    ]
+  },
+  {
+    "id": "93b9cec3d4",
+    "word": "どうぞよろしく",
+    "reading": "どうぞよろしく",
+    "romaji": "douzoyoroshiku",
+    "meanings": [
+      "pleased to meet you"
+    ],
+    "pos": [
+      "exp"
+    ],
+    "other_forms": [
+      "どうぞ宜しく"
+    ]
+  },
+  {
+    "id": "03d03cf25d",
+    "word": "動物",
+    "reading": "どうぶつ",
+    "romaji": "doubutsu",
+    "meanings": [
+      "animal"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d2cb14f88a",
+    "word": "どうも",
+    "reading": "どうも",
+    "romaji": "doumo",
+    "meanings": [
+      "thanks"
+    ],
+    "pos": [
+      "int"
+    ]
+  },
+  {
+    "id": "f840779b9e",
+    "word": "遠い",
+    "reading": "とおい",
+    "romaji": "tooi",
+    "meanings": [
+      "far"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "e8579084ba",
+    "word": "十日",
+    "reading": "とおか",
+    "romaji": "tooka",
+    "meanings": [
+      "ten days",
+      "the tenth day"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "978a2cefa5",
+    "word": "時々",
+    "reading": "ときどき",
+    "romaji": "tokidoki",
+    "meanings": [
+      "sometimes"
+    ],
+    "pos": [
+      "adv",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "e3ad76810f",
+    "word": "時計",
+    "reading": "とけい",
+    "romaji": "tokei",
+    "meanings": [
+      "watch",
+      "clock"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ad884a3b70",
+    "word": "どこ",
+    "reading": "どこ",
+    "romaji": "doko",
+    "meanings": [
+      "where"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "何処"
+    ]
+  },
+  {
+    "id": "ca332ac7b4",
+    "word": "所",
+    "reading": "ところ",
+    "romaji": "tokoro",
+    "meanings": [
+      "place"
+    ],
+    "pos": [
+      "n",
+      "adv",
+      "suf"
+    ]
+  },
+  {
+    "id": "358fc382cb",
+    "word": "年",
+    "reading": "とし",
+    "romaji": "toshi",
+    "meanings": [
+      "year"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "de5a452667",
+    "word": "図書館",
+    "reading": "としょかん",
+    "romaji": "toshokan",
+    "meanings": [
+      "library"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5480c153dc",
+    "word": "どちら",
+    "reading": "どちら",
+    "romaji": "dochira",
+    "meanings": [
+      "which of two"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_forms": [
+      "何方"
+    ]
+  },
+  {
+    "id": "e8a4843059",
+    "word": "どっち",
+    "reading": "どっち",
+    "romaji": "dotchi",
+    "meanings": [
+      "which"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "a3679ee665",
+    "word": "とても",
+    "reading": "とても",
+    "romaji": "totemo",
+    "meanings": [
+      "very"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "迚も"
+    ]
+  },
+  {
+    "id": "10fb2e55c0",
+    "word": "どなた",
+    "reading": "どなた",
+    "romaji": "donata",
+    "meanings": [
+      "who"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "c597c353cb",
+    "word": "隣",
+    "reading": "となり",
+    "romaji": "tonari",
+    "meanings": [
+      "next door to"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "cd4b8c6381",
+    "word": "どの",
+    "reading": "どの",
+    "romaji": "dono",
+    "meanings": [
+      "which"
+    ],
+    "pos": [
+      "adj-pn"
+    ],
+    "other_forms": [
+      "何の"
+    ]
+  },
+  {
+    "id": "397b682fa7",
+    "word": "飛ぶ",
+    "reading": "とぶ",
+    "romaji": "tobu",
+    "meanings": [
+      "to fly",
+      "to hop"
+    ],
+    "pos": [
+      "v5b",
+      "vi"
+    ]
+  },
+  {
+    "id": "9d1aa046d6",
+    "word": "止まる",
+    "reading": "とまる",
+    "romaji": "tomaru",
+    "meanings": [
+      "to come to a halt"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "72c525f37a",
+    "word": "友達",
+    "reading": "ともだち",
+    "romaji": "tomodachi",
+    "meanings": [
+      "friend"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "86e7fb81c6",
+    "word": "土曜日",
+    "reading": "どようび",
+    "romaji": "doyoubi",
+    "meanings": [
+      "Saturday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "7e4fccba7f",
+    "word": "鳥",
+    "reading": "とり",
+    "romaji": "tori",
+    "meanings": [
+      "bird"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3669c65744",
+    "word": "鶏肉",
+    "reading": "とりにく",
+    "romaji": "toriniku",
+    "meanings": [
+      "chicken meat"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4cc27797ba",
+    "word": "撮る",
+    "reading": "とる",
+    "romaji": "toru",
+    "meanings": [
+      "to take a photo or record a film"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ]
+  },
+  {
+    "id": "1313ed47fb",
+    "word": "取る",
+    "reading": "とる",
+    "romaji": "toru",
+    "meanings": [
+      "to take something"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ]
+  },
+  {
+    "id": "b21477c7db",
+    "word": "どれ",
+    "reading": "どれ",
+    "romaji": "dore",
+    "meanings": [
+      "which (of three or more)"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "3ae88c29c4",
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "romaji": "naifu",
+    "meanings": [
+      "knife"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5d32281da9",
+    "word": "中",
+    "reading": "なか",
+    "romaji": "naka",
+    "meanings": [
+      "middle"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "fcea29f192",
+    "word": "長い",
+    "reading": "ながい",
+    "romaji": "nagai",
+    "meanings": [
+      "long"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "07a4101167",
+    "word": "鳴く",
+    "reading": "なく",
+    "romaji": "naku",
+    "meanings": [
+      "to make a sound (of an animal)",
+      "to cry",
+      "to chirp",
+      "to sing (of birds)"
+    ],
+    "pos": [
+      "v5k",
+      "vi"
+    ]
+  },
+  {
+    "id": "04015c3825",
+    "word": "無くす",
+    "reading": "なくす",
+    "romaji": "nakusu",
+    "meanings": [
+      "to lose something"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "ef9536b1ee",
+    "word": "なぜ",
+    "reading": "なぜ",
+    "romaji": "naze",
+    "meanings": [
+      "why"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "何故"
+    ]
+  },
+  {
+    "id": "641ddbf693",
+    "word": "夏",
+    "reading": "なつ",
+    "romaji": "natsu",
+    "meanings": [
+      "summer"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "e09167a3d4",
+    "word": "夏休み",
+    "reading": "なつやすみ",
+    "romaji": "natsuyasumi",
+    "meanings": [
+      "summer holiday"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "cf58476318",
+    "word": "など",
+    "reading": "など",
+    "romaji": "nado",
+    "meanings": [
+      "et cetera"
+    ],
+    "pos": [
+      "prt"
+    ],
+    "other_forms": [
+      "等"
+    ]
+  },
+  {
+    "id": "e65bf7ad23",
+    "word": "七つ",
+    "reading": "ななつ",
+    "romaji": "nanatsu",
+    "meanings": [
+      "seven"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "75ed3c3b2b",
+    "word": "七日",
+    "reading": "なのか",
+    "romaji": "nanoka",
+    "meanings": [
+      "seven days",
+      "the seventh day"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a812b1ac7f",
+    "word": "名前",
+    "reading": "なまえ",
+    "romaji": "namae",
+    "meanings": [
+      "name"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a95b0a87ad",
+    "word": "習う",
+    "reading": "ならう",
+    "romaji": "narau",
+    "meanings": [
+      "to learn"
+    ],
+    "pos": [
+      "v5u",
+      "vt"
+    ]
+  },
+  {
+    "id": "1227b20370",
+    "word": "並ぶ",
+    "reading": "ならぶ",
+    "romaji": "narabu",
+    "meanings": [
+      "to line up",
+      "to stand in a line"
+    ],
+    "pos": [
+      "v5b",
+      "vi"
+    ]
+  },
+  {
+    "id": "1635de1a94",
+    "word": "並べる",
+    "reading": "ならべる",
+    "romaji": "naraberu",
+    "meanings": [
+      "to line up",
+      "to set up"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "e05de4981d",
+    "word": "なる",
+    "reading": "なる",
+    "romaji": "naru",
+    "meanings": [
+      "to become"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "other_forms": [
+      "成る"
+    ]
+  },
+  {
+    "id": "558866ef86",
+    "word": "何",
+    "reading": "なん",
+    "romaji": "nan",
+    "meanings": [
+      "what"
+    ],
+    "pos": [
+      "pn"
+    ],
+    "other_readings": [
+      "なに"
+    ]
+  },
+  {
+    "id": "34108268e1",
+    "word": "二",
+    "reading": "に",
+    "romaji": "ni",
+    "meanings": [
+      "two"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "c17f97fafc",
+    "word": "賑やか",
+    "reading": "にぎやか",
+    "romaji": "nigiyaka",
+    "meanings": [
+      "bustling",
+      "busy"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "efac1fc502",
+    "word": "肉",
+    "reading": "にく",
+    "romaji": "niku",
+    "meanings": [
+      "meat"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "436f1c3c65",
+    "word": "西",
+    "reading": "にし",
+    "romaji": "nishi",
+    "meanings": [
+      "west"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d8c3a3f0d0",
+    "word": "日曜日",
+    "reading": "にちようび",
+    "romaji": "nichiyoubi",
+    "meanings": [
+      "Sunday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "2e6c7d2d9d",
+    "word": "荷物",
+    "reading": "にもつ",
+    "romaji": "nimotsu",
+    "meanings": [
+      "luggage"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "b824bec2c5",
+    "word": "ニュース",
+    "reading": "ニュース",
+    "romaji": "nyuusu",
+    "meanings": [
+      "news"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9ef6c9d703",
+    "word": "庭",
+    "reading": "にわ",
+    "romaji": "niwa",
+    "meanings": [
+      "garden"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3af80b5b2a",
+    "word": "脱ぐ",
+    "reading": "ぬぐ",
+    "romaji": "nugu",
+    "meanings": [
+      "to take off clothes"
+    ],
+    "pos": [
+      "v5g",
+      "vt"
+    ]
+  },
+  {
+    "id": "2f01adebd7",
+    "word": "温い",
+    "reading": "ぬるい",
+    "romaji": "nurui",
+    "meanings": [
+      "luke warm"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "18046e46a1",
+    "word": "ネクタイ",
+    "reading": "ネクタイ",
+    "romaji": "nekutai",
+    "meanings": [
+      "tie",
+      "necktie"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "cbbfc8cad6",
+    "word": "猫",
+    "reading": "ねこ",
+    "romaji": "neko",
+    "meanings": [
+      "cat"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0c6e923ef9",
+    "word": "寝る",
+    "reading": "ねる",
+    "romaji": "neru",
+    "meanings": [
+      "to go to bed",
+      "to sleep"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "278c1e0e04",
+    "word": "ノート",
+    "reading": "ノート",
+    "romaji": "nooto",
+    "meanings": [
+      "notebook",
+      "exercise book"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7817fc9d64",
+    "word": "登る",
+    "reading": "のぼる",
+    "romaji": "noboru",
+    "meanings": [
+      "to climb"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "5e8fc8669c",
+    "word": "飲み物",
+    "reading": "のみもの",
+    "romaji": "nomimono",
+    "meanings": [
+      "a drink"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "e0bcec9bd9",
+    "word": "飲む",
+    "reading": "のむ",
+    "romaji": "nomu",
+    "meanings": [
+      "to drink"
+    ],
+    "pos": [
+      "v5m",
+      "vt"
+    ]
+  },
+  {
+    "id": "822c5e11a6",
+    "word": "乗る",
+    "reading": "のる",
+    "romaji": "noru",
+    "meanings": [
+      "to get on",
+      "to ride"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "390ac6443d",
+    "word": "歯",
+    "reading": "は",
+    "romaji": "ha",
+    "meanings": [
+      "tooth"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "28111455cd",
+    "word": "パーティー",
+    "reading": "パーティー",
+    "romaji": "paatii",
+    "meanings": [
+      "party"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "542f39c93d",
+    "word": "はい",
+    "reading": "はい",
+    "romaji": "hai",
+    "meanings": [
+      "yes"
+    ],
+    "pos": [
+      "int"
+    ]
+  },
+  {
+    "id": "5cc1dad1e8",
+    "word": "灰皿",
+    "reading": "はいざら",
+    "romaji": "haizara",
+    "meanings": [
+      "ashtray"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "c428d02d43",
+    "word": "入る",
+    "reading": "はいる",
+    "romaji": "hairu",
+    "meanings": [
+      "to enter",
+      "to contain"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "645e1e3b4d",
+    "word": "葉書",
+    "reading": "はがき",
+    "romaji": "hagaki",
+    "meanings": [
+      "postcard"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4729cc56f4",
+    "word": "はく",
+    "reading": "はく",
+    "romaji": "haku",
+    "meanings": [
+      "to wear",
+      "to put on trousers"
+    ],
+    "pos": [
+      "v5k",
+      "vt"
+    ],
+    "other_forms": [
+      "履く"
+    ]
+  },
+  {
+    "id": "658b912df8",
+    "word": "箱",
+    "reading": "はこ",
+    "romaji": "hako",
+    "meanings": [
+      "box"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7ce7f7d305",
+    "word": "はし",
+    "reading": "はし",
+    "romaji": "hashi",
+    "meanings": [
+      "chopsticks"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "箸"
+    ]
+  },
+  {
+    "id": "8f663254b0",
+    "word": "橋",
+    "reading": "はし",
+    "romaji": "hashi",
+    "meanings": [
+      "bridge"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8fea1e3f3c",
+    "word": "始まる",
+    "reading": "はじまる",
+    "romaji": "hajimaru",
+    "meanings": [
+      "to begin"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "e5b36d7b24",
+    "word": "初め",
+    "reading": "はじめ",
+    "romaji": "hajime",
+    "meanings": [
+      "beginning"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "3f18999e09",
+    "word": "初めて",
+    "reading": "はじめて",
+    "romaji": "hajimete",
+    "meanings": [
+      "for the first time"
+    ],
+    "pos": [
+      "adv",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "a2c1e54c17",
+    "word": "はじめまして",
+    "reading": "はじめまして",
+    "romaji": "hajimemashite",
+    "meanings": [
+      "How do you do?",
+      "I am glad to meet you"
+    ],
+    "pos": [
+      "exp"
+    ],
+    "other_forms": [
+      "始めまして"
+    ]
+  },
+  {
+    "id": "244e138920",
+    "word": "走る",
+    "reading": "はしる",
+    "romaji": "hashiru",
+    "meanings": [
+      "to run"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "bd7df6c7a2",
+    "word": "バス",
+    "reading": "バス",
+    "romaji": "basu",
+    "meanings": [
+      "bus"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4385616659",
+    "word": "バター",
+    "reading": "バター",
+    "romaji": "bataa",
+    "meanings": [
+      "butter"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "c65a346458",
+    "word": "二十歳",
+    "reading": "はたち",
+    "romaji": "hatachi",
+    "meanings": [
+      "20 years old",
+      "20th year"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "二十"
+    ]
+  },
+  {
+    "id": "9ea671262d",
+    "word": "働く",
+    "reading": "はたらく",
+    "romaji": "hataraku",
+    "meanings": [
+      "to work"
+    ],
+    "pos": [
+      "v5k",
+      "vi"
+    ]
+  },
+  {
+    "id": "6eeff514e0",
+    "word": "八",
+    "reading": "はち",
+    "romaji": "hachi",
+    "meanings": [
+      "eight"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "153de06669",
+    "word": "二十日",
+    "reading": "はつか",
+    "romaji": "hatsuka",
+    "meanings": [
+      "twenty days",
+      "twentieth"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "6485c3c2a7",
+    "word": "花",
+    "reading": "はな",
+    "romaji": "hana",
+    "meanings": [
+      "flower"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8b5843f7fb",
+    "word": "鼻",
+    "reading": "はな",
+    "romaji": "hana",
+    "meanings": [
+      "nose"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1ed0362cc3",
+    "word": "話",
+    "reading": "はなし",
+    "romaji": "hanashi",
+    "meanings": [
+      "talk",
+      "story"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "9d5bde24ec",
+    "word": "話す",
+    "reading": "はなす",
+    "romaji": "hanasu",
+    "meanings": [
+      "to speak"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "4db42e0181",
+    "word": "早い",
+    "reading": "はやい",
+    "romaji": "hayai",
+    "meanings": [
+      "early"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "406d15f6e9",
+    "word": "速い",
+    "reading": "はやい",
+    "romaji": "hayai",
+    "meanings": [
+      "quick"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "f16244c585",
+    "word": "春",
+    "reading": "はる",
+    "romaji": "haru",
+    "meanings": [
+      "spring"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "f47c4aee42",
+    "word": "貼る",
+    "reading": "はる",
+    "romaji": "haru",
+    "meanings": [
+      "to stick"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ]
+  },
+  {
+    "id": "9edf8548bb",
+    "word": "晴れ",
+    "reading": "はれ",
+    "romaji": "hare",
+    "meanings": [
+      "clear weather"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "3be88666ba",
+    "word": "晴れる",
+    "reading": "はれる",
+    "romaji": "hareru",
+    "meanings": [
+      "to be sunny"
+    ],
+    "pos": [
+      "v1",
+      "vi"
+    ]
+  },
+  {
+    "id": "9cd7c780c3",
+    "word": "半",
+    "reading": "はん",
+    "romaji": "han",
+    "meanings": [
+      "half"
+    ],
+    "pos": [
+      "n-pref",
+      "n"
+    ]
+  },
+  {
+    "id": "532c73de5d",
+    "word": "晩",
+    "reading": "ばん",
+    "romaji": "ban",
+    "meanings": [
+      "evening"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "098e9e7e67",
+    "word": "パン",
+    "reading": "パン",
+    "romaji": "pan",
+    "meanings": [
+      "bread"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ee3206bb3f",
+    "word": "ハンカチ",
+    "reading": "ハンカチ",
+    "romaji": "hankachi",
+    "meanings": [
+      "handkerchief"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "67775e3b25",
+    "word": "番号",
+    "reading": "ばんごう",
+    "romaji": "bangou",
+    "meanings": [
+      "number"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "246b5ae84d",
+    "word": "晩御飯",
+    "reading": "ばんごはん",
+    "romaji": "bangohan",
+    "meanings": [
+      "evening meal"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "a1cda8cb11",
+    "word": "半分",
+    "reading": "はんぶん",
+    "romaji": "hanbun",
+    "meanings": [
+      "half minute"
+    ],
+    "pos": [
+      "adv",
+      "n"
+    ]
+  },
+  {
+    "id": "0a38c65004",
+    "word": "東",
+    "reading": "ひがし",
+    "romaji": "higashi",
+    "meanings": [
+      "east"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5b84039234",
+    "word": "引く",
+    "reading": "ひく",
+    "romaji": "hiku",
+    "meanings": [
+      "to pull"
+    ],
+    "pos": [
+      "v5k",
+      "vt"
+    ]
+  },
+  {
+    "id": "23911a0718",
+    "word": "弾く",
+    "reading": "ひく",
+    "romaji": "hiku",
+    "meanings": [
+      "to play an instrument with strings",
+      "including piano"
+    ],
+    "pos": [
+      "v5k",
+      "vt"
+    ]
+  },
+  {
+    "id": "e25cf6ed2f",
+    "word": "低い",
+    "reading": "ひくい",
+    "romaji": "hikui",
+    "meanings": [
+      "short",
+      "low"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "a81612169c",
+    "word": "飛行機",
+    "reading": "ひこうき",
+    "romaji": "hikouki",
+    "meanings": [
+      "aeroplane"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ec5bd86b72",
+    "word": "左",
+    "reading": "ひだり",
+    "romaji": "hidari",
+    "meanings": [
+      "left hand side"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "d91ee7a9ed",
+    "word": "人",
+    "reading": "ひと",
+    "romaji": "hito",
+    "meanings": [
+      "person"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "537f8af3d6",
+    "word": "一つ",
+    "reading": "ひとつ",
+    "romaji": "hitotsu",
+    "meanings": [
+      "one"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "3554fb81b8",
+    "word": "一月",
+    "reading": "ひとつき",
+    "romaji": "hitotsuki",
+    "meanings": [
+      "one month"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3fb1b70809",
+    "word": "一人",
+    "reading": "ひとり",
+    "romaji": "hitori",
+    "meanings": [
+      "one person"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7a9ce8e2df",
+    "word": "暇",
+    "reading": "ひま",
+    "romaji": "hima",
+    "meanings": [
+      "free time"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "13696bc9b5",
+    "word": "百",
+    "reading": "ひゃく",
+    "romaji": "hyaku",
+    "meanings": [
+      "hundred"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "734d275fd9",
+    "word": "病院",
+    "reading": "びょういん",
+    "romaji": "byouin",
+    "meanings": [
+      "hospital"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "c551bc3f7c",
+    "word": "病気",
+    "reading": "びょうき",
+    "romaji": "byouki",
+    "meanings": [
+      "illness"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5d7a8d133b",
+    "word": "昼",
+    "reading": "ひる",
+    "romaji": "hiru",
+    "meanings": [
+      "noon",
+      "daytime"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0b492c3209",
+    "word": "昼御飯",
+    "reading": "ひるごはん",
+    "romaji": "hirugohan",
+    "meanings": [
+      "midday meal"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "230d5c7343",
+    "word": "広い",
+    "reading": "ひろい",
+    "romaji": "hiroi",
+    "meanings": [
+      "spacious",
+      "wide"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "ef9babb012",
+    "word": "フィルム",
+    "reading": "フィルム",
+    "romaji": "firumu",
+    "meanings": [
+      "roll of film"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d156402900",
+    "word": "封筒",
+    "reading": "ふうとう",
+    "romaji": "fuutou",
+    "meanings": [
+      "envelope"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "55c1439239",
+    "word": "プール",
+    "reading": "プール",
+    "romaji": "puuru",
+    "meanings": [
+      "swimming pool"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "71e2aefb9d",
+    "word": "フォーク",
+    "reading": "フォーク",
+    "romaji": "fooku",
+    "meanings": [
+      "fork"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "15f4136421",
+    "word": "吹く",
+    "reading": "ふく",
+    "romaji": "fuku",
+    "meanings": [
+      "to blow"
+    ],
+    "pos": [
+      "v5k",
+      "vi"
+    ]
+  },
+  {
+    "id": "68571540e1",
+    "word": "服",
+    "reading": "ふく",
+    "romaji": "fuku",
+    "meanings": [
+      "clothes"
+    ],
+    "pos": [
+      "n",
+      "n-suf"
+    ]
+  },
+  {
+    "id": "0c1dbd4838",
+    "word": "二つ",
+    "reading": "ふたつ",
+    "romaji": "futatsu",
+    "meanings": [
+      "two"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "c518fb9116",
+    "word": "豚肉",
+    "reading": "ぶたにく",
+    "romaji": "butaniku",
+    "meanings": [
+      "pork"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "94c2076821",
+    "word": "二人",
+    "reading": "ふたり",
+    "romaji": "futari",
+    "meanings": [
+      "two people"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "750786cc55",
+    "word": "二日",
+    "reading": "ふつか",
+    "romaji": "futsuka",
+    "meanings": [
+      "two days",
+      "second day of the month"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4162724f9a",
+    "word": "太い",
+    "reading": "ふとい",
+    "romaji": "futoi",
+    "meanings": [
+      "fat"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "eb9acca7ba",
+    "word": "冬",
+    "reading": "ふゆ",
+    "romaji": "fuyu",
+    "meanings": [
+      "winter"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "5791e248f1",
+    "word": "降る",
+    "reading": "ふる",
+    "romaji": "furu",
+    "meanings": [
+      "to fall (e.g. rain or snow)"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "aa60dd4a11",
+    "word": "古い",
+    "reading": "ふるい",
+    "romaji": "furui",
+    "meanings": [
+      "old (not used for people)"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "34784ed6ca",
+    "word": "ふろ",
+    "reading": "ふろ",
+    "romaji": "furo",
+    "meanings": [
+      "bath"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "風呂"
+    ]
+  },
+  {
+    "id": "79ddbb2b98",
+    "word": "文章",
+    "reading": "ぶんしょう",
+    "romaji": "bunshou",
+    "meanings": [
+      "sentence",
+      "text"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f8fc73bd75",
+    "word": "ページ",
+    "reading": "ページ",
+    "romaji": "peeji",
+    "meanings": [
+      "page"
+    ],
+    "pos": [
+      "n",
+      "ctr"
+    ]
+  },
+  {
+    "id": "619dae70e9",
+    "word": "下手",
+    "reading": "へた",
+    "romaji": "heta",
+    "meanings": [
+      "unskillful"
+    ],
+    "pos": [
+      "adj-na",
+      "n"
+    ]
+  },
+  {
+    "id": "91cf4ea2fd",
+    "word": "ベッド",
+    "reading": "ベッド",
+    "romaji": "beddo",
+    "meanings": [
+      "bed"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "db38ebd955",
+    "word": "ペット",
+    "reading": "ペット",
+    "romaji": "petto",
+    "meanings": [
+      "pet"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "e78074927c",
+    "word": "部屋",
+    "reading": "へや",
+    "romaji": "heya",
+    "meanings": [
+      "room"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "71c372d7b2",
+    "word": "辺",
+    "reading": "へん",
+    "romaji": "hen",
+    "meanings": [
+      "area"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "dd1183b005",
+    "word": "ペン",
+    "reading": "ペン",
+    "romaji": "pen",
+    "meanings": [
+      "pen"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "ぺん"
+    ]
+  },
+  {
+    "id": "65783b95dd",
+    "word": "勉強",
+    "reading": "べんきょう",
+    "romaji": "benkyou",
+    "meanings": [
+      "to study"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "84887dde48",
+    "word": "便利",
+    "reading": "べんり",
+    "romaji": "benri",
+    "meanings": [
+      "useful",
+      "convenient"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "cfc75623ae",
+    "word": "帽子",
+    "reading": "ぼうし",
+    "romaji": "boushi",
+    "meanings": [
+      "hat"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "785a997045",
+    "word": "ボールペン",
+    "reading": "ボールペン",
+    "romaji": "boorupen",
+    "meanings": [
+      "ball-point pen"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f71c69492e",
+    "word": "ほか",
+    "reading": "ほか",
+    "romaji": "hoka",
+    "meanings": [
+      "other",
+      "the rest"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ],
+    "other_forms": [
+      "外"
+    ]
+  },
+  {
+    "id": "ab9f2792c4",
+    "word": "ポケット",
+    "reading": "ポケット",
+    "romaji": "poketto",
+    "meanings": [
+      "pocket"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "418493d941",
+    "word": "欲しい",
+    "reading": "ほしい",
+    "romaji": "hoshii",
+    "meanings": [
+      "want"
+    ],
+    "pos": [
+      "adj-i",
+      "aux-adj"
+    ]
+  },
+  {
+    "id": "2dbe65ee1d",
+    "word": "ポスト",
+    "reading": "ポスト",
+    "romaji": "posuto",
+    "meanings": [
+      "post"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "785adc4f9d",
+    "word": "細い",
+    "reading": "ほそい",
+    "romaji": "hosoi",
+    "meanings": [
+      "thin"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "04ab635f4b",
+    "word": "ボタン",
+    "reading": "ボタン",
+    "romaji": "botan",
+    "meanings": [
+      "button"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "23ec5a0b3d",
+    "word": "ホテル",
+    "reading": "ホテル",
+    "romaji": "hoteru",
+    "meanings": [
+      "hotel"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0e8f798dbf",
+    "word": "本",
+    "reading": "ほん",
+    "romaji": "hon",
+    "meanings": [
+      "book"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3839786bac",
+    "word": "本棚",
+    "reading": "ほんだな",
+    "romaji": "hondana",
+    "meanings": [
+      "bookshelves"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "849baaf2c3",
+    "word": "ほんとう",
+    "reading": "ほんとう",
+    "romaji": "hontou",
+    "meanings": [
+      "truth"
+    ],
+    "pos": [
+      "n",
+      "adj-no",
+      "adj-na"
+    ],
+    "other_forms": [
+      "本当"
+    ]
+  },
+  {
+    "id": "a59ba12bc5",
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "romaji": "maiasa",
+    "meanings": [
+      "every morning"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "771fbe6b4d",
+    "word": "毎月",
+    "reading": "まいげつ",
+    "romaji": "maigetsu",
+    "meanings": [
+      "every month"
+    ],
+    "pos": [
+      "adv",
+      "n"
+    ],
+    "other_readings": [
+      "まいつき"
+    ]
+  },
+  {
+    "id": "fd1c93832f",
+    "word": "毎週",
+    "reading": "まいしゅう",
+    "romaji": "maishuu",
+    "meanings": [
+      "every week"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "039a696225",
+    "word": "毎日",
+    "reading": "まいにち",
+    "romaji": "mainichi",
+    "meanings": [
+      "every day"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "83700909d4",
+    "word": "毎年",
+    "reading": "まいねん",
+    "romaji": "mainen",
+    "meanings": [
+      "every year"
+    ],
+    "pos": [
+      "adv",
+      "n"
+    ],
+    "other_readings": [
+      "まいとし"
+    ]
+  },
+  {
+    "id": "2584943533",
+    "word": "毎晩",
+    "reading": "まいばん",
+    "romaji": "maiban",
+    "meanings": [
+      "every night"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "319e218950",
+    "word": "前",
+    "reading": "まえ",
+    "romaji": "mae",
+    "meanings": [
+      "before"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ae3e0a705f",
+    "word": "曲る",
+    "reading": "まがる",
+    "romaji": "magaru",
+    "meanings": [
+      "to turn",
+      "to bend"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "other_forms": [
+      "曲がる"
+    ]
+  },
+  {
+    "id": "b19034ded1",
+    "word": "まずい",
+    "reading": "まずい",
+    "romaji": "mazui",
+    "meanings": [
+      "unpleasant"
+    ],
+    "pos": [
+      "adj-i"
+    ],
+    "other_forms": [
+      "不味い"
+    ]
+  },
+  {
+    "id": "162e00c6ef",
+    "word": "また",
+    "reading": "また",
+    "romaji": "mata",
+    "meanings": [
+      "again",
+      "and"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "又"
+    ]
+  },
+  {
+    "id": "6a7163f5f7",
+    "word": "まだ",
+    "reading": "まだ",
+    "romaji": "mada",
+    "meanings": [
+      "yet",
+      "still"
+    ],
+    "pos": [
+      "adv"
+    ],
+    "other_forms": [
+      "未だ"
+    ]
+  },
+  {
+    "id": "4d76d06d84",
+    "word": "町",
+    "reading": "まち",
+    "romaji": "machi",
+    "meanings": [
+      "town",
+      "city"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "6a39701228",
+    "word": "待つ",
+    "reading": "まつ",
+    "romaji": "matsu",
+    "meanings": [
+      "to wait"
+    ],
+    "pos": [
+      "v5t",
+      "vt",
+      "vi"
+    ]
+  },
+  {
+    "id": "ede9ab2f7f",
+    "word": "まっすぐ",
+    "reading": "まっすぐ",
+    "romaji": "massugu",
+    "meanings": [
+      "straight ahead",
+      "direct"
+    ],
+    "pos": [
+      "adj-na",
+      "adv",
+      "n"
+    ],
+    "other_forms": [
+      "真っ直ぐ"
+    ]
+  },
+  {
+    "id": "27f9d40392",
+    "word": "マッチ",
+    "reading": "マッチ",
+    "romaji": "matchi",
+    "meanings": [
+      "match"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7734194821",
+    "word": "窓",
+    "reading": "まど",
+    "romaji": "mado",
+    "meanings": [
+      "window"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ab36109960",
+    "word": "丸い",
+    "reading": "まるい",
+    "romaji": "marui",
+    "meanings": [
+      "round",
+      "circular"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "a0ff0f67c8",
+    "word": "万",
+    "reading": "まん",
+    "romaji": "man",
+    "meanings": [
+      "ten thousand"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "6318b0423a",
+    "word": "万年筆",
+    "reading": "まんねんひつ",
+    "romaji": "mannenhitsu",
+    "meanings": [
+      "fountain pen"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "7309a238e8",
+    "word": "磨く",
+    "reading": "みがく",
+    "romaji": "migaku",
+    "meanings": [
+      "to brush teeth",
+      "to polish"
+    ],
+    "pos": [
+      "v5k",
+      "vt"
+    ]
+  },
+  {
+    "id": "f1046f3190",
+    "word": "右",
+    "reading": "みぎ",
+    "romaji": "migi",
+    "meanings": [
+      "right side"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "8568eded6e",
+    "word": "短い",
+    "reading": "みじかい",
+    "romaji": "mijikai",
+    "meanings": [
+      "short"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "69a792520f",
+    "word": "水",
+    "reading": "みず",
+    "romaji": "mizu",
+    "meanings": [
+      "water"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0c8a588e53",
+    "word": "店",
+    "reading": "みせ",
+    "romaji": "mise",
+    "meanings": [
+      "shop"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "db35a99e28",
+    "word": "見せる",
+    "reading": "みせる",
+    "romaji": "miseru",
+    "meanings": [
+      "to show"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "dc29195f18",
+    "word": "道",
+    "reading": "みち",
+    "romaji": "michi",
+    "meanings": [
+      "street"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1713d0bbe8",
+    "word": "三日",
+    "reading": "みっか",
+    "romaji": "mikka",
+    "meanings": [
+      "three days",
+      "third day of the month"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "b36b221d33",
+    "word": "三つ",
+    "reading": "みっつ",
+    "romaji": "mittsu",
+    "meanings": [
+      "three"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "85e4ba2f28",
+    "word": "緑",
+    "reading": "みどり",
+    "romaji": "midori",
+    "meanings": [
+      "green"
+    ],
+    "pos": [
+      "n",
+      "adj-no"
+    ]
+  },
+  {
+    "id": "d2b9c47656",
+    "word": "皆さん",
+    "reading": "みなさん",
+    "romaji": "minasan",
+    "meanings": [
+      "everyone"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "84e465b526",
+    "word": "南",
+    "reading": "みなみ",
+    "romaji": "minami",
+    "meanings": [
+      "south"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "e8cdf8b85a",
+    "word": "耳",
+    "reading": "みみ",
+    "romaji": "mimi",
+    "meanings": [
+      "ear"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "85b37b6884",
+    "word": "見る",
+    "reading": "みる",
+    "romaji": "miru",
+    "meanings": [
+      "to see",
+      "to watch"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ],
+    "other_forms": [
+      "観る"
+    ]
+  },
+  {
+    "id": "2676514561",
+    "word": "みんな",
+    "reading": "みんな",
+    "romaji": "minna",
+    "meanings": [
+      "everyone"
+    ],
+    "pos": [
+      "n",
+      "pn",
+      "adv"
+    ],
+    "other_forms": [
+      "皆"
+    ]
+  },
+  {
+    "id": "bf44ddad08",
+    "word": "六日",
+    "reading": "むいか",
+    "romaji": "muika",
+    "meanings": [
+      "six days",
+      "sixth day of the month"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8e862f05f0",
+    "word": "向こう",
+    "reading": "むこう",
+    "romaji": "mukou",
+    "meanings": [
+      "over there"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0a3894175f",
+    "word": "難しい",
+    "reading": "むずかしい",
+    "romaji": "muzukashii",
+    "meanings": [
+      "difficult"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "7ecc2c4bfc",
+    "word": "六つ",
+    "reading": "むっつ",
+    "romaji": "muttsu",
+    "meanings": [
+      "six"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "5028971b39",
+    "word": "村",
+    "reading": "むら",
+    "romaji": "mura",
+    "meanings": [
+      "village"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ae534d4ca8",
+    "word": "目",
+    "reading": "め",
+    "romaji": "me",
+    "meanings": [
+      "eye"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "eb5450490b",
+    "word": "メートル",
+    "reading": "メートル",
+    "romaji": "meetoru",
+    "meanings": [
+      "metre"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "72eb77e07a",
+    "word": "眼鏡",
+    "reading": "めがね",
+    "romaji": "megane",
+    "meanings": [
+      "glasses"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "c5b7ad76fd",
+    "word": "もう",
+    "reading": "もう",
+    "romaji": "mou",
+    "meanings": [
+      "already"
+    ],
+    "pos": [
+      "adv"
+    ]
+  },
+  {
+    "id": "3ae16ad93a",
+    "word": "もう一度",
+    "reading": "もういちど",
+    "romaji": "mouichido",
+    "meanings": [
+      "again"
+    ],
+    "pos": [
+      "exp",
+      "adv"
+    ]
+  },
+  {
+    "id": "d10bb92f3e",
+    "word": "木曜日",
+    "reading": "もくようび",
+    "romaji": "mokuyoubi",
+    "meanings": [
+      "Thursday"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "16fda19d79",
+    "word": "持つ",
+    "reading": "もつ",
+    "romaji": "motsu",
+    "meanings": [
+      "to hold"
+    ],
+    "pos": [
+      "v5t",
+      "vt"
+    ]
+  },
+  {
+    "id": "a8f5f4c59e",
+    "word": "もっと",
+    "reading": "もっと",
+    "romaji": "motto",
+    "meanings": [
+      "more"
+    ],
+    "pos": [
+      "adv"
+    ]
+  },
+  {
+    "id": "782272bfda",
+    "word": "物",
+    "reading": "もの",
+    "romaji": "mono",
+    "meanings": [
+      "thing"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "5b92758003",
+    "word": "門",
+    "reading": "もん",
+    "romaji": "mon",
+    "meanings": [
+      "gate"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "4f0f6b6ae7",
+    "word": "問題",
+    "reading": "もんだい",
+    "romaji": "mondai",
+    "meanings": [
+      "problem"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8d29f60b23",
+    "word": "八百屋",
+    "reading": "やおや",
+    "romaji": "yaoya",
+    "meanings": [
+      "greengrocer"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "936289666e",
+    "word": "野菜",
+    "reading": "やさい",
+    "romaji": "yasai",
+    "meanings": [
+      "vegetable"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ead1ae2736",
+    "word": "易しい",
+    "reading": "やさしい",
+    "romaji": "yasashii",
+    "meanings": [
+      "easy",
+      "simple"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "33b86212ca",
+    "word": "安い",
+    "reading": "やすい",
+    "romaji": "yasui",
+    "meanings": [
+      "cheap"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "d4a1d27d3b",
+    "word": "休み",
+    "reading": "やすみ",
+    "romaji": "yasumi",
+    "meanings": [
+      "rest",
+      "holiday"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "3e3efcb45f",
+    "word": "休む",
+    "reading": "やすむ",
+    "romaji": "yasumu",
+    "meanings": [
+      "to rest"
+    ],
+    "pos": [
+      "v5m",
+      "vi"
+    ]
+  },
+  {
+    "id": "62c4216674",
+    "word": "八つ",
+    "reading": "やっつ",
+    "romaji": "yattsu",
+    "meanings": [
+      "eight"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "e8a5cbdf0a",
+    "word": "山",
+    "reading": "やま",
+    "romaji": "yama",
+    "meanings": [
+      "mountain"
+    ],
+    "pos": [
+      "n",
+      "ctr"
+    ]
+  },
+  {
+    "id": "f81d503d6f",
+    "word": "やる",
+    "reading": "やる",
+    "romaji": "yaru",
+    "meanings": [
+      "to do"
+    ],
+    "pos": [
+      "v5r",
+      "vt"
+    ],
+    "other_forms": [
+      "遣る"
+    ]
+  },
+  {
+    "id": "285b008622",
+    "word": "夕方",
+    "reading": "ゆうがた",
+    "romaji": "yuugata",
+    "meanings": [
+      "evening"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "ae2b9f6d7e",
+    "word": "夕飯",
+    "reading": "ゆうはん",
+    "romaji": "yuuhan",
+    "meanings": [
+      "dinner"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "8b86921749",
+    "word": "郵便局",
+    "reading": "ゆうびんきょく",
+    "romaji": "yuubinkyoku",
+    "meanings": [
+      "post office"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "39fff8fc4b",
+    "word": "昨夜",
+    "reading": "ゆうべ",
+    "romaji": "yuube",
+    "meanings": [
+      "last night"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "50b217ed0b",
+    "word": "有名",
+    "reading": "ゆうめい",
+    "romaji": "yuumei",
+    "meanings": [
+      "famous"
+    ],
+    "pos": [
+      "adj-na"
+    ]
+  },
+  {
+    "id": "78c044b951",
+    "word": "雪",
+    "reading": "ゆき",
+    "romaji": "yuki",
+    "meanings": [
+      "snow"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d980cb1531",
+    "word": "ゆっくりと",
+    "reading": "ゆっくりと",
+    "romaji": "yukkurito",
+    "meanings": [
+      "slowly"
+    ],
+    "pos": [
+      "adv",
+      "adv-to",
+      "vs"
+    ]
+  },
+  {
+    "id": "4f8e83945d",
+    "word": "八日",
+    "reading": "ようか",
+    "romaji": "youka",
+    "meanings": [
+      "eight days",
+      "eighth day of the month"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1907b6fc38",
+    "word": "洋服",
+    "reading": "ようふく",
+    "romaji": "youfuku",
+    "meanings": [
+      "western-style clothes"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "19db29fbbb",
+    "word": "よく",
+    "reading": "よく",
+    "romaji": "yoku",
+    "meanings": [
+      "often",
+      "well"
+    ],
+    "pos": [
+      "adv"
+    ]
+  },
+  {
+    "id": "4cb7c969c4",
+    "word": "横",
+    "reading": "よこ",
+    "romaji": "yoko",
+    "meanings": [
+      "beside",
+      "side",
+      "width"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "222ae96df7",
+    "word": "四日",
+    "reading": "よっか",
+    "romaji": "yokka",
+    "meanings": [
+      "four days",
+      "fouth day of the month"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "1000ee441a",
+    "word": "四つ",
+    "reading": "よっつ",
+    "romaji": "yottsu",
+    "meanings": [
+      "four"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "76f05a0739",
+    "word": "呼ぶ",
+    "reading": "よぶ",
+    "romaji": "yobu",
+    "meanings": [
+      "to call out",
+      "to invite"
+    ],
+    "pos": [
+      "v5b",
+      "vt"
+    ]
+  },
+  {
+    "id": "eb7e675902",
+    "word": "読む",
+    "reading": "よむ",
+    "romaji": "yomu",
+    "meanings": [
+      "to read"
+    ],
+    "pos": [
+      "v5m",
+      "vt"
+    ]
+  },
+  {
+    "id": "6c214111ea",
+    "word": "より",
+    "reading": "より",
+    "romaji": "yori",
+    "meanings": [
+      "than",
+      "(used for comparison)"
+    ],
+    "pos": [
+      "prt"
+    ]
+  },
+  {
+    "id": "1a0aec6793",
+    "word": "夜",
+    "reading": "よる",
+    "romaji": "yoru",
+    "meanings": [
+      "evening",
+      "night"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "83da293775",
+    "word": "弱い",
+    "reading": "よわい",
+    "romaji": "yowai",
+    "meanings": [
+      "weak"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "61fd50f12e",
+    "word": "来月",
+    "reading": "らいげつ",
+    "romaji": "raigetsu",
+    "meanings": [
+      "next month"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "7a4ef637be",
+    "word": "来週",
+    "reading": "らいしゅう",
+    "romaji": "raishuu",
+    "meanings": [
+      "next week"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "c68f2caa2f",
+    "word": "来年",
+    "reading": "らいねん",
+    "romaji": "rainen",
+    "meanings": [
+      "next year"
+    ],
+    "pos": [
+      "n",
+      "adv"
+    ]
+  },
+  {
+    "id": "670f2dd0dc",
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "romaji": "rajio",
+    "meanings": [
+      "radio"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "924572e50c",
+    "word": "ラジカセ",
+    "reading": "ラジカセ",
+    "romaji": "rajikase",
+    "meanings": [
+      "radio cassette player"
+    ],
+    "pos": [
+      "n"
+    ],
+    "other_forms": [
+      "ラジオカセット"
+    ]
+  },
+  {
+    "id": "a45af4ed89",
+    "word": "りっぱ",
+    "reading": "りっぱ",
+    "romaji": "rippa",
+    "meanings": [
+      "splendid"
+    ],
+    "pos": [
+      "adj-na"
+    ],
+    "other_forms": [
+      "立派"
+    ]
+  },
+  {
+    "id": "dc7d39c7af",
+    "word": "留学生",
+    "reading": "りゅうがくせい",
+    "romaji": "ryuugakusei",
+    "meanings": [
+      "overseas student"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0139a208fe",
+    "word": "両親",
+    "reading": "りょうしん",
+    "romaji": "ryoushin",
+    "meanings": [
+      "both parents"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "ee85169acd",
+    "word": "料理",
+    "reading": "りょうり",
+    "romaji": "ryouri",
+    "meanings": [
+      "cuisine"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "2ba96bef9a",
+    "word": "旅行",
+    "reading": "りょこう",
+    "romaji": "ryokou",
+    "meanings": [
+      "travel"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vi"
+    ]
+  },
+  {
+    "id": "92b3bb727e",
+    "word": "零",
+    "reading": "れい",
+    "romaji": "rei",
+    "meanings": [
+      "zero"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f7a15687a1",
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "romaji": "reizouko",
+    "meanings": [
+      "refrigerator"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "0455201fe6",
+    "word": "レコード",
+    "reading": "レコード",
+    "romaji": "rekoodo",
+    "meanings": [
+      "record"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "31893e4378",
+    "word": "レストラン",
+    "reading": "レストラン",
+    "romaji": "resutoran",
+    "meanings": [
+      "restaurant"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "d23f06249a",
+    "word": "練習",
+    "reading": "れんしゅう",
+    "romaji": "renshuu",
+    "meanings": [
+      "to practice"
+    ],
+    "pos": [
+      "n",
+      "vs",
+      "vt"
+    ]
+  },
+  {
+    "id": "5fc0f979e6",
+    "word": "廊下",
+    "reading": "ろうか",
+    "romaji": "rouka",
+    "meanings": [
+      "corridor"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "f9ccc7bfdf",
+    "word": "六",
+    "reading": "ろく",
+    "romaji": "roku",
+    "meanings": [
+      "six"
+    ],
+    "pos": [
+      "num"
+    ]
+  },
+  {
+    "id": "38249a2dd2",
+    "word": "ワイシャツ",
+    "reading": "ワイシャツ",
+    "romaji": "waishatsu",
+    "meanings": [
+      "business shirt"
+    ],
+    "pos": [
+      "n"
+    ]
+  },
+  {
+    "id": "640761cb8b",
+    "word": "若い",
+    "reading": "わかい",
+    "romaji": "wakai",
+    "meanings": [
+      "young"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  },
+  {
+    "id": "ecee43eb04",
+    "word": "分かる",
+    "reading": "わかる",
+    "romaji": "wakaru",
+    "meanings": [
+      "to be understood"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ],
+    "other_forms": [
+      "分る"
+    ]
+  },
+  {
+    "id": "0ca0de9dea",
+    "word": "忘れる",
+    "reading": "わすれる",
+    "romaji": "wasureru",
+    "meanings": [
+      "to forget"
+    ],
+    "pos": [
+      "v1",
+      "vt"
+    ]
+  },
+  {
+    "id": "d5c2e69813",
+    "word": "私",
+    "reading": "わたくし",
+    "romaji": "watakushi",
+    "meanings": [
+      "(humble) I",
+      "myself"
+    ],
+    "pos": [
+      "pn"
+    ]
+  },
+  {
+    "id": "b1d440d4e1",
+    "word": "渡す",
+    "reading": "わたす",
+    "romaji": "watasu",
+    "meanings": [
+      "to hand over"
+    ],
+    "pos": [
+      "v5s",
+      "vt"
+    ]
+  },
+  {
+    "id": "78255b9860",
+    "word": "渡る",
+    "reading": "わたる",
+    "romaji": "wataru",
+    "meanings": [
+      "to go across"
+    ],
+    "pos": [
+      "v5r",
+      "vi"
+    ]
+  },
+  {
+    "id": "13b6dbec03",
+    "word": "悪い",
+    "reading": "わるい",
+    "romaji": "warui",
+    "meanings": [
+      "bad"
+    ],
+    "pos": [
+      "adj-i"
+    ]
+  }
+]
