@@ -67,12 +67,12 @@ function app(savedValue, storageDisabled = false) {
 test('N4 has 25 populated lessons, Vietnamese examples, and stable unique card IDs', () => {
   const a = app();
   a.level('N4');
-  for (const [mode, count] of [['vocab',250], ['grammar',75], ['common',60], ['kanji',166]]) {
+  for (const [mode, count] of [['vocab',723], ['grammar',75], ['common',60], ['kanji',207]]) {
     a.mode(mode);
     assert.equal(a.run('activeData().length'), count);
     assert.equal(a.run('new Set(activeData().map(idOf)).size'), count);
     if (['vocab','grammar'].includes(mode)) {
-      assert.deepEqual(a.json('[...new Set(activeData().map(c=>c.lesson))]'), Array.from({length:25},(_,i)=>i+26));
+      assert.deepEqual(a.json('[...new Set(activeData().filter(c=>typeof c.lesson==="number").map(c=>c.lesson))]'), Array.from({length:25},(_,i)=>i+26));
       assert.ok(a.run('activeData().every(c => c.meaning && c.example && c.translation)'));
       for (let lesson = 26; lesson <= 50; lesson++) {
         a.run(`$('lesson').onchange({target:{value:'${lesson}'}})`);
@@ -86,8 +86,8 @@ test('Kanji have readings, meanings, compounds containing the character, and tra
   const a = app();
   const rows = a.json('KANJI_DATA');
   assert.equal(rows.filter(c=>c.level==='N5').length,103);
-  assert.equal(rows.filter(c=>c.level==='N4').length,166);
-  assert.equal(new Set(rows.map(c=>c.level+'|'+c.character)).size,269);
+  assert.equal(rows.filter(c=>c.level==='N4').length,207);
+  assert.equal(new Set(rows.map(c=>c.level+'|'+c.character)).size,310);
   const expectedN5 = '一二九七人入八十三上下口大女山川土千子小中五六円天手日月木水火出右四左本白目立万今分午友少父北半古外母休先名年気百耳男花見足車会多毎行西何来社言学空金雨安国店東長前南後食校時高週魚買道間話電飲聞語読生新駅書';
   assert.deepEqual(rows.filter(c=>c.level==='N5').map(c=>c.character).sort(),[...expectedN5].sort());
   for (const c of rows) {
@@ -113,7 +113,7 @@ test('Kanji have readings, meanings, compounds containing the character, and tra
       assert.ok(count>0 && count<=10);
       total+=count;
     }
-    assert.equal(total,level==='N5'?103:166);
+    assert.equal(total,level==='N5'?103:207);
   }
 });
 
@@ -199,7 +199,7 @@ test('switching levels cancels speech, restores filters and never mixes lesson r
   a.mode('kanji');a.level('N5');
   assert.equal(a.run('state.contentType'),'kanji');
   assert.equal(a.run('activeData().length'),103);
-  a.level('N4');assert.equal(a.run('activeData().length'),166);
+  a.level('N4');assert.equal(a.run('activeData().length'),207);
 });
 
 test('shuffle preserves the set, and learning/known filters respond to marking in both levels', () => {
@@ -280,4 +280,56 @@ test('search finds dictionary forms without adding a second polite-form flashcar
   assert.match(a.get('meaning').textContent,/xà phòng/);
   a.run(`$('search').oninput({target:{value:'半分'}})`);
   assert.match(a.get('meaning').textContent,/một nửa/);
+});
+
+test('N4 covers the entire reference with Vietnamese examples and stable legacy IDs', () => {
+  const a=app();a.level('N4');a.mode('vocab');
+  const reference=JSON.parse(fs.readFileSync(path.join(root,'data/n4-vocab-reference.json'),'utf8'));
+  assert.equal(reference.length,630);
+  assert.equal(a.run('N4_COMPLETE_VOCAB.length'),723);
+  assert.equal(a.run('N4_VOCAB_ADDITIONS.length'),473);
+  assert.equal(a.run('new Set(N4_COMPLETE_VOCAB.map(c=>c.id)).size'),723);
+  assert.equal(a.run('new Set(N4_COMPLETE_VOCAB.map(c=>c.kana+"|"+c.kanji)).size'),723);
+  assert.deepEqual(a.json('N4_COMPLETE_VOCAB.flatMap(c=>c.referenceIds).sort()'),reference.map(c=>c.id).sort());
+  assert.ok(a.run('N4_COMPLETE_VOCAB.every(c=>c.meaning && c.example && c.translation && c.kind==="vocab")'));
+  assert.ok(a.run('N4_VOCAB.every(c=>N4_COMPLETE_VOCAB.some(n=>n.legacyIds?.includes(c.id)))'));
+  for(const group of a.json('[...new Set(N4_VOCAB_ADDITIONS.map(c=>c.lesson))]')) {
+    a.run(`$('lesson').onchange({target:{value:${JSON.stringify(group)}}})`);
+    assert.ok(a.run('filtered().length')>0 && a.run('filtered().length')<=20);
+  }
+  assert.match(a.get('lesson').innerHTML,/Từ N4 bổ sung/);
+  assert.doesNotMatch(a.get('lesson').innerHTML,/Từ N5 bổ sung/);
+});
+
+test('N4 Kanji cover both reference lists and preserve every existing character', () => {
+  const a=app();a.level('N4');a.mode('kanji');
+  const reference=JSON.parse(fs.readFileSync(path.join(root,'data/n4-kanji-reference.json'),'utf8'));
+  assert.equal(reference.legacyLevel3.length,181);
+  assert.equal(reference.modernN4.length,169);
+  assert.equal(reference.preserved.length,166);
+  const expected=[...new Set([...reference.legacyLevel3,...reference.modernN4,...reference.preserved])].sort();
+  assert.deepEqual(a.json('activeData().map(c=>c.character).sort()'),expected);
+  for(const character of ['太','坊','凄','痩','洗']) {
+    assert.ok(a.run(`activeData().some(c=>c.character===${JSON.stringify(character)} && c.on.length && c.words.length)`));
+  }
+  assert.ok(a.run('activeData().every(c=>c.kind==="kanji" && !c.pendingExamples)'));
+});
+
+test('N4 old progress survives expansion and newly added words remain independent of Kanji', () => {
+  const first=app();
+  const legacyId=first.run('N4_VOCAB[0].id');
+  const a=app({version:2,level:'N4',levels:{N4:{known:{[legacyId]:1},contentType:'vocab',status:'known',lesson:'26'}}});
+  assert.equal(a.run('filtered().length'),1);
+  assert.equal(a.run('current().id'),legacyId);
+  a.run(`$('status').onchange({target:{value:'all'}})`);
+  a.run(`$('lesson').onchange({target:{value:'all'}})`);
+  a.run(`$('search').oninput({target:{value:'いらっしゃる'}})`);
+  assert.equal(a.run('filtered().length'),1);
+  assert.match(a.get('kana').textContent,/いらっしゃいます/);
+  a.run(`$('search').oninput({target:{value:'ガス'}})`);
+  assert.match(a.get('meaning').textContent,/khí ga/);
+  a.run('mark(true)');a.mode('kanji');
+  assert.equal(a.run('activeData().filter(isKnown).length'),0);
+  a.run('mark(true)');a.mode('vocab');
+  assert.equal(a.run('activeData().filter(isKnown).length'),2);
 });

@@ -1,6 +1,6 @@
-// Readings: NVL4826/kanji-data-hanviet @ 1ceaa5ffb6fe755d3f5a296d9cc3b4f24f0fe514 (MIT).
-// N5: all 103 pre-2010 JLPT level 4 characters. N4: existing jlpt_new=4 set retained.
-// Vietnamese glosses and examples: OriJLPT. See STUDY-DATA-SOURCES.md.
+// Readings: NVL4826/kanji-data-hanviet @ 1ceaa5ffb6fe755d3f5a296d9cc3b4f24f0fe514.
+// N4 scope includes old level 3 and OpenJLPT N4, retaining existing cards.
+// Extended dataset: CC BY-SA 4.0. See STUDY-DATA-SOURCES.md and upstream license notices.
 const KANJI_DATA = [
   {
     "character": "一",
@@ -8550,5 +8550,1293 @@ const KANJI_DATA = [
       }
     ],
     "kind": "kanji"
+  },
+  {
+    "id": "N4-kanji-太",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "太",
+    "on": [
+      "たい",
+      "た"
+    ],
+    "kun": [
+      "ふと.い",
+      "ふと.る"
+    ],
+    "hanViet": "thái",
+    "strokes": 4,
+    "lesson": 17,
+    "meaning": "to; dày; béo",
+    "words": [
+      {
+        "word": "太陽",
+        "reading": "たいよう",
+        "meaning": "mặt trời",
+        "example": "東から太陽が出ます。",
+        "translation": "Mặt trời mọc ở phía đông."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-引",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "引",
+    "on": [
+      "いん"
+    ],
+    "kun": [
+      "ひ.く",
+      "ひ.き",
+      "ひ.き-",
+      "-び.き",
+      "ひ.ける"
+    ],
+    "hanViet": "dẫn / dấn",
+    "strokes": 4,
+    "lesson": 17,
+    "meaning": "kéo; dẫn",
+    "words": [
+      {
+        "word": "引っ越し",
+        "reading": "ひっこし",
+        "meaning": "việc chuyển nhà",
+        "example": "来月、引っ越しをします。",
+        "translation": "Tháng sau tôi chuyển nhà."
+      },
+      {
+        "word": "引き出し",
+        "reading": "ひきだし",
+        "meaning": "ngăn kéo",
+        "example": "鍵は机の引き出しにあります。",
+        "translation": "Chìa khóa ở trong ngăn kéo bàn."
+      },
+      {
+        "word": "引き出す",
+        "reading": "ひきだす",
+        "meaning": "rút ra; kéo ra",
+        "example": "銀行でお金を引き出す。",
+        "translation": "Tôi rút tiền ở ngân hàng."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-市",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "市",
+    "on": [
+      "し"
+    ],
+    "kun": [
+      "いち"
+    ],
+    "hanViet": "thị",
+    "strokes": 5,
+    "lesson": 17,
+    "meaning": "thành phố; chợ",
+    "words": [
+      {
+        "word": "市役所",
+        "reading": "しやくしょ",
+        "meaning": "tòa thị chính",
+        "example": "市役所で住所を変えました。",
+        "translation": "Tôi đã đổi địa chỉ ở tòa thị chính."
+      },
+      {
+        "word": "市",
+        "reading": "し",
+        "meaning": "thành phố; đơn vị hành chính thị",
+        "example": "この市には大学が三つあります。",
+        "translation": "Thành phố này có ba trường đại học."
+      },
+      {
+        "word": "市民",
+        "reading": "しみん",
+        "meaning": "người dân thành phố; thị dân",
+        "example": "市民のための図書館があります。",
+        "translation": "Có thư viện dành cho người dân thành phố."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-村",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "村",
+    "on": [
+      "そん"
+    ],
+    "kun": [
+      "むら"
+    ],
+    "hanViet": "thôn",
+    "strokes": 7,
+    "lesson": 17,
+    "meaning": "làng",
+    "words": [
+      {
+        "word": "村長",
+        "reading": "そんちょう",
+        "meaning": "trưởng làng",
+        "example": "村長が会議で話しました。",
+        "translation": "Trưởng làng đã phát biểu trong cuộc họp."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-光",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "光",
+    "on": [
+      "こう"
+    ],
+    "kun": [
+      "ひか.る",
+      "ひかり"
+    ],
+    "hanViet": "quang",
+    "strokes": 6,
+    "lesson": 18,
+    "meaning": "ánh sáng; sáng",
+    "words": [
+      {
+        "word": "日光",
+        "reading": "にっこう",
+        "meaning": "ánh nắng mặt trời",
+        "example": "部屋に日光が入ります。",
+        "translation": "Ánh nắng chiếu vào phòng."
+      },
+      {
+        "word": "光",
+        "reading": "ひかり",
+        "meaning": "ánh sáng",
+        "example": "窓から光が入ってきます。",
+        "translation": "Ánh sáng chiếu vào từ cửa sổ."
+      },
+      {
+        "word": "光る",
+        "reading": "ひかる",
+        "meaning": "sáng; phát sáng; lấp lánh",
+        "example": "夜、星が光る。",
+        "translation": "Ban đêm sao lấp lánh."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-回",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "回",
+    "on": [
+      "かい",
+      "え"
+    ],
+    "kun": [
+      "まわ.る",
+      "-まわ.る",
+      "-まわ.り",
+      "まわ.す",
+      "-まわ.す",
+      "まわ.し-",
+      "-まわ.し",
+      "もとお.る",
+      "か.える"
+    ],
+    "hanViet": "hồi / hối",
+    "strokes": 6,
+    "lesson": 18,
+    "meaning": "vòng; lần; quay",
+    "words": [
+      {
+        "word": "回数",
+        "reading": "かいすう",
+        "meaning": "số lần",
+        "example": "練習の回数を増やします。",
+        "translation": "Tôi tăng số lần luyện tập."
+      },
+      {
+        "word": "回る",
+        "reading": "まわる",
+        "meaning": "quay; đi vòng; tham quan quanh",
+        "example": "町の店を回る。",
+        "translation": "Tôi đi quanh các cửa hàng trong phố."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-池",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "池",
+    "on": [
+      "ち"
+    ],
+    "kun": [
+      "いけ"
+    ],
+    "hanViet": "trì",
+    "strokes": 6,
+    "lesson": 18,
+    "meaning": "ao; hồ nhỏ",
+    "words": [
+      {
+        "word": "電池",
+        "reading": "でんち",
+        "meaning": "pin",
+        "example": "時計の電池を取り替えました。",
+        "translation": "Tôi đã thay pin đồng hồ."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-声",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "声",
+    "on": [
+      "せい",
+      "しょう"
+    ],
+    "kun": [
+      "こえ",
+      "こわ-"
+    ],
+    "hanViet": "thanh",
+    "strokes": 7,
+    "lesson": 18,
+    "meaning": "giọng; tiếng kêu",
+    "words": [
+      {
+        "word": "大声",
+        "reading": "おおごえ",
+        "meaning": "tiếng nói to; giọng lớn",
+        "example": "図書館では大声で話さないでください。",
+        "translation": "Đừng nói to trong thư viện."
+      },
+      {
+        "word": "声",
+        "reading": "こえ",
+        "meaning": "giọng nói; tiếng kêu",
+        "example": "大きな声で話してください。",
+        "translation": "Hãy nói to lên."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-林",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "林",
+    "on": [
+      "りん"
+    ],
+    "kun": [
+      "はやし"
+    ],
+    "hanViet": "lâm",
+    "strokes": 8,
+    "lesson": 18,
+    "meaning": "rừng thưa; lùm cây",
+    "words": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "meaning": "rừng",
+        "example": "森林の中を歩きました。",
+        "translation": "Tôi đã đi bộ trong rừng."
+      },
+      {
+        "word": "林",
+        "reading": "はやし",
+        "meaning": "rừng thưa; lùm cây",
+        "example": "家の後ろに小さい林があります。",
+        "translation": "Sau nhà có một khu rừng nhỏ."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-首",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "首",
+    "on": [
+      "しゅ"
+    ],
+    "kun": [
+      "くび"
+    ],
+    "hanViet": "thủ / thú",
+    "strokes": 9,
+    "lesson": 18,
+    "meaning": "cổ; đầu; người đứng đầu",
+    "words": [
+      {
+        "word": "手首",
+        "reading": "てくび",
+        "meaning": "cổ tay",
+        "example": "重い荷物を持って手首が痛くなりました。",
+        "translation": "Mang hành lý nặng khiến cổ tay tôi đau."
+      },
+      {
+        "word": "首",
+        "reading": "くび",
+        "meaning": "cổ",
+        "example": "長く座っていて首が痛いです。",
+        "translation": "Ngồi lâu nên cổ tôi đau."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-民",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "民",
+    "on": [
+      "みん"
+    ],
+    "kun": [
+      "たみ"
+    ],
+    "hanViet": "dân / miên",
+    "strokes": 5,
+    "lesson": 18,
+    "meaning": "dân; nhân dân",
+    "words": [
+      {
+        "word": "市民",
+        "reading": "しみん",
+        "meaning": "người dân thành phố",
+        "example": "市民が公園に集まりました。",
+        "translation": "Người dân thành phố đã tập trung ở công viên."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-弱",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "弱",
+    "on": [
+      "じゃく"
+    ],
+    "kun": [
+      "よわ.い",
+      "よわ.る",
+      "よわ.まる",
+      "よわ.める"
+    ],
+    "hanViet": "nhược",
+    "strokes": 10,
+    "lesson": 18,
+    "meaning": "yếu",
+    "words": [
+      {
+        "word": "弱点",
+        "reading": "じゃくてん",
+        "meaning": "điểm yếu",
+        "example": "自分の弱点を調べて復習します。",
+        "translation": "Tôi tìm điểm yếu của mình để ôn tập."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-森",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "森",
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "もり"
+    ],
+    "hanViet": "sâm",
+    "strokes": 12,
+    "lesson": 18,
+    "meaning": "rừng rậm",
+    "words": [
+      {
+        "word": "森林",
+        "reading": "しんりん",
+        "meaning": "rừng",
+        "example": "この地方には森林が多いです。",
+        "translation": "Vùng này có nhiều rừng."
+      },
+      {
+        "word": "森",
+        "reading": "もり",
+        "meaning": "rừng",
+        "example": "森の中を歩きます。",
+        "translation": "Tôi đi bộ trong rừng."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-所",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "所",
+    "on": [
+      "しょ"
+    ],
+    "kun": [
+      "ところ",
+      "-ところ",
+      "どころ",
+      "とこ"
+    ],
+    "hanViet": "sở",
+    "strokes": 8,
+    "lesson": 18,
+    "meaning": "nơi; chỗ",
+    "words": [
+      {
+        "word": "場所",
+        "reading": "ばしょ",
+        "meaning": "địa điểm",
+        "example": "待ち合わせの場所を決めました。",
+        "translation": "Tôi đã quyết định địa điểm hẹn gặp."
+      },
+      {
+        "word": "近所",
+        "reading": "きんじょ",
+        "meaning": "vùng lân cận; hàng xóm",
+        "example": "近所に新しい店ができました。",
+        "translation": "Gần nhà đã có cửa hàng mới mở."
+      },
+      {
+        "word": "事務所",
+        "reading": "じむしょ",
+        "meaning": "văn phòng",
+        "example": "事務所に電話をかけます。",
+        "translation": "Tôi gọi điện đến văn phòng."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-乗",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "乗",
+    "on": [
+      "じょう",
+      "しょう"
+    ],
+    "kun": [
+      "の.る",
+      "-の.り",
+      "の.せる"
+    ],
+    "hanViet": "thừa / thặng",
+    "strokes": 9,
+    "lesson": 19,
+    "meaning": "lên xe; cưỡi",
+    "words": [
+      {
+        "word": "乗車",
+        "reading": "じょうしゃ",
+        "meaning": "việc lên xe hoặc tàu",
+        "example": "乗車の前に切符を買います。",
+        "translation": "Tôi mua vé trước khi lên tàu."
+      },
+      {
+        "word": "乗り換える",
+        "reading": "のりかえる",
+        "meaning": "chuyển tàu; đổi phương tiện",
+        "example": "東京駅で電車を乗り換える。",
+        "translation": "Tôi đổi tàu ở ga Tokyo."
+      },
+      {
+        "word": "乗り物",
+        "reading": "のりもの",
+        "meaning": "phương tiện đi lại",
+        "example": "どんな乗り物が好きですか。",
+        "translation": "Bạn thích loại phương tiện nào?"
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-県",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "県",
+    "on": [
+      "けん"
+    ],
+    "kun": [
+      "か.ける"
+    ],
+    "hanViet": "huyện",
+    "strokes": 9,
+    "lesson": 19,
+    "meaning": "tỉnh (đơn vị hành chính Nhật Bản)",
+    "words": [
+      {
+        "word": "県立",
+        "reading": "けんりつ",
+        "meaning": "do tỉnh thành lập; thuộc tỉnh",
+        "example": "姉は県立の高校に通っています。",
+        "translation": "Chị tôi học ở trường trung học phổ thông của tỉnh."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-進",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "進",
+    "on": [
+      "しん"
+    ],
+    "kun": [
+      "すす.む",
+      "すす.める"
+    ],
+    "hanViet": "tiến / tấn",
+    "strokes": 11,
+    "lesson": 19,
+    "meaning": "tiến; tiến lên",
+    "words": [
+      {
+        "word": "進学",
+        "reading": "しんがく",
+        "meaning": "học lên cấp cao hơn",
+        "example": "大学への進学を考えています。",
+        "translation": "Tôi đang nghĩ đến việc học lên đại học."
+      },
+      {
+        "word": "進む",
+        "reading": "すすむ",
+        "meaning": "tiến lên; tiến triển",
+        "example": "毎日少しずつ勉強が進む。",
+        "translation": "Việc học tiến triển từng chút mỗi ngày."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-軽",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "軽",
+    "on": [
+      "けい",
+      "きょう",
+      "きん"
+    ],
+    "kun": [
+      "かる.い",
+      "かろ.やか",
+      "かろ.んじる"
+    ],
+    "hanViet": "khinh / khánh",
+    "strokes": 12,
+    "lesson": 19,
+    "meaning": "nhẹ",
+    "words": [
+      {
+        "word": "軽食",
+        "reading": "けいしょく",
+        "meaning": "bữa ăn nhẹ",
+        "example": "駅で軽食を取りました。",
+        "translation": "Tôi đã ăn nhẹ ở ga."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-頭",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "頭",
+    "on": [
+      "とう",
+      "ず",
+      "と"
+    ],
+    "kun": [
+      "あたま",
+      "かしら",
+      "-がしら",
+      "かぶり"
+    ],
+    "hanViet": "đầu",
+    "strokes": 16,
+    "lesson": 19,
+    "meaning": "đầu",
+    "words": [
+      {
+        "word": "頭痛",
+        "reading": "ずつう",
+        "meaning": "đau đầu",
+        "example": "今日は頭痛がするので休みます。",
+        "translation": "Hôm nay tôi nghỉ vì đau đầu."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-顔",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "顔",
+    "on": [
+      "がん"
+    ],
+    "kun": [
+      "かお"
+    ],
+    "hanViet": "nhan",
+    "strokes": 18,
+    "lesson": 19,
+    "meaning": "mặt; vẻ mặt",
+    "words": [
+      {
+        "word": "笑顔",
+        "reading": "えがお",
+        "meaning": "khuôn mặt tươi cười; nụ cười",
+        "example": "店員は笑顔で挨拶しました。",
+        "translation": "Nhân viên cửa hàng đã mỉm cười chào."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-好",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "好",
+    "on": [
+      "こう"
+    ],
+    "kun": [
+      "この.む",
+      "す.く",
+      "よ.い",
+      "い.い"
+    ],
+    "hanViet": "hảo / hiếu",
+    "strokes": 6,
+    "lesson": 19,
+    "meaning": "thích; tốt",
+    "words": [
+      {
+        "word": "好物",
+        "reading": "こうぶつ",
+        "meaning": "món khoái khẩu",
+        "example": "カレーは私の好物です。",
+        "translation": "Cà ri là món khoái khẩu của tôi."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-低",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "低",
+    "on": [
+      "てい"
+    ],
+    "kun": [
+      "ひく.い",
+      "ひく.める",
+      "ひく.まる"
+    ],
+    "hanViet": "đê",
+    "strokes": 7,
+    "lesson": 19,
+    "meaning": "thấp",
+    "words": [
+      {
+        "word": "低温",
+        "reading": "ていおん",
+        "meaning": "nhiệt độ thấp",
+        "example": "この食べ物は低温で保存します。",
+        "translation": "Thực phẩm này được bảo quản ở nhiệt độ thấp."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-便",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "便",
+    "on": [
+      "べん",
+      "びん"
+    ],
+    "kun": [
+      "たよ.り"
+    ],
+    "hanViet": "tiện",
+    "strokes": 9,
+    "lesson": 19,
+    "meaning": "tiện; thư; chuyến",
+    "words": [
+      {
+        "word": "便利",
+        "reading": "べんり",
+        "meaning": "thuận tiện",
+        "example": "この町は交通が便利です。",
+        "translation": "Giao thông ở thị trấn này thuận tiện."
+      },
+      {
+        "word": "宅配便",
+        "reading": "たくはいびん",
+        "meaning": "dịch vụ giao hàng tận nhà",
+        "example": "宅配便で荷物を送りました。",
+        "translation": "Tôi đã gửi đồ bằng dịch vụ giao hàng tận nhà."
+      },
+      {
+        "word": "不便",
+        "reading": "ふべん",
+        "meaning": "bất tiện",
+        "example": "車がないと不便です。",
+        "translation": "Không có ô tô thì bất tiện."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-働",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "働",
+    "on": [
+      "どう"
+    ],
+    "kun": [
+      "はたら.く"
+    ],
+    "hanViet": "động",
+    "strokes": 13,
+    "lesson": 19,
+    "meaning": "làm việc",
+    "words": [
+      {
+        "word": "労働",
+        "reading": "ろうどう",
+        "meaning": "lao động",
+        "example": "労働時間は一日八時間です。",
+        "translation": "Thời gian lao động là tám giờ mỗi ngày."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-都",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "都",
+    "on": [
+      "と",
+      "つ"
+    ],
+    "kun": [
+      "みやこ"
+    ],
+    "hanViet": "đô",
+    "strokes": 11,
+    "lesson": 20,
+    "meaning": "đô thị; kinh đô",
+    "words": [
+      {
+        "word": "都会",
+        "reading": "とかい",
+        "meaning": "thành phố lớn; đô thị",
+        "example": "都会の生活に慣れました。",
+        "translation": "Tôi đã quen với cuộc sống đô thị."
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "meaning": "sự thuận tiện; lịch rảnh",
+        "example": "明日は都合が悪いです。",
+        "translation": "Ngày mai tôi không tiện."
+      },
+      {
+        "word": "都",
+        "reading": "と",
+        "meaning": "đô; đơn vị hành chính Tokyo (と)",
+        "example": "東京都に住んでいます。",
+        "translation": "Tôi sống ở Tokyo."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-寒",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "寒",
+    "on": [
+      "かん"
+    ],
+    "kun": [
+      "さむ.い"
+    ],
+    "hanViet": "hàn",
+    "strokes": 12,
+    "lesson": 20,
+    "meaning": "lạnh (thời tiết)",
+    "words": [
+      {
+        "word": "寒気",
+        "reading": "さむけ",
+        "meaning": "cảm giác ớn lạnh",
+        "example": "熱があって寒気がします。",
+        "translation": "Tôi bị sốt và cảm thấy ớn lạnh."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-暑",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "暑",
+    "on": [
+      "しょ"
+    ],
+    "kun": [
+      "あつ.い"
+    ],
+    "hanViet": "thử",
+    "strokes": 12,
+    "lesson": 20,
+    "meaning": "nóng (thời tiết)",
+    "words": [
+      {
+        "word": "残暑",
+        "reading": "ざんしょ",
+        "meaning": "cái nóng còn lại cuối hè",
+        "example": "九月も残暑が厳しいです。",
+        "translation": "Tháng chín vẫn còn nóng bức cuối hè."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-短",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "短",
+    "on": [
+      "たん"
+    ],
+    "kun": [
+      "みじか.い"
+    ],
+    "hanViet": "đoản",
+    "strokes": 12,
+    "lesson": 20,
+    "meaning": "ngắn",
+    "words": [
+      {
+        "word": "短所",
+        "reading": "たんしょ",
+        "meaning": "khuyết điểm; điểm yếu",
+        "example": "自分の長所と短所を書きます。",
+        "translation": "Tôi viết ưu điểm và khuyết điểm của mình."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-合",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "合",
+    "on": [
+      "ごう",
+      "がっ",
+      "かっ"
+    ],
+    "kun": [
+      "あ.う",
+      "-あ.う",
+      "あ.い",
+      "あい-",
+      "-あ.い",
+      "-あい",
+      "あ.わす",
+      "あ.わせる",
+      "-あ.わせる"
+    ],
+    "hanViet": "hợp / hiệp / cáp / hạp",
+    "strokes": 6,
+    "lesson": 20,
+    "meaning": "hợp; ghép; vừa",
+    "words": [
+      {
+        "word": "合格",
+        "reading": "ごうかく",
+        "meaning": "thi đỗ",
+        "example": "試験の合格を家族に知らせました。",
+        "translation": "Tôi đã báo gia đình việc thi đỗ."
+      },
+      {
+        "word": "間に合います",
+        "reading": "まにあいます",
+        "meaning": "kịp giờ",
+        "example": "急げば、バスに間に合います。",
+        "translation": "Nếu nhanh lên thì sẽ kịp xe buýt."
+      },
+      {
+        "word": "都合",
+        "reading": "つごう",
+        "meaning": "sự thuận tiện; lịch rảnh",
+        "example": "明日は都合が悪いです。",
+        "translation": "Ngày mai tôi không tiện."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-暗",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "暗",
+    "on": [
+      "あん"
+    ],
+    "kun": [
+      "くら.い",
+      "くら.む",
+      "くれ.る"
+    ],
+    "hanViet": "ám / âm",
+    "strokes": 13,
+    "lesson": 20,
+    "meaning": "tối",
+    "words": [
+      {
+        "word": "暗記",
+        "reading": "あんき",
+        "meaning": "học thuộc lòng",
+        "example": "新しい言葉の暗記に時間がかかります。",
+        "translation": "Học thuộc từ mới mất thời gian."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-区",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "区",
+    "on": [
+      "く",
+      "おう",
+      "こう"
+    ],
+    "kun": [],
+    "hanViet": "khu / âu",
+    "strokes": 4,
+    "lesson": 20,
+    "meaning": "khu; quận",
+    "words": [
+      {
+        "word": "区役所",
+        "reading": "くやくしょ",
+        "meaning": "ủy ban quận; cơ quan hành chính quận",
+        "example": "区役所で書類をもらいました。",
+        "translation": "Tôi đã nhận giấy tờ ở cơ quan hành chính quận."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-遠",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "遠",
+    "on": [
+      "えん",
+      "おん"
+    ],
+    "kun": [
+      "とお.い"
+    ],
+    "hanViet": "viễn / viển / viến",
+    "strokes": 13,
+    "lesson": 20,
+    "meaning": "xa",
+    "words": [
+      {
+        "word": "遠足",
+        "reading": "えんそく",
+        "meaning": "chuyến dã ngoại của trường",
+        "example": "明日は学校の遠足です。",
+        "translation": "Ngày mai trường có chuyến dã ngoại."
+      },
+      {
+        "word": "遠慮",
+        "reading": "えんりょ",
+        "meaning": "sự khách sáo; sự kiềm chế",
+        "example": "遠慮しないで食べてください。",
+        "translation": "Đừng khách sáo, cứ ăn nhé."
+      },
+      {
+        "word": "遠く",
+        "reading": "とおく",
+        "meaning": "nơi xa; xa xôi",
+        "example": "遠くに山が見えます。",
+        "translation": "Tôi nhìn thấy núi ở xa."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-門",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "門",
+    "on": [
+      "もん"
+    ],
+    "kun": [
+      "かど",
+      "と"
+    ],
+    "hanViet": "môn",
+    "strokes": 8,
+    "lesson": 20,
+    "meaning": "cổng",
+    "words": [
+      {
+        "word": "専門",
+        "reading": "せんもん",
+        "meaning": "chuyên môn; chuyên ngành",
+        "example": "私の専門は日本語です。",
+        "translation": "Chuyên ngành của tôi là tiếng Nhật."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-薬",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "薬",
+    "on": [
+      "やく"
+    ],
+    "kun": [
+      "くすり"
+    ],
+    "hanViet": "dược",
+    "strokes": 16,
+    "lesson": 20,
+    "meaning": "thuốc",
+    "words": [
+      {
+        "word": "薬局",
+        "reading": "やっきょく",
+        "meaning": "nhà thuốc",
+        "example": "薬局で薬を買います。",
+        "translation": "Tôi mua thuốc ở nhà thuốc."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-説",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "説",
+    "on": [
+      "せつ",
+      "ぜい"
+    ],
+    "kun": [
+      "と.く"
+    ],
+    "hanViet": "thuyết / duyệt / thuế",
+    "strokes": 14,
+    "lesson": 21,
+    "meaning": "giải thích; thuyết",
+    "words": [
+      {
+        "word": "説明",
+        "reading": "せつめい",
+        "meaning": "giải thích",
+        "example": "先生の説明は分かりやすいです。",
+        "translation": "Lời giải thích của thầy dễ hiểu."
+      },
+      {
+        "word": "小説",
+        "reading": "しょうせつ",
+        "meaning": "tiểu thuyết",
+        "example": "日本語の小説を読んでいます。",
+        "translation": "Tôi đang đọc tiểu thuyết tiếng Nhật."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-洗",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "洗",
+    "on": [
+      "せん"
+    ],
+    "kun": [
+      "あら.う"
+    ],
+    "hanViet": "tẩy / tiển",
+    "strokes": 9,
+    "lesson": 21,
+    "meaning": "rửa; giặt",
+    "words": [
+      {
+        "word": "洗濯",
+        "reading": "せんたく",
+        "meaning": "việc giặt giũ",
+        "example": "天気がいいので洗濯をします。",
+        "translation": "Vì thời tiết đẹp nên tôi giặt quần áo."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-産",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "産",
+    "on": [
+      "さん"
+    ],
+    "kun": [
+      "う.む",
+      "う.まれる",
+      "うぶ-",
+      "む.す"
+    ],
+    "hanViet": "sản",
+    "strokes": 11,
+    "lesson": 21,
+    "meaning": "sinh; sản xuất",
+    "words": [
+      {
+        "word": "生産",
+        "reading": "せいさん",
+        "meaning": "sản xuất",
+        "example": "この工場では車を生産しています。",
+        "translation": "Nhà máy này sản xuất ô tô."
+      },
+      {
+        "word": "お土産",
+        "reading": "おみやげ",
+        "meaning": "quà lưu niệm; quà mang về sau chuyến đi",
+        "example": "家族にお土産を買います。",
+        "translation": "Tôi mua quà mang về cho gia đình."
+      },
+      {
+        "word": "産業",
+        "reading": "さんぎょう",
+        "meaning": "ngành công nghiệp; hoạt động sản xuất",
+        "example": "この町の産業を調べています。",
+        "translation": "Tôi đang tìm hiểu các ngành sản xuất của thị trấn."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-菜",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "菜",
+    "on": [
+      "さい"
+    ],
+    "kun": [
+      "な"
+    ],
+    "hanViet": "thái",
+    "strokes": 11,
+    "lesson": 21,
+    "meaning": "rau",
+    "words": [
+      {
+        "word": "野菜",
+        "reading": "やさい",
+        "meaning": "rau",
+        "example": "毎日、野菜を食べます。",
+        "translation": "Mỗi ngày tôi ăn rau."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-坊",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "坊",
+    "on": [
+      "ぼう",
+      "ぼっ"
+    ],
+    "kun": [],
+    "hanViet": "phường / phòng",
+    "strokes": 7,
+    "lesson": 21,
+    "meaning": "cậu bé; nhà sư",
+    "words": [
+      {
+        "word": "赤ん坊",
+        "reading": "あかんぼう",
+        "meaning": "em bé",
+        "example": "赤ん坊が静かに寝ています。",
+        "translation": "Em bé đang ngủ yên."
+      },
+      {
+        "word": "寝坊",
+        "reading": "ねぼう",
+        "meaning": "ngủ dậy muộn; ngủ quên",
+        "example": "今朝は寝坊しました。",
+        "translation": "Sáng nay tôi đã ngủ dậy muộn."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-凄",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "凄",
+    "on": [
+      "せい",
+      "さい"
+    ],
+    "kun": [
+      "さむ.い",
+      "すご.い",
+      "すさ.まじい"
+    ],
+    "hanViet": "thê",
+    "strokes": 10,
+    "lesson": 21,
+    "meaning": "ghê gớm; đáng kinh ngạc",
+    "words": [
+      {
+        "word": "凄腕",
+        "reading": "すごうで",
+        "meaning": "tay nghề cao; người rất giỏi",
+        "example": "あの人は凄腕の料理人です。",
+        "translation": "Người kia là đầu bếp rất giỏi."
+      }
+    ]
+  },
+  {
+    "id": "N4-kanji-痩",
+    "kind": "kanji",
+    "level": "N4",
+    "character": "痩",
+    "on": [
+      "そう",
+      "ちゅう",
+      "しゅう",
+      "しゅ"
+    ],
+    "kun": [
+      "や.せる"
+    ],
+    "hanViet": "sấu",
+    "strokes": 12,
+    "lesson": 21,
+    "meaning": "gầy; gầy đi",
+    "words": [
+      {
+        "word": "痩せ型",
+        "reading": "やせがた",
+        "meaning": "dáng người gầy",
+        "example": "兄は痩せ型で背が高いです。",
+        "translation": "Anh tôi có dáng gầy và cao."
+      }
+    ]
   }
 ];
