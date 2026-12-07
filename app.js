@@ -574,12 +574,15 @@ renderGrammar();
   trigger.className = "btn";
   trigger.textContent = "▣ Cửa sổ nổi";
   trigger.title = "Mở flashcard luôn hiển thị trên các cửa sổ khác";
+  const api = window.documentPictureInPicture;
+  // Only expose the control on supported desktop browsers.
+  if (!api || typeof api.requestWindow !== "function") return;
+  const visibilityStyle = document.createElement("style");
+  visibilityStyle.textContent = "@media (max-width: 820px), (hover: none) and (pointer: coarse) { .floating-study-trigger { display: none !important; } }";
+  document.head.appendChild(visibilityStyle);
+  trigger.classList.add("floating-study-trigger");
   $("speak").parentElement.appendChild(trigger);
   let floating = null, observer = null, opening = false;
-  const api = window.documentPictureInPicture;
-  if (!api || typeof api.requestWindow !== "function") {
-    trigger.title = "Cần Chrome hoặc Edge hỗ trợ Document Picture-in-Picture trên HTTPS";
-  }
   function closeView() {
     observer?.disconnect();
     observer = null;
