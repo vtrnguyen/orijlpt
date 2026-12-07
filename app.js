@@ -598,6 +598,7 @@ renderGrammar();
     set("miniCounter", $("counter").textContent + " · " + $("currentLesson").textContent);
     set("miniWord", $("kana").textContent);
     set("miniStatus", $("frontStatus").textContent);
+    set("miniBackStatus", $("backStatus").textContent);
     set("miniKanji", $("kanji").textContent);
     set("miniReading", $("romaji").textContent);
     set("miniMeaning", $("meaning").textContent);
@@ -608,11 +609,25 @@ renderGrammar();
       "Kun: " + (c.kun || []).join("、"),
       ...(c.words || []).map(w => [w.word, w.reading, w.meaning, w.example, w.translation].filter(Boolean).join(" · "))
     ].join("\n") : "";
+    const card = d.getElementById("miniCard");
+    const front = d.getElementById("miniFront");
     const answer = d.getElementById("miniAnswer");
-    if (answer.hidden !== !flipped) answer.hidden = !flipped;
-    d.getElementById("miniFlip").textContent = flipped ? "Ẩn đáp án" : "Lật thẻ";
-    d.getElementById("miniFlip").setAttribute("aria-expanded", String(flipped));
-    for (const id of ["miniPrev","miniNext","miniFlip","miniKnown","miniLearning"]) d.getElementById(id).disabled = !c;
+    const cardKey = c ? progress.level + "|" + state.contentType + "|" + idOf(c) : "";
+    if (card.dataset.cardKey !== cardKey) {
+      card.dataset.cardKey = cardKey;
+      card.classList.add("instant");
+      card.classList.toggle("flipped", flipped);
+      answer.scrollTop = 0;
+      void card.offsetWidth;
+      card.classList.remove("instant");
+    } else {
+      card.classList.toggle("flipped", flipped);
+    }
+    card.setAttribute("aria-expanded", String(flipped));
+    card.setAttribute("aria-disabled", String(!c));
+    front.inert = flipped;
+    answer.inert = !flipped;
+    for (const id of ["miniPrev","miniNext","miniKnown","miniLearning"]) d.getElementById(id).disabled = !c;
     d.getElementById("miniSpeak").disabled = !c || isGrammarMode();
     set("miniKnown", isGrammarMode() ? "✓ Đã hiểu" : "✓ Đã thuộc");
     set("miniLearning", isGrammarMode() ? "Chưa hiểu" : "Chưa thuộc");
@@ -635,19 +650,26 @@ renderGrammar();
       const style = d.createElement("style");
       style.textContent = [
         ":root{color-scheme:light dark;font-family:system-ui,sans-serif}",
-        "*{box-sizing:border-box}body{margin:0;padding:12px;display:flex;flex-direction:column;gap:10px;min-height:100vh;background:Canvas;color:CanvasText}",
+        "*{box-sizing:border-box}body{margin:0;padding:12px;display:flex;flex-direction:column;gap:10px;height:100vh;min-height:0;background:Canvas;color:CanvasText;overflow:hidden}",
         "header,.toolbar,.actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}header strong{flex:1}button,select{font:inherit;font-size:13px;padding:8px;border:1px solid #8888;border-radius:8px;background:Canvas;color:CanvasText;cursor:pointer}button:disabled{opacity:.45;cursor:default}",
-        ".study{border:1px solid #8886;border-radius:14px;padding:12px;text-align:center;flex:1;min-height:0;overflow:auto}#miniWord{font-size:clamp(22px,7vw,40px);font-weight:700;overflow-wrap:anywhere;margin:12px 0}#miniKanji{font-size:24px;font-weight:600}#miniReading,#miniStatus,#miniCounter{font-size:12px;opacity:.8}#miniMeaning{font-size:18px;font-weight:600;margin:8px 0}#miniExample,#miniKanjiDetails{white-space:pre-wrap;text-align:left;line-height:1.6;font-size:14px;overflow-wrap:anywhere}#miniFlip{width:100%;margin-top:10px}.actions button{flex:1}.good{border-color:#22a06b}.warn{border-color:#d97706}[hidden]{display:none!important}"
+        ".study{flex:1;min-height:0;perspective:1000px}.mini-card{height:100%;position:relative;transform-style:preserve-3d;transition:transform .5s;cursor:pointer;outline-offset:3px}.mini-card.flipped{transform:rotateY(180deg)}.mini-card.instant{transition:none}.mini-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid #8886;border-radius:14px;padding:14px;text-align:center;background:Canvas;overflow:auto;display:flex;flex-direction:column;align-items:center}.mini-front{justify-content:center}.mini-back{transform:rotateY(180deg)}.mini-front #miniStatus{position:absolute;top:12px;right:12px}.mini-hint{font-size:11px;opacity:.65;margin-top:12px}.mini-front .mini-hint{position:absolute;bottom:12px;left:10px;right:10px}.mini-card[aria-disabled=true]{cursor:default}#miniWord{font-size:clamp(22px,7vw,40px);font-weight:700;overflow-wrap:anywhere;margin:12px 0;max-width:100%}#miniKanji{font-size:24px;font-weight:600;overflow-wrap:anywhere;max-width:100%}#miniReading,#miniStatus,#miniBackStatus,#miniCounter{font-size:12px;opacity:.8}#miniMeaning{font-size:18px;font-weight:600;margin:8px 0}#miniExample,#miniKanjiDetails{white-space:pre-wrap;text-align:left;line-height:1.6;font-size:14px;overflow-wrap:anywhere;width:100%}.actions button{flex:1}.good{border-color:#22a06b}.warn{border-color:#d97706}@media(prefers-reduced-motion:reduce){.mini-card{transition:none}}"
       ].join("\n");
       d.head.appendChild(style);
       d.body.innerHTML = '<header><strong>OriJLPT</strong><button id="miniClose" type="button">Đóng</button></header>'+
         '<div class="toolbar"><select id="miniLevel" aria-label="Cấp độ"><option>N5</option><option>N4</option></select>'+
         '<select id="miniMode" aria-label="Nội dung"><option value="vocab">Từ vựng</option><option value="common">Từ thường gặp</option><option value="grammar">Ngữ pháp</option><option value="kanji">Kanji</option></select><button id="miniSpeak" type="button">🔊 Nghe</button></div>'+
-        '<div id="miniCounter"></div><section class="study"><div id="miniStatus"></div><div id="miniWord" lang="ja"></div><div id="miniAnswer" hidden><div id="miniKanji" lang="ja"></div><div id="miniReading"></div><div id="miniMeaning"></div><div id="miniExample"></div><div id="miniKanjiDetails"></div></div><button id="miniFlip" type="button" aria-controls="miniAnswer">Lật thẻ</button></section>'+
+        '<div id="miniCounter"></div><section class="study"><div class="mini-card" id="miniCard" role="button" tabindex="0" aria-label="Lật flashcard" aria-expanded="false" aria-controls="miniAnswer"><div class="mini-face mini-front" id="miniFront"><div id="miniStatus"></div><div id="miniWord" lang="ja"></div><div class="mini-hint">Nhấn vào thẻ hoặc Space để xem đáp án</div></div><div class="mini-face mini-back" id="miniAnswer" inert><div id="miniBackStatus"></div><div id="miniKanji" lang="ja"></div><div id="miniReading"></div><div id="miniMeaning"></div><div id="miniExample"></div><div id="miniKanjiDetails"></div><div class="mini-hint">Nhấn lại để quay về mặt trước</div></div></div></section>'+
         '<div class="actions"><button id="miniPrev" type="button">← Trước</button><button id="miniNext" type="button">Tiếp →</button></div><div class="actions"><button class="warn" id="miniLearning" type="button">Chưa thuộc</button><button class="good" id="miniKnown" type="button">✓ Đã thuộc</button></div>';
       const bind = (id, action) => { d.getElementById(id).onclick = () => { action(); refresh(); }; };
       bind("miniClose", () => pip.close());
-      bind("miniFlip", flipCard);
+      bind("miniCard", () => { if (current()) flipCard(); });
+      d.getElementById("miniCard").onkeydown = e => {
+        if (e.key === "Enter" || e.code === "Space") {
+          e.preventDefault();
+          e.stopPropagation();
+          if (current()) { flipCard(); refresh(); }
+        }
+      };
       bind("miniPrev", () => move(-1));
       bind("miniNext", () => move(1));
       bind("miniKnown", () => mark(true));
@@ -662,7 +684,7 @@ renderGrammar();
       }
       d.addEventListener("keydown", e => {
         if (e.target.closest("button,select,input,textarea")) return;
-        if (e.code === "Space") { e.preventDefault(); flipCard(); }
+        if (e.code === "Space") { e.preventDefault(); if (current()) flipCard(); }
         else if (e.key === "ArrowLeft") { e.preventDefault(); move(-1); }
         else if (e.key === "ArrowRight") { e.preventDefault(); move(1); }
         else if (e.key.toLowerCase() === "k") mark(true);
