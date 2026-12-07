@@ -565,3 +565,120 @@ $("grammarSearch").oninput = (e) => {
 syncControls();
 render();
 renderGrammar();
+
+
+// Document Picture-in-Picture: one study state, two synchronized views.
+(function setupFloatingStudy() {
+  const trigger = document.createElement("button");
+  trigger.type = "button";
+  trigger.className = "btn";
+  trigger.textContent = "▣ Cửa sổ nổi";
+  trigger.title = "Mở flashcard luôn hiển thị trên các cửa sổ khác";
+  $("speak").parentElement.appendChild(trigger);
+  let floating = null, observer = null, opening = false;
+  const api = window.documentPictureInPicture;
+  if (!api || typeof api.requestWindow !== "function") {
+    trigger.title = "Cần Chrome hoặc Edge hỗ trợ Document Picture-in-Picture trên HTTPS";
+  }
+  function closeView() {
+    observer?.disconnect();
+    observer = null;
+    floating = null;
+    trigger.textContent = "▣ Cửa sổ nổi";
+    trigger.setAttribute("aria-pressed", "false");
+  }
+  function refresh() {
+    if (!floating || floating.closed) return;
+    const d = floating.document;
+    const c = current();
+    const flipped = $("card").classList.contains("flipped");
+    const set = (id, value) => { d.getElementById(id).textContent = value || ""; };
+    d.getElementById("miniLevel").value = progress.level;
+    d.getElementById("miniMode").value = state.contentType;
+    set("miniCounter", $("counter").textContent + " · " + $("currentLesson").textContent);
+    set("miniWord", $("kana").textContent);
+    set("miniStatus", $("frontStatus").textContent);
+    set("miniKanji", $("kanji").textContent);
+    set("miniReading", $("romaji").textContent);
+    set("miniMeaning", $("meaning").textContent);
+    set("miniExample", $("example").hidden ? "" : $("example").textContent);
+    const details = d.getElementById("miniKanjiDetails");
+    details.textContent = isKanjiMode() && c ? [
+      "On: " + (c.on || []).map(katakana).join("、"),
+      "Kun: " + (c.kun || []).join("、"),
+      ...(c.words || []).map(w => [w.word, w.reading, w.meaning, w.example, w.translation].filter(Boolean).join(" · "))
+    ].join("\n") : "";
+    const answer = d.getElementById("miniAnswer");
+    if (answer.hidden !== !flipped) answer.hidden = !flipped;
+    d.getElementById("miniFlip").textContent = flipped ? "Ẩn đáp án" : "Lật thẻ";
+    d.getElementById("miniFlip").setAttribute("aria-expanded", String(flipped));
+    for (const id of ["miniPrev","miniNext","miniFlip","miniKnown","miniLearning"]) d.getElementById(id).disabled = !c;
+    d.getElementById("miniSpeak").disabled = !c || isGrammarMode();
+    set("miniKnown", isGrammarMode() ? "✓ Đã hiểu" : "✓ Đã thuộc");
+    set("miniLearning", isGrammarMode() ? "Chưa hiểu" : "Chưa thuộc");
+  }
+  trigger.onclick = async () => {
+    if (floating && !floating.closed) { floating.close(); return; }
+    if (opening) return;
+    if (!api || typeof api.requestWindow !== "function") {
+      alert("Trình duyệt chưa hỗ trợ cửa sổ nổi. Hãy mở OriJLPT bằng Chrome hoặc Edge phiên bản hỗ trợ Document Picture-in-Picture.");
+      return;
+    }
+    opening = true;
+    try {
+      const pip = await api.requestWindow({width: 420, height: 520});
+      floating = pip;
+      pip.addEventListener("pagehide", closeView, {once:true});
+      const d = pip.document;
+      d.title = "OriJLPT · Cửa sổ nổi";
+      d.documentElement.lang = "vi";
+      const style = d.createElement("style");
+      style.textContent = [
+        ":root{color-scheme:light dark;font-family:system-ui,sans-serif}",
+        "*{box-sizing:border-box}body{margin:0;padding:12px;display:flex;flex-direction:column;gap:10px;min-height:100vh;background:Canvas;color:CanvasText}",
+        "header,.toolbar,.actions{display:flex;gap:6px;align-items:center;flex-wrap:wrap}header strong{flex:1}button,select{font:inherit;font-size:13px;padding:8px;border:1px solid #8888;border-radius:8px;background:Canvas;color:CanvasText;cursor:pointer}button:disabled{opacity:.45;cursor:default}",
+        ".study{border:1px solid #8886;border-radius:14px;padding:12px;text-align:center;flex:1;min-height:0;overflow:auto}#miniWord{font-size:clamp(22px,7vw,40px);font-weight:700;overflow-wrap:anywhere;margin:12px 0}#miniKanji{font-size:24px;font-weight:600}#miniReading,#miniStatus,#miniCounter{font-size:12px;opacity:.8}#miniMeaning{font-size:18px;font-weight:600;margin:8px 0}#miniExample,#miniKanjiDetails{white-space:pre-wrap;text-align:left;line-height:1.6;font-size:14px;overflow-wrap:anywhere}#miniFlip{width:100%;margin-top:10px}.actions button{flex:1}.good{border-color:#22a06b}.warn{border-color:#d97706}[hidden]{display:none!important}"
+      ].join("\n");
+      d.head.appendChild(style);
+      d.body.innerHTML = '<header><strong>OriJLPT</strong><button id="miniClose" type="button">Đóng</button></header>'+
+        '<div class="toolbar"><select id="miniLevel" aria-label="Cấp độ"><option>N5</option><option>N4</option></select>'+
+        '<select id="miniMode" aria-label="Nội dung"><option value="vocab">Từ vựng</option><option value="common">Từ thường gặp</option><option value="grammar">Ngữ pháp</option><option value="kanji">Kanji</option></select><button id="miniSpeak" type="button">🔊 Nghe</button></div>'+
+        '<div id="miniCounter"></div><section class="study"><div id="miniStatus"></div><div id="miniWord" lang="ja"></div><div id="miniAnswer" hidden><div id="miniKanji" lang="ja"></div><div id="miniReading"></div><div id="miniMeaning"></div><div id="miniExample"></div><div id="miniKanjiDetails"></div></div><button id="miniFlip" type="button" aria-controls="miniAnswer">Lật thẻ</button></section>'+
+        '<div class="actions"><button id="miniPrev" type="button">← Trước</button><button id="miniNext" type="button">Tiếp →</button></div><div class="actions"><button class="warn" id="miniLearning" type="button">Chưa thuộc</button><button class="good" id="miniKnown" type="button">✓ Đã thuộc</button></div>';
+      const bind = (id, action) => { d.getElementById(id).onclick = () => { action(); refresh(); }; };
+      bind("miniClose", () => pip.close());
+      bind("miniFlip", flipCard);
+      bind("miniPrev", () => move(-1));
+      bind("miniNext", () => move(1));
+      bind("miniKnown", () => mark(true));
+      bind("miniLearning", () => mark(false));
+      bind("miniSpeak", speak);
+      for (const [mini, main] of [["miniLevel","level"],["miniMode","contentType"]]) {
+        d.getElementById(mini).onchange = e => {
+          $(main).value = e.target.value;
+          $(main).dispatchEvent(new Event("change", {bubbles:true}));
+          refresh();
+        };
+      }
+      d.addEventListener("keydown", e => {
+        if (e.target.closest("button,select,input,textarea")) return;
+        if (e.code === "Space") { e.preventDefault(); flipCard(); }
+        else if (e.key === "ArrowLeft") { e.preventDefault(); move(-1); }
+        else if (e.key === "ArrowRight") { e.preventDefault(); move(1); }
+        else if (e.key.toLowerCase() === "k") mark(true);
+        else if (e.key.toLowerCase() === "s") speak();
+        refresh();
+      });
+      observer = new MutationObserver(refresh);
+      observer.observe($("card"), {subtree:true,childList:true,characterData:true,attributes:true});
+      observer.observe($("counter"), {childList:true,characterData:true,subtree:true});
+      trigger.textContent = "▣ Đóng cửa sổ nổi";
+      trigger.setAttribute("aria-pressed", "true");
+      refresh();
+    } catch (error) {
+      if (floating && !floating.closed) floating.close();
+      closeView();
+      alert("Không mở được cửa sổ nổi: " + (error.message || "Vui lòng thử lại."));
+    } finally { opening = false; }
+  };
+})();
